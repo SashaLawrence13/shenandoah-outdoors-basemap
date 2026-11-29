@@ -1,8 +1,8 @@
 {
- "fetchedAt": "2026-11-28T23:45:05Z",
+ "fetchedAt": "2026-11-29T07:40:55Z",
  "region": "maca",
  "air": {
-  "status": "stale",
+  "status": "ok",
   "observations": [
    {
     "area": "Visitor center",
@@ -14,10 +14,10 @@
     "lat": 37.187,
     "lon": -86.1011,
     "pollutant": "PM2.5",
-    "aqi": 29,
+    "aqi": 25,
     "category": "Good",
     "level": 1,
-    "observed": "2026-11-28 2:00 local"
+    "observed": "2026-11-29 1:00 local"
    },
    {
     "area": "Big Hollow and Maple Springs",
@@ -29,25 +29,25 @@
     "lat": 37.213,
     "lon": -86.133,
     "pollutant": "PM2.5",
-    "aqi": 29,
+    "aqi": 25,
     "category": "Good",
     "level": 1,
-    "observed": "2026-11-28 2:00 local"
+    "observed": "2026-11-29 1:00 local"
    }
   ],
   "forecasts": [
    {
-    "area": "Big Hollow and Maple Springs",
+    "area": "Visitor center",
     "state": "KY",
-    "near": "maca-north",
+    "near": "maca-visitor-center",
     "side": "forest",
     "region": "maca",
     "source": "open-meteo",
-    "date": "2026-11-28",
-    "pollutant": "PM2.5",
-    "aqi": 52,
-    "category": "Moderate",
-    "level": 2,
+    "date": "2026-11-29",
+    "pollutant": "O3",
+    "aqi": 34,
+    "category": "Good",
+    "level": 1,
     "actionDay": false,
     "discussion": ""
    },
@@ -59,18 +59,32 @@
     "region": "maca",
     "source": "open-meteo",
     "date": "2026-11-29",
-    "pollutant": "PM2.5",
-    "aqi": 51,
-    "category": "Moderate",
-    "level": 2,
+    "pollutant": "O3",
+    "aqi": 34,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Big Hollow and Maple Springs",
+    "state": "KY",
+    "near": "maca-north",
+    "side": "forest",
+    "region": "maca",
+    "source": "open-meteo",
+    "date": "2026-11-30",
+    "pollutant": "O3",
+    "aqi": 24,
+    "category": "Good",
+    "level": 1,
     "actionDay": false,
     "discussion": ""
    }
-  ],
-  "staleSince": "2026-11-28T23:45:05Z"
+  ]
  },
  "birds": {
-  "status": "ok",
+  "status": "stale",
   "list": [
    {
     "code": "amecro",
@@ -396,6 +410,7 @@
     "notable": false,
     "near": "Visitor center"
    }
-  ]
+  ],
+  "staleSince": "2026-11-29T07:40:55Z"
  }
 }
