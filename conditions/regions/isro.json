@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-30T00:26:26Z",
+ "fetchedAt": "2026-11-30T13:58:09Z",
  "region": "isro",
  "air": {
   "status": "ok",
@@ -14,10 +14,10 @@
     "lat": 48.146,
     "lon": -88.486,
     "pollutant": "O3",
-    "aqi": 33,
+    "aqi": 35,
     "category": "Good",
     "level": 1,
-    "observed": "2026-11-29 19:00 local"
+    "observed": "2026-11-30 8:00 local"
    },
    {
     "area": "Windigo",
@@ -32,7 +32,7 @@
     "aqi": 33,
     "category": "Good",
     "level": 1,
-    "observed": "2026-11-29 19:00 local"
+    "observed": "2026-11-30 8:00 local"
    },
    {
     "area": "Island's interior",
@@ -44,28 +44,13 @@
     "lat": 48.03,
     "lon": -88.85,
     "pollutant": "O3",
-    "aqi": 33,
-    "category": "Good",
-    "level": 1,
-    "observed": "2026-11-29 19:00 local"
-   }
-  ],
-  "forecasts": [
-   {
-    "area": "Rock Harbor",
-    "state": "MI",
-    "near": "isro-rock-harbor",
-    "side": "forest",
-    "region": "isro",
-    "source": "open-meteo",
-    "date": "2026-11-29",
-    "pollutant": "O3",
     "aqi": 34,
     "category": "Good",
     "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
+    "observed": "2026-11-30 8:00 local"
+   }
+  ],
+  "forecasts": [
    {
     "area": "Rock Harbor",
     "state": "MI",
@@ -82,15 +67,15 @@
     "discussion": ""
    },
    {
-    "area": "Windigo",
+    "area": "Rock Harbor",
     "state": "MI",
-    "near": "isro-windigo",
+    "near": "isro-rock-harbor",
     "side": "forest",
     "region": "isro",
     "source": "open-meteo",
-    "date": "2026-11-29",
+    "date": "2026-12-01",
     "pollutant": "O3",
-    "aqi": 33,
+    "aqi": 36,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -112,15 +97,15 @@
     "discussion": ""
    },
    {
-    "area": "Island's interior",
+    "area": "Windigo",
     "state": "MI",
-    "near": "isro-interior",
+    "near": "isro-windigo",
     "side": "forest",
     "region": "isro",
     "source": "open-meteo",
-    "date": "2026-11-29",
+    "date": "2026-12-01",
     "pollutant": "O3",
-    "aqi": 33,
+    "aqi": 34,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -140,11 +125,26 @@
     "level": 1,
     "actionDay": false,
     "discussion": ""
+   },
+   {
+    "area": "Island's interior",
+    "state": "MI",
+    "near": "isro-interior",
+    "side": "forest",
+    "region": "isro",
+    "source": "open-meteo",
+    "date": "2026-12-01",
+    "pollutant": "O3",
+    "aqi": 35,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
    }
   ]
  },
  "birds": {
-  "status": "error: no list for the region",
+  "status": "error: HTTPError",
   "list": []
  }
 }

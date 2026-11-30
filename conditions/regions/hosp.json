@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-30T00:26:26Z",
+ "fetchedAt": "2026-11-30T13:58:09Z",
  "region": "hosp",
  "air": {
   "status": "ok",
@@ -13,11 +13,11 @@
     "source": "open-meteo",
     "lat": 34.5133,
     "lon": -93.0553,
-    "pollutant": "O3",
-    "aqi": 25,
+    "pollutant": "PM2.5",
+    "aqi": 29,
     "category": "Good",
     "level": 1,
-    "observed": "2026-11-29 18:00 local"
+    "observed": "2026-11-30 7:00 local"
    },
    {
     "area": "Hot Springs Mountain Tower",
@@ -28,11 +28,11 @@
     "source": "open-meteo",
     "lat": 34.5172,
     "lon": -93.0462,
-    "pollutant": "O3",
-    "aqi": 25,
+    "pollutant": "PM2.5",
+    "aqi": 29,
     "category": "Good",
     "level": 1,
-    "observed": "2026-11-29 18:00 local"
+    "observed": "2026-11-30 7:00 local"
    }
   ],
   "forecasts": [
@@ -43,9 +43,9 @@
     "side": "forest",
     "region": "hosp",
     "source": "open-meteo",
-    "date": "2026-11-29",
-    "pollutant": "O3",
-    "aqi": 36,
+    "date": "2026-11-30",
+    "pollutant": "PM2.5",
+    "aqi": 38,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -58,24 +58,9 @@
     "side": "forest",
     "region": "hosp",
     "source": "open-meteo",
-    "date": "2026-11-30",
-    "pollutant": "O3",
-    "aqi": 31,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Hot Springs Mountain Tower",
-    "state": "AR",
-    "near": "hosp-mountain-tower",
-    "side": "forest",
-    "region": "hosp",
-    "source": "open-meteo",
-    "date": "2026-11-29",
-    "pollutant": "O3",
-    "aqi": 36,
+    "date": "2026-12-01",
+    "pollutant": "PM2.5",
+    "aqi": 47,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -89,8 +74,23 @@
     "region": "hosp",
     "source": "open-meteo",
     "date": "2026-11-30",
-    "pollutant": "O3",
-    "aqi": 31,
+    "pollutant": "PM2.5",
+    "aqi": 38,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Hot Springs Mountain Tower",
+    "state": "AR",
+    "near": "hosp-mountain-tower",
+    "side": "forest",
+    "region": "hosp",
+    "source": "open-meteo",
+    "date": "2026-12-01",
+    "pollutant": "PM2.5",
+    "aqi": 47,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -99,7 +99,7 @@
   ]
  },
  "birds": {
-  "status": "ok",
+  "status": "stale",
   "list": [
    {
     "code": "y00475",
@@ -425,6 +425,7 @@
     "notable": false,
     "near": "Bathhouse Row"
    }
-  ]
+  ],
+  "staleSince": "2026-11-30T13:58:09Z"
  }
 }

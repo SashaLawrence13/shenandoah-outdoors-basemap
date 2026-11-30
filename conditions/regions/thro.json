@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-30T00:26:26Z",
+ "fetchedAt": "2026-11-30T13:58:09Z",
  "region": "thro",
  "air": {
   "status": "ok",
@@ -14,10 +14,10 @@
     "lat": 46.9157,
     "lon": -103.5262,
     "pollutant": "O3",
-    "aqi": 29,
+    "aqi": 20,
     "category": "Good",
     "level": 1,
-    "observed": "2026-11-29 17:00 local"
+    "observed": "2026-11-30 6:00 local"
    },
    {
     "area": "Painted Canyon",
@@ -29,10 +29,10 @@
     "lat": 46.8955,
     "lon": -103.3818,
     "pollutant": "O3",
-    "aqi": 29,
+    "aqi": 21,
     "category": "Good",
     "level": 1,
-    "observed": "2026-11-29 17:00 local"
+    "observed": "2026-11-30 6:00 local"
    },
    {
     "area": "North Unit Visitor Center",
@@ -43,11 +43,11 @@
     "source": "open-meteo",
     "lat": 47.6,
     "lon": -103.2602,
-    "pollutant": "O3",
+    "pollutant": "PM2.5",
     "aqi": 29,
     "category": "Good",
     "level": 1,
-    "observed": "2026-11-29 18:00 local"
+    "observed": "2026-11-30 7:00 local"
    }
   ],
   "forecasts": [
@@ -58,9 +58,9 @@
     "side": "forest",
     "region": "thro",
     "source": "open-meteo",
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "pollutant": "O3",
-    "aqi": 29,
+    "aqi": 23,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -70,6 +70,21 @@
     "area": "South Unit Visitor Center in Medora",
     "state": "ND",
     "near": "thro-south",
+    "side": "forest",
+    "region": "thro",
+    "source": "open-meteo",
+    "date": "2026-12-01",
+    "pollutant": "O3",
+    "aqi": 25,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Painted Canyon",
+    "state": "ND",
+    "near": "thro-painted-canyon",
     "side": "forest",
     "region": "thro",
     "source": "open-meteo",
@@ -88,39 +103,9 @@
     "side": "forest",
     "region": "thro",
     "source": "open-meteo",
-    "date": "2026-11-29",
+    "date": "2026-12-01",
     "pollutant": "O3",
-    "aqi": 29,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Painted Canyon",
-    "state": "ND",
-    "near": "thro-painted-canyon",
-    "side": "forest",
-    "region": "thro",
-    "source": "open-meteo",
-    "date": "2026-11-30",
-    "pollutant": "O3",
-    "aqi": 21,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "North Unit Visitor Center",
-    "state": "ND",
-    "near": "thro-north",
-    "side": "forest",
-    "region": "thro",
-    "source": "open-meteo",
-    "date": "2026-11-29",
-    "pollutant": "PM2.5",
-    "aqi": 34,
+    "aqi": 22,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -135,16 +120,31 @@
     "source": "open-meteo",
     "date": "2026-11-30",
     "pollutant": "PM2.5",
-    "aqi": 45,
+    "aqi": 32,
     "category": "Good",
     "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "North Unit Visitor Center",
+    "state": "ND",
+    "near": "thro-north",
+    "side": "forest",
+    "region": "thro",
+    "source": "open-meteo",
+    "date": "2026-12-01",
+    "pollutant": "PM2.5",
+    "aqi": 54,
+    "category": "Moderate",
+    "level": 2,
     "actionDay": false,
     "discussion": ""
    }
   ]
  },
  "birds": {
-  "status": "ok",
+  "status": "stale",
   "list": [
    {
     "code": "amecro",
@@ -278,6 +278,7 @@
     "notable": false,
     "near": "North Unit Visitor Center"
    }
-  ]
+  ],
+  "staleSince": "2026-11-30T13:58:09Z"
  }
 }

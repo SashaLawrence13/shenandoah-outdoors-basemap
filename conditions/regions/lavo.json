@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-30T00:26:26Z",
+ "fetchedAt": "2026-11-30T13:58:09Z",
  "region": "lavo",
  "air": {
   "status": "ok",
@@ -14,10 +14,10 @@
     "lat": 40.4378,
     "lon": -121.5337,
     "pollutant": "O3",
-    "aqi": 36,
+    "aqi": 32,
     "category": "Good",
     "level": 1,
-    "observed": "2026-11-29 16:00 local"
+    "observed": "2026-11-30 5:00 local"
    },
    {
     "area": "Manzanita Lake",
@@ -29,10 +29,10 @@
     "lat": 40.5375,
     "lon": -121.5636,
     "pollutant": "O3",
-    "aqi": 36,
+    "aqi": 32,
     "category": "Good",
     "level": 1,
-    "observed": "2026-11-29 16:00 local"
+    "observed": "2026-11-30 5:00 local"
    },
    {
     "area": "Butte Lake",
@@ -43,11 +43,11 @@
     "source": "open-meteo",
     "lat": 40.564,
     "lon": -121.302,
-    "pollutant": "PM2.5",
-    "aqi": 46,
+    "pollutant": "O3",
+    "aqi": 34,
     "category": "Good",
     "level": 1,
-    "observed": "2026-11-29 16:00 local"
+    "observed": "2026-11-30 5:00 local"
    },
    {
     "area": "Warner Valley",
@@ -58,11 +58,11 @@
     "source": "open-meteo",
     "lat": 40.4419,
     "lon": -121.3935,
-    "pollutant": "PM2.5",
-    "aqi": 46,
+    "pollutant": "O3",
+    "aqi": 34,
     "category": "Good",
     "level": 1,
-    "observed": "2026-11-29 16:00 local"
+    "observed": "2026-11-30 5:00 local"
    }
   ],
   "forecasts": [
@@ -73,9 +73,9 @@
     "side": "forest",
     "region": "lavo",
     "source": "open-meteo",
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "pollutant": "O3",
-    "aqi": 38,
+    "aqi": 35,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -88,22 +88,7 @@
     "side": "forest",
     "region": "lavo",
     "source": "open-meteo",
-    "date": "2026-11-30",
-    "pollutant": "O3",
-    "aqi": 34,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Manzanita Lake",
-    "state": "CA",
-    "near": "lavo-manzanita",
-    "side": "forest",
-    "region": "lavo",
-    "source": "open-meteo",
-    "date": "2026-11-29",
+    "date": "2026-12-01",
     "pollutant": "O3",
     "aqi": 38,
     "category": "Good",
@@ -120,22 +105,22 @@
     "source": "open-meteo",
     "date": "2026-11-30",
     "pollutant": "O3",
-    "aqi": 34,
+    "aqi": 35,
     "category": "Good",
     "level": 1,
     "actionDay": false,
     "discussion": ""
    },
    {
-    "area": "Butte Lake",
+    "area": "Manzanita Lake",
     "state": "CA",
-    "near": "lavo-butte-lake",
+    "near": "lavo-manzanita",
     "side": "forest",
     "region": "lavo",
     "source": "open-meteo",
-    "date": "2026-11-29",
-    "pollutant": "PM2.5",
-    "aqi": 47,
+    "date": "2026-12-01",
+    "pollutant": "O3",
+    "aqi": 38,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -150,22 +135,22 @@
     "source": "open-meteo",
     "date": "2026-11-30",
     "pollutant": "O3",
-    "aqi": 35,
+    "aqi": 37,
     "category": "Good",
     "level": 1,
     "actionDay": false,
     "discussion": ""
    },
    {
-    "area": "Warner Valley",
+    "area": "Butte Lake",
     "state": "CA",
-    "near": "lavo-warner",
+    "near": "lavo-butte-lake",
     "side": "forest",
     "region": "lavo",
     "source": "open-meteo",
-    "date": "2026-11-29",
-    "pollutant": "PM2.5",
-    "aqi": 47,
+    "date": "2026-12-01",
+    "pollutant": "O3",
+    "aqi": 39,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -180,7 +165,22 @@
     "source": "open-meteo",
     "date": "2026-11-30",
     "pollutant": "O3",
-    "aqi": 35,
+    "aqi": 37,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Warner Valley",
+    "state": "CA",
+    "near": "lavo-warner",
+    "side": "forest",
+    "region": "lavo",
+    "source": "open-meteo",
+    "date": "2026-12-01",
+    "pollutant": "O3",
+    "aqi": 39,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -189,7 +189,7 @@
   ]
  },
  "birds": {
-  "status": "ok",
+  "status": "stale",
   "list": [
    {
     "code": "amedip",
@@ -407,6 +407,7 @@
     "notable": false,
     "near": "Southwest entrance"
    }
-  ]
+  ],
+  "staleSince": "2026-11-30T13:58:09Z"
  }
 }

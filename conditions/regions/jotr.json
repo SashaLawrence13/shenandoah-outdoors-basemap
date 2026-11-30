@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-30T00:26:26Z",
+ "fetchedAt": "2026-11-30T13:58:09Z",
  "region": "jotr",
  "air": {
   "status": "ok",
@@ -14,10 +14,10 @@
     "lat": 34.1283,
     "lon": -116.0369,
     "pollutant": "PM2.5",
-    "aqi": 46,
-    "category": "Good",
-    "level": 1,
-    "observed": "2026-11-29 16:00 local"
+    "aqi": 52,
+    "category": "Moderate",
+    "level": 2,
+    "observed": "2026-11-30 5:00 local"
    },
    {
     "area": "Hidden Valley",
@@ -29,10 +29,10 @@
     "lat": 34.0126,
     "lon": -116.1685,
     "pollutant": "PM2.5",
-    "aqi": 46,
-    "category": "Good",
-    "level": 1,
-    "observed": "2026-11-29 16:00 local"
+    "aqi": 52,
+    "category": "Moderate",
+    "level": 2,
+    "observed": "2026-11-30 5:00 local"
    },
    {
     "area": "Keys View",
@@ -44,10 +44,10 @@
     "lat": 33.9268,
     "lon": -116.1874,
     "pollutant": "PM2.5",
-    "aqi": 46,
-    "category": "Good",
-    "level": 1,
-    "observed": "2026-11-29 16:00 local"
+    "aqi": 52,
+    "category": "Moderate",
+    "level": 2,
+    "observed": "2026-11-30 5:00 local"
    },
    {
     "area": "Cottonwood Spring",
@@ -62,7 +62,7 @@
     "aqi": 58,
     "category": "Moderate",
     "level": 2,
-    "observed": "2026-11-29 16:00 local"
+    "observed": "2026-11-30 5:00 local"
    }
   ],
   "forecasts": [
@@ -73,9 +73,9 @@
     "side": "forest",
     "region": "jotr",
     "source": "open-meteo",
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "pollutant": "PM2.5",
-    "aqi": 52,
+    "aqi": 57,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -88,22 +88,7 @@
     "side": "forest",
     "region": "jotr",
     "source": "open-meteo",
-    "date": "2026-11-30",
-    "pollutant": "PM2.5",
-    "aqi": 60,
-    "category": "Moderate",
-    "level": 2,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Hidden Valley",
-    "state": "CA",
-    "near": "jotr-hidden-valley",
-    "side": "forest",
-    "region": "jotr",
-    "source": "open-meteo",
-    "date": "2026-11-29",
+    "date": "2026-12-01",
     "pollutant": "PM2.5",
     "aqi": 52,
     "category": "Moderate",
@@ -120,7 +105,22 @@
     "source": "open-meteo",
     "date": "2026-11-30",
     "pollutant": "PM2.5",
-    "aqi": 60,
+    "aqi": 57,
+    "category": "Moderate",
+    "level": 2,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Hidden Valley",
+    "state": "CA",
+    "near": "jotr-hidden-valley",
+    "side": "forest",
+    "region": "jotr",
+    "source": "open-meteo",
+    "date": "2026-12-01",
+    "pollutant": "PM2.5",
+    "aqi": 52,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -133,9 +133,9 @@
     "side": "forest",
     "region": "jotr",
     "source": "open-meteo",
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "pollutant": "PM2.5",
-    "aqi": 52,
+    "aqi": 57,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -145,6 +145,21 @@
     "area": "Keys View",
     "state": "CA",
     "near": "jotr-keys-view",
+    "side": "forest",
+    "region": "jotr",
+    "source": "open-meteo",
+    "date": "2026-12-01",
+    "pollutant": "PM2.5",
+    "aqi": 52,
+    "category": "Moderate",
+    "level": 2,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Cottonwood Spring",
+    "state": "CA",
+    "near": "jotr-cottonwood",
     "side": "forest",
     "region": "jotr",
     "source": "open-meteo",
@@ -163,24 +178,9 @@
     "side": "forest",
     "region": "jotr",
     "source": "open-meteo",
-    "date": "2026-11-29",
+    "date": "2026-12-01",
     "pollutant": "PM2.5",
-    "aqi": 61,
-    "category": "Moderate",
-    "level": 2,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Cottonwood Spring",
-    "state": "CA",
-    "near": "jotr-cottonwood",
-    "side": "forest",
-    "region": "jotr",
-    "source": "open-meteo",
-    "date": "2026-11-30",
-    "pollutant": "PM2.5",
-    "aqi": 70,
+    "aqi": 56,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -189,7 +189,7 @@
   ]
  },
  "birds": {
-  "status": "ok",
+  "status": "stale",
   "list": [
    {
     "code": "cowscj1",
@@ -983,6 +983,7 @@
     "notable": false,
     "near": "Keys View"
    }
-  ]
+  ],
+  "staleSince": "2026-11-30T13:58:09Z"
  }
 }
