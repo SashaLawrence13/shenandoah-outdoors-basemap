@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-30T13:58:09Z",
+ "fetchedAt": "2026-12-01T05:53:24Z",
  "region": "viis",
  "air": {
   "status": "ok",
@@ -14,10 +14,10 @@
     "lat": 18.3328,
     "lon": -64.7937,
     "pollutant": "PM2.5",
-    "aqi": 29,
+    "aqi": 35,
     "category": "Good",
     "level": 1,
-    "observed": "2026-11-30 9:00 local"
+    "observed": "2026-12-01 1:00 local"
    },
    {
     "area": "Salt Pond Bay",
@@ -29,10 +29,10 @@
     "lat": 18.3121,
     "lon": -64.7079,
     "pollutant": "PM2.5",
-    "aqi": 29,
+    "aqi": 35,
     "category": "Good",
     "level": 1,
-    "observed": "2026-11-30 9:00 local"
+    "observed": "2026-12-01 1:00 local"
    }
   ],
   "forecasts": [
@@ -43,9 +43,9 @@
     "side": "forest",
     "region": "viis",
     "source": "open-meteo",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "pollutant": "PM2.5",
-    "aqi": 33,
+    "aqi": 46,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -58,26 +58,11 @@
     "side": "forest",
     "region": "viis",
     "source": "open-meteo",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "pollutant": "PM2.5",
-    "aqi": 48,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Salt Pond Bay",
-    "state": "VI",
-    "near": "viis-south-shore",
-    "side": "forest",
-    "region": "viis",
-    "source": "open-meteo",
-    "date": "2026-11-30",
-    "pollutant": "PM2.5",
-    "aqi": 33,
-    "category": "Good",
-    "level": 1,
+    "aqi": 51,
+    "category": "Moderate",
+    "level": 2,
     "actionDay": false,
     "discussion": ""
    },
@@ -90,16 +75,31 @@
     "source": "open-meteo",
     "date": "2026-12-01",
     "pollutant": "PM2.5",
-    "aqi": 48,
+    "aqi": 46,
     "category": "Good",
     "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Salt Pond Bay",
+    "state": "VI",
+    "near": "viis-south-shore",
+    "side": "forest",
+    "region": "viis",
+    "source": "open-meteo",
+    "date": "2026-12-02",
+    "pollutant": "PM2.5",
+    "aqi": 51,
+    "category": "Moderate",
+    "level": 2,
     "actionDay": false,
     "discussion": ""
    }
   ]
  },
  "birds": {
-  "status": "stale",
+  "status": "ok",
   "list": [
    {
     "code": "afcdov1",
@@ -138,26 +138,38 @@
     "near": "Cruz Bay Visitor Center"
    },
    {
+    "code": "amekes",
+    "name": "American Kestrel",
+    "sci": "Falco sparverius",
+    "count": 1,
+    "seen": "2026-11-30 13:29",
+    "place": "Virgin Islands NP--Honeymoon Beach",
+    "lat": 18.34,
+    "lon": -64.791,
+    "notable": false,
+    "near": "Cruz Bay Visitor Center"
+   },
+   {
     "code": "ameoys",
     "name": "American Oystercatcher",
     "sci": "Haematopus palliatus",
     "count": 1,
-    "seen": "2026-11-24 19:14",
-    "place": "Virgin Islands NP--Cinnamon Bay",
-    "lat": 18.354,
-    "lon": -64.756,
+    "seen": "2026-11-26 07:30",
+    "place": "Perseverance Bay",
+    "lat": 18.352,
+    "lon": -64.996,
     "notable": false,
-    "near": "Salt Pond Bay"
+    "near": "Cruz Bay Visitor Center"
    },
    {
     "code": "amered",
     "name": "American Redstart",
     "sci": "Setophaga ruticilla",
-    "count": 1,
-    "seen": "2026-11-28 08:57",
-    "place": "Magen's Bay",
+    "count": 4,
+    "seen": "2026-11-30 07:50",
+    "place": "Magen's Bay Trail",
     "lat": 18.363,
-    "lon": -64.924,
+    "lon": -64.922,
     "notable": false,
     "near": "Cruz Bay Visitor Center"
    },
@@ -165,13 +177,25 @@
     "code": "anchum1",
     "name": "Antillean Crested Hummingbird",
     "sci": "Orthorhyncus cristatus",
-    "count": 1,
-    "seen": "2026-11-29 08:17",
-    "place": "Mandahl Bay Beach, Salt Pond and Lagoon",
-    "lat": 18.361,
-    "lon": -64.895,
+    "count": 3,
+    "seen": "2026-11-29 14:55",
+    "place": "Magen's Bay",
+    "lat": 18.363,
+    "lon": -64.924,
     "notable": false,
-    "near": "Salt Pond Bay"
+    "near": "Cruz Bay Visitor Center"
+   },
+   {
+    "code": "banana",
+    "name": "Bananaquit",
+    "sci": "Coereba flaveola",
+    "count": 1,
+    "seen": "2026-11-30 13:29",
+    "place": "Virgin Islands NP--Honeymoon Beach",
+    "lat": 18.34,
+    "lon": -64.791,
+    "notable": false,
+    "near": "Cruz Bay Visitor Center"
    },
    {
     "code": "barswa",
@@ -219,7 +243,7 @@
     "lat": 18.321,
     "lon": -64.878,
     "notable": false,
-    "near": "Salt Pond Bay"
+    "near": "Cruz Bay Visitor Center"
    },
    {
     "code": "bknsti",
@@ -231,7 +255,7 @@
     "lat": 18.32,
     "lon": -64.864,
     "notable": false,
-    "near": "Salt Pond Bay"
+    "near": "Cruz Bay Visitor Center"
    },
    {
     "code": "brqdov1",
@@ -243,29 +267,29 @@
     "lat": 18.351,
     "lon": -64.752,
     "notable": false,
-    "near": "Salt Pond Bay"
+    "near": "Cruz Bay Visitor Center"
    },
    {
     "code": "brnboo",
     "name": "Brown Booby",
     "sci": "Sula leucogaster",
-    "count": 1,
-    "seen": "2026-11-28 16:04",
-    "place": "Maho Bay",
-    "lat": 18.358,
-    "lon": -64.745,
+    "count": 2,
+    "seen": "2026-11-30 13:29",
+    "place": "Virgin Islands NP--Honeymoon Beach",
+    "lat": 18.34,
+    "lon": -64.791,
     "notable": false,
-    "near": "Salt Pond Bay"
+    "near": "Cruz Bay Visitor Center"
    },
    {
     "code": "brnpel",
     "name": "Brown Pelican",
     "sci": "Pelecanus occidentalis",
-    "count": 10,
-    "seen": "2026-11-29 10:37",
-    "place": "Mandahl Salt Pond",
-    "lat": 18.36,
-    "lon": -64.894,
+    "count": 1,
+    "seen": "2026-11-30 07:50",
+    "place": "Magen's Bay Trail",
+    "lat": 18.363,
+    "lon": -64.922,
     "notable": false,
     "near": "Cruz Bay Visitor Center"
    },
@@ -291,7 +315,7 @@
     "lat": 18.363,
     "lon": -64.924,
     "notable": false,
-    "near": "Salt Pond Bay"
+    "near": "Cruz Bay Visitor Center"
    },
    {
     "code": "eucdov",
@@ -306,6 +330,18 @@
     "near": "Cruz Bay Visitor Center"
    },
    {
+    "code": "grykin",
+    "name": "Gray Kingbird",
+    "sci": "Tyrannus dominicensis",
+    "count": 1,
+    "seen": "2026-11-30 07:50",
+    "place": "Magen's Bay Trail",
+    "lat": 18.363,
+    "lon": -64.922,
+    "notable": false,
+    "near": "Cruz Bay Visitor Center"
+   },
+   {
     "code": "grbher3",
     "name": "Great Blue Heron",
     "sci": "Ardea herodias",
@@ -315,7 +351,7 @@
     "lat": 18.363,
     "lon": -64.922,
     "notable": false,
-    "near": "Salt Pond Bay"
+    "near": "Cruz Bay Visitor Center"
    },
    {
     "code": "greegr",
@@ -339,7 +375,7 @@
     "lat": 18.365,
     "lon": -64.743,
     "notable": false,
-    "near": "Salt Pond Bay"
+    "near": "Cruz Bay Visitor Center"
    },
    {
     "code": "grnher",
@@ -357,13 +393,13 @@
     "code": "grtcar1",
     "name": "Green-throated Carib",
     "sci": "Eulampis holosericeus",
-    "count": 2,
-    "seen": "2026-11-28 08:57",
-    "place": "Magen's Bay",
+    "count": 1,
+    "seen": "2026-11-30 07:50",
+    "place": "Magen's Bay Trail",
     "lat": 18.363,
-    "lon": -64.924,
+    "lon": -64.922,
     "notable": false,
-    "near": "Salt Pond Bay"
+    "near": "Cruz Bay Visitor Center"
    },
    {
     "code": "helgui",
@@ -374,6 +410,18 @@
     "place": "Frank Pond",
     "lat": 18.328,
     "lon": -64.798,
+    "notable": false,
+    "near": "Cruz Bay Visitor Center"
+   },
+   {
+    "code": "hoowar",
+    "name": "Hooded Warbler",
+    "sci": "Setophaga citrina",
+    "count": 1,
+    "seen": "2026-11-29 14:55",
+    "place": "Magen's Bay",
+    "lat": 18.363,
+    "lon": -64.924,
     "notable": false,
     "near": "Cruz Bay Visitor Center"
    },
@@ -390,6 +438,18 @@
     "near": "Cruz Bay Visitor Center"
    },
    {
+    "code": "leabul1",
+    "name": "Lesser Antillean Bullfinch",
+    "sci": "Loxigilla noctis",
+    "count": 1,
+    "seen": "2026-11-29 14:55",
+    "place": "Magen's Bay",
+    "lat": 18.363,
+    "lon": -64.924,
+    "notable": false,
+    "near": "Cruz Bay Visitor Center"
+   },
+   {
     "code": "lesyel",
     "name": "Lesser Yellowlegs",
     "sci": "Tringa flavipes",
@@ -399,7 +459,7 @@
     "lat": 18.366,
     "lon": -64.742,
     "notable": false,
-    "near": "Salt Pond Bay"
+    "near": "Cruz Bay Visitor Center"
    },
    {
     "code": "libher",
@@ -417,11 +477,11 @@
     "code": "magfri",
     "name": "Magnificent Frigatebird",
     "sci": "Fregata magnificens",
-    "count": 2,
-    "seen": "2026-11-29 10:37",
-    "place": "Mandahl Salt Pond",
-    "lat": 18.36,
-    "lon": -64.894,
+    "count": 3,
+    "seen": "2026-11-30 13:29",
+    "place": "Virgin Islands NP--Honeymoon Beach",
+    "lat": 18.34,
+    "lon": -64.791,
     "notable": false,
     "near": "Cruz Bay Visitor Center"
    },
@@ -435,26 +495,14 @@
     "lat": 18.312,
     "lon": -64.707,
     "notable": false,
-    "near": "Salt Pond Bay"
+    "near": "Cruz Bay Visitor Center"
    },
    {
     "code": "manwar1",
     "name": "Mangrove Yellow Warbler",
     "sci": "Setophaga petechia",
     "count": 1,
-    "seen": "2026-11-28 08:28",
-    "place": "Magen's Bay Trail",
-    "lat": 18.363,
-    "lon": -64.922,
-    "notable": false,
-    "near": "Salt Pond Bay"
-   },
-   {
-    "code": "norpar",
-    "name": "Northern Parula",
-    "sci": "Setophaga americana",
-    "count": 1,
-    "seen": "2026-11-28 07:55",
+    "seen": "2026-11-29 14:55",
     "place": "Magen's Bay",
     "lat": 18.363,
     "lon": -64.924,
@@ -465,13 +513,13 @@
     "code": "norwat",
     "name": "Northern Waterthrush",
     "sci": "Parkesia noveboracensis",
-    "count": 1,
-    "seen": "2026-11-28 08:57",
-    "place": "Magen's Bay",
+    "count": 2,
+    "seen": "2026-11-30 07:50",
+    "place": "Magen's Bay Trail",
     "lat": 18.363,
-    "lon": -64.924,
+    "lon": -64.922,
     "notable": false,
-    "near": "Salt Pond Bay"
+    "near": "Cruz Bay Visitor Center"
    },
    {
     "code": "osprey",
@@ -483,7 +531,31 @@
     "lat": 18.353,
     "lon": -64.768,
     "notable": false,
-    "near": "Salt Pond Bay"
+    "near": "Cruz Bay Visitor Center"
+   },
+   {
+    "code": "peethr1",
+    "name": "Pearly-eyed Thrasher",
+    "sci": "Margarops fuscatus",
+    "count": 2,
+    "seen": "2026-11-30 13:29",
+    "place": "Virgin Islands NP--Honeymoon Beach",
+    "lat": 18.34,
+    "lon": -64.791,
+    "notable": false,
+    "near": "Cruz Bay Visitor Center"
+   },
+   {
+    "code": "prawar",
+    "name": "Prairie Warbler",
+    "sci": "Setophaga discolor",
+    "count": 1,
+    "seen": "2026-11-30 07:50",
+    "place": "Magen's Bay Trail",
+    "lat": 18.363,
+    "lon": -64.922,
+    "notable": false,
+    "near": "Cruz Bay Visitor Center"
    },
    {
     "code": "rebtro",
@@ -525,11 +597,23 @@
     "code": "royter1",
     "name": "Royal Tern",
     "sci": "Thalasseus maximus",
-    "count": 1,
-    "seen": "2026-11-29 10:37",
-    "place": "Mandahl Salt Pond",
-    "lat": 18.36,
-    "lon": -64.894,
+    "count": 2,
+    "seen": "2026-11-29 14:55",
+    "place": "Magen's Bay",
+    "lat": 18.363,
+    "lon": -64.924,
+    "notable": false,
+    "near": "Cruz Bay Visitor Center"
+   },
+   {
+    "code": "scnpig1",
+    "name": "Scaly-naped Pigeon",
+    "sci": "Patagioenas squamosa",
+    "count": 5,
+    "seen": "2026-11-30 07:50",
+    "place": "Magen's Bay Trail",
+    "lat": 18.363,
+    "lon": -64.922,
     "notable": false,
     "near": "Cruz Bay Visitor Center"
    },
@@ -543,14 +627,14 @@
     "lat": 18.363,
     "lon": -64.73,
     "notable": false,
-    "near": "Salt Pond Bay"
+    "near": "Cruz Bay Visitor Center"
    },
    {
     "code": "sposan",
     "name": "Spotted Sandpiper",
     "sci": "Actitis macularius",
     "count": 1,
-    "seen": "2026-11-27 16:58",
+    "seen": "2026-11-30 07:50",
     "place": "Magen's Bay Trail",
     "lat": 18.363,
     "lon": -64.922,
@@ -579,7 +663,7 @@
     "lat": 18.426,
     "lon": -64.661,
     "notable": false,
-    "near": "Salt Pond Bay"
+    "near": "Cruz Bay Visitor Center"
    },
    {
     "code": "ycnher",
@@ -591,9 +675,20 @@
     "lat": 18.365,
     "lon": -64.743,
     "notable": false,
-    "near": "Salt Pond Bay"
+    "near": "Cruz Bay Visitor Center"
+   },
+   {
+    "code": "zendov",
+    "name": "Zenaida Dove",
+    "sci": "Zenaida aurita",
+    "count": 1,
+    "seen": "2026-11-30 13:29",
+    "place": "Virgin Islands NP--Honeymoon Beach",
+    "lat": 18.34,
+    "lon": -64.791,
+    "notable": false,
+    "near": "Cruz Bay Visitor Center"
    }
-  ],
-  "staleSince": "2026-11-30T13:58:09Z"
+  ]
  }
 }
