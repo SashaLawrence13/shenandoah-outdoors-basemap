@@ -19,7 +19,9 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    # 25: a hung conditions fetch (11-18 20:40, cancelled at 15 with fresh alerts unpublished) now stops at its own
+    # limit below and the rest still publishes.
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
@@ -52,6 +54,9 @@ jobs:
           WINDY_WEBCAMS_KEY: ${{ secrets.WINDY_WEBCAMS_KEY }}
         run: python3 scripts/fetch_park.py
       - name: Fetch conditions (fires, air quality, recent birds; per-region files from scripts/conditions_regions.json)
+        # Normally under 3 minutes. If a source hangs, keep the last published conditions and still publish the alerts.
+        continue-on-error: true
+        timeout-minutes: 8
         env:
           FIRMS_MAP_KEY: ${{ secrets.FIRMS_MAP_KEY }}
           AIRNOW_API_KEY: ${{ secrets.AIRNOW_API_KEY }}
