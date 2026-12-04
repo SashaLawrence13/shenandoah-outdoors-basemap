@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-04T15:02:10Z",
+ "fetchedAt": "2026-12-04T22:36:55Z",
  "region": "jotr",
  "air": {
   "status": "ok",
@@ -13,11 +13,11 @@
     "source": "open-meteo",
     "lat": 34.1283,
     "lon": -116.0369,
-    "pollutant": "PM2.5",
-    "aqi": 46,
+    "pollutant": "O3",
+    "aqi": 32,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-04 7:00 local"
+    "observed": "2026-12-04 14:00 local"
    },
    {
     "area": "Hidden Valley",
@@ -28,11 +28,11 @@
     "source": "open-meteo",
     "lat": 34.0126,
     "lon": -116.1685,
-    "pollutant": "PM2.5",
-    "aqi": 46,
+    "pollutant": "O3",
+    "aqi": 32,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-04 7:00 local"
+    "observed": "2026-12-04 14:00 local"
    },
    {
     "area": "Keys View",
@@ -43,11 +43,11 @@
     "source": "open-meteo",
     "lat": 33.9268,
     "lon": -116.1874,
-    "pollutant": "PM2.5",
-    "aqi": 46,
+    "pollutant": "O3",
+    "aqi": 32,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-04 7:00 local"
+    "observed": "2026-12-04 14:00 local"
    },
    {
     "area": "Cottonwood Spring",
@@ -59,10 +59,10 @@
     "lat": 33.7375,
     "lon": -115.8106,
     "pollutant": "PM2.5",
-    "aqi": 51,
-    "category": "Moderate",
-    "level": 2,
-    "observed": "2026-12-04 7:00 local"
+    "aqi": 40,
+    "category": "Good",
+    "level": 1,
+    "observed": "2026-12-04 14:00 local"
    }
   ],
   "forecasts": [
@@ -180,7 +180,7 @@
     "source": "open-meteo",
     "date": "2026-12-05",
     "pollutant": "PM2.5",
-    "aqi": 50,
+    "aqi": 46,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -191,18 +191,6 @@
  "birds": {
   "status": "ok",
   "list": [
-   {
-    "code": "caltow",
-    "name": "California Towhee",
-    "sci": "Melozone crissalis",
-    "count": 2,
-    "seen": "2026-11-30 07:07",
-    "place": "Joshua Tree NP--Black Rock Campground",
-    "lat": 34.074,
-    "lon": -116.391,
-    "notable": true,
-    "near": "Hidden Valley"
-   },
    {
     "code": "casfin",
     "name": "Cassin's Finch",
@@ -348,6 +336,18 @@
     "near": "Hidden Valley"
    },
    {
+    "code": "caltow",
+    "name": "California Towhee",
+    "sci": "Melozone crissalis",
+    "count": 2,
+    "seen": "2026-11-30 07:07",
+    "place": "Joshua Tree NP--Black Rock Campground",
+    "lat": 34.074,
+    "lon": -116.391,
+    "notable": false,
+    "near": "Hidden Valley"
+   },
+   {
     "code": "cangoo",
     "name": "Canada Goose",
     "sci": "Branta canadensis",
@@ -411,13 +411,13 @@
     "code": "coshum",
     "name": "Costa's Hummingbird",
     "sci": "Calypte costae",
-    "count": 2,
-    "seen": "2026-12-02 09:26",
-    "place": "Luckie Park",
-    "lat": 34.149,
-    "lon": -116.038,
+    "count": 1,
+    "seen": "2026-11-28 15:00",
+    "place": "Joshua Tree NP--Cottonwood Spring",
+    "lat": 33.737,
+    "lon": -115.81,
     "notable": false,
-    "near": "Twentynine Palms (Oasis of Mara)"
+    "near": "Cottonwood Spring"
    },
    {
     "code": "daejun",
@@ -480,18 +480,6 @@
     "near": "Hidden Valley"
    },
    {
-    "code": "grhowl",
-    "name": "Great Horned Owl",
-    "sci": "Bubo virginianus",
-    "count": null,
-    "seen": "2026-11-27 17:08",
-    "place": "Joshua Tree NP--Barker Dam area",
-    "lat": 34.031,
-    "lon": -116.146,
-    "notable": false,
-    "near": "Twentynine Palms (Oasis of Mara)"
-   },
-   {
     "code": "greroa",
     "name": "Greater Roadrunner",
     "sci": "Geococcyx californianus",
@@ -502,18 +490,6 @@
     "lon": -116.163,
     "notable": false,
     "near": "Twentynine Palms (Oasis of Mara)"
-   },
-   {
-    "code": "herthr",
-    "name": "Hermit Thrush",
-    "sci": "Catharus guttatus",
-    "count": 1,
-    "seen": "2026-11-27 15:41",
-    "place": "Coachella Valley Preserve, Thousand Palms Oasis",
-    "lat": 33.837,
-    "lon": -116.31,
-    "notable": false,
-    "near": "Hidden Valley"
    },
    {
     "code": "houfin",
@@ -536,18 +512,6 @@
     "place": "Luckie Park",
     "lat": 34.149,
     "lon": -116.038,
-    "notable": false,
-    "near": "Twentynine Palms (Oasis of Mara)"
-   },
-   {
-    "code": "lecthr",
-    "name": "LeConte's Thrasher",
-    "sci": "Toxostoma lecontei",
-    "count": 1,
-    "seen": "2026-11-27 13:30",
-    "place": "Joshua Tree NP--Barker Dam area",
-    "lat": 34.031,
-    "lon": -116.146,
     "notable": false,
     "near": "Twentynine Palms (Oasis of Mara)"
    },
@@ -744,18 +708,6 @@
     "near": "Twentynine Palms (Oasis of Mara)"
    },
    {
-    "code": "verdin",
-    "name": "Verdin",
-    "sci": "Auriparus flaviceps",
-    "count": 1,
-    "seen": "2026-11-30 07:07",
-    "place": "Joshua Tree NP--Black Rock Campground",
-    "lat": 34.074,
-    "lon": -116.391,
-    "notable": false,
-    "near": "Hidden Valley"
-   },
-   {
     "code": "wesblu",
     "name": "Western Bluebird",
     "sci": "Sialia mexicana",
@@ -797,18 +749,6 @@
     "sci": "Aeronautes saxatalis",
     "count": 6,
     "seen": "2026-11-29 12:01",
-    "place": "Coachella Valley Preserve, Thousand Palms Oasis",
-    "lat": 33.837,
-    "lon": -116.31,
-    "notable": false,
-    "near": "Hidden Valley"
-   },
-   {
-    "code": "whwdov",
-    "name": "White-winged Dove",
-    "sci": "Zenaida asiatica",
-    "count": 1,
-    "seen": "2026-11-27 15:41",
     "place": "Coachella Valley Preserve, Thousand Palms Oasis",
     "lat": 33.837,
     "lon": -116.31,
