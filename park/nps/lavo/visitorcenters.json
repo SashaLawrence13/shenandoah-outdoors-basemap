@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-26T17:05:58Z",
+ "fetchedAt": "2026-12-04T04:38:03Z",
  "parkCode": "lavo",
  "endpoint": "visitorcenters",
  "total": 2,
@@ -304,22 +304,24 @@
     {
      "exceptions": [
       {
-       "exceptionHours": {},
-       "startDate": "2027-11-11",
-       "name": "Veterans Day CLOSED",
-       "endDate": "2027-11-11"
+       "exceptionHours": {
+        "wednesday": "Closed",
+        "monday": "Closed",
+        "thursday": "Closed",
+        "sunday": "9:30AM - 4:30PM",
+        "tuesday": "Closed",
+        "friday": "9:30AM - 4:30PM",
+        "saturday": "9:30AM - 4:30PM"
+       },
+       "startDate": "2026-11-02",
+       "name": "Off-Season Hours",
+       "endDate": "2027-05-21"
       },
       {
        "exceptionHours": {},
-       "startDate": "2027-11-11",
-       "name": "Closed Veterans Day",
-       "endDate": "2027-11-11"
-      },
-      {
-       "exceptionHours": {},
-       "startDate": "2026-11-26",
-       "name": "Thanksgiving Day CLOSED",
-       "endDate": "2026-11-26"
+       "startDate": "2027-11-26",
+       "name": "Thanksgiving Day",
+       "endDate": "2027-11-26"
       },
       {
        "exceptionHours": {
@@ -331,35 +333,29 @@
         "friday": "Closed",
         "saturday": "Closed"
        },
-       "startDate": "2026-11-26",
-       "name": "Closed Thanksgiving Day",
-       "endDate": "2026-11-26"
+       "startDate": "2027-11-26",
+       "name": "Thanksgiving",
+       "endDate": "2027-11-26"
       },
       {
-       "exceptionHours": {},
+       "exceptionHours": {
+        "wednesday": "Closed",
+        "monday": "Closed",
+        "thursday": "Closed",
+        "sunday": "Closed",
+        "tuesday": "Closed",
+        "friday": "Closed",
+        "saturday": "Closed"
+       },
        "startDate": "2026-12-25",
-       "name": "Christmas Day CLOSED",
+       "name": "Christmas Day",
        "endDate": "2026-12-25"
       },
       {
        "exceptionHours": {},
-       "startDate": "2027-01-01",
-       "name": "New Year's Day CLOSED",
-       "endDate": "2027-01-01"
-      },
-      {
-       "exceptionHours": {
-        "wednesday": "Closed",
-        "monday": "Closed",
-        "thursday": "Closed",
-        "sunday": "Closed",
-        "tuesday": "Closed",
-        "friday": "Closed",
-        "saturday": "Closed"
-       },
-       "startDate": "2027-01-18",
-       "name": "Closed Martin Luther King Jr Day",
-       "endDate": "2027-01-18"
+       "startDate": "2026-12-25",
+       "name": "Christmas Day",
+       "endDate": "2026-12-25"
       },
       {
        "exceptionHours": {
@@ -378,20 +374,6 @@
       {
        "exceptionHours": {
         "wednesday": "Closed",
-        "monday": "Closed",
-        "thursday": "Closed",
-        "sunday": "Closed",
-        "tuesday": "Closed",
-        "friday": "Closed",
-        "saturday": "Closed"
-       },
-       "startDate": "2027-02-15",
-       "name": "Closed Presidents Day",
-       "endDate": "2027-02-15"
-      },
-      {
-       "exceptionHours": {
-        "wednesday": "Closed",
         "monday": "9:30AM - 4:30PM",
         "thursday": "Closed",
         "sunday": "Closed",
@@ -402,6 +384,20 @@
        "startDate": "2027-02-15",
        "name": "Presidents Day",
        "endDate": "2027-02-15"
+      },
+      {
+       "exceptionHours": {
+        "wednesday": "9:30AM - 4:30PM",
+        "monday": "Closed",
+        "thursday": "Closed",
+        "sunday": "Closed",
+        "tuesday": "Closed",
+        "friday": "Closed",
+        "saturday": "Closed"
+       },
+       "startDate": "2027-11-11",
+       "name": "Veterans Day",
+       "endDate": "2027-11-11"
       }
      ],
      "description": "Typical standard hours during the busy summer months. Hours may vary based on weather conditions, emergency situations, and staffing.",
