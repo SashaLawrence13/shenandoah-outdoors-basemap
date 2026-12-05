@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-05T08:01:12Z",
+ "fetchedAt": "2026-12-05T18:09:47Z",
  "region": "maca",
  "air": {
   "status": "ok",
@@ -13,11 +13,11 @@
     "source": "open-meteo",
     "lat": 37.187,
     "lon": -86.1011,
-    "pollutant": "O3",
-    "aqi": 23,
+    "pollutant": "PM2.5",
+    "aqi": 30,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-05 2:00 local"
+    "observed": "2026-12-05 12:00 local"
    },
    {
     "area": "Big Hollow and Maple Springs",
@@ -28,29 +28,14 @@
     "source": "open-meteo",
     "lat": 37.213,
     "lon": -86.133,
-    "pollutant": "O3",
-    "aqi": 23,
+    "pollutant": "PM2.5",
+    "aqi": 30,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-05 2:00 local"
+    "observed": "2026-12-05 12:00 local"
    }
   ],
   "forecasts": [
-   {
-    "area": "Visitor center",
-    "state": "KY",
-    "near": "maca-visitor-center",
-    "side": "forest",
-    "region": "maca",
-    "source": "open-meteo",
-    "date": "2026-12-06",
-    "pollutant": "PM2.5",
-    "aqi": 38,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
    {
     "area": "Big Hollow and Maple Springs",
     "state": "KY",
@@ -60,7 +45,7 @@
     "source": "open-meteo",
     "date": "2026-12-05",
     "pollutant": "PM2.5",
-    "aqi": 31,
+    "aqi": 39,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -75,7 +60,7 @@
     "source": "open-meteo",
     "date": "2026-12-06",
     "pollutant": "PM2.5",
-    "aqi": 38,
+    "aqi": 40,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -84,7 +69,7 @@
   ]
  },
  "birds": {
-  "status": "ok",
+  "status": "stale",
   "list": [
    {
     "code": "amecro",
@@ -398,6 +383,7 @@
     "notable": false,
     "near": "Visitor center"
    }
-  ]
+  ],
+  "staleSince": "2026-12-05T18:09:47Z"
  }
 }
