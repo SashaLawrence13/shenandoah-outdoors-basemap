@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-06T07:49:38Z",
+ "fetchedAt": "2026-12-06T17:58:55Z",
  "region": "jotr",
  "air": {
   "status": "ok",
@@ -14,10 +14,10 @@
     "lat": 34.1283,
     "lon": -116.0369,
     "pollutant": "O3",
-    "aqi": 31,
+    "aqi": 24,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-05 23:00 local"
+    "observed": "2026-12-06 9:00 local"
    },
    {
     "area": "Hidden Valley",
@@ -29,10 +29,10 @@
     "lat": 34.0126,
     "lon": -116.1685,
     "pollutant": "O3",
-    "aqi": 31,
+    "aqi": 24,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-05 23:00 local"
+    "observed": "2026-12-06 9:00 local"
    },
    {
     "area": "Keys View",
@@ -44,10 +44,10 @@
     "lat": 33.9268,
     "lon": -116.1874,
     "pollutant": "O3",
-    "aqi": 31,
+    "aqi": 24,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-05 23:00 local"
+    "observed": "2026-12-06 9:00 local"
    },
    {
     "area": "Cottonwood Spring",
@@ -59,10 +59,10 @@
     "lat": 33.7375,
     "lon": -115.8106,
     "pollutant": "PM2.5",
-    "aqi": 44,
+    "aqi": 24,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-05 23:00 local"
+    "observed": "2026-12-06 9:00 local"
    }
   ],
   "forecasts": [
@@ -73,9 +73,9 @@
     "side": "forest",
     "region": "jotr",
     "source": "open-meteo",
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "pollutant": "O3",
-    "aqi": 39,
+    "aqi": 36,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -88,24 +88,9 @@
     "side": "forest",
     "region": "jotr",
     "source": "open-meteo",
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "pollutant": "O3",
-    "aqi": 36,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Hidden Valley",
-    "state": "CA",
-    "near": "jotr-hidden-valley",
-    "side": "forest",
-    "region": "jotr",
-    "source": "open-meteo",
-    "date": "2026-12-05",
-    "pollutant": "O3",
-    "aqi": 39,
+    "aqi": 35,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -127,15 +112,15 @@
     "discussion": ""
    },
    {
-    "area": "Keys View",
+    "area": "Hidden Valley",
     "state": "CA",
-    "near": "jotr-keys-view",
+    "near": "jotr-hidden-valley",
     "side": "forest",
     "region": "jotr",
     "source": "open-meteo",
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "pollutant": "O3",
-    "aqi": 39,
+    "aqi": 35,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -157,17 +142,17 @@
     "discussion": ""
    },
    {
-    "area": "Cottonwood Spring",
+    "area": "Keys View",
     "state": "CA",
-    "near": "jotr-cottonwood",
+    "near": "jotr-keys-view",
     "side": "forest",
     "region": "jotr",
     "source": "open-meteo",
-    "date": "2026-12-05",
-    "pollutant": "PM2.5",
-    "aqi": 51,
-    "category": "Moderate",
-    "level": 2,
+    "date": "2026-12-07",
+    "pollutant": "O3",
+    "aqi": 35,
+    "category": "Good",
+    "level": 1,
     "actionDay": false,
     "discussion": ""
    },
@@ -180,7 +165,22 @@
     "source": "open-meteo",
     "date": "2026-12-06",
     "pollutant": "PM2.5",
-    "aqi": 41,
+    "aqi": 40,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Cottonwood Spring",
+    "state": "CA",
+    "near": "jotr-cottonwood",
+    "side": "forest",
+    "region": "jotr",
+    "source": "open-meteo",
+    "date": "2026-12-07",
+    "pollutant": "O3",
+    "aqi": 36,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -191,6 +191,18 @@
  "birds": {
   "status": "ok",
   "list": [
+   {
+    "code": "amecro",
+    "name": "American Crow",
+    "sci": "Corvus brachyrhynchos",
+    "count": 2,
+    "seen": "2026-12-06 06:57",
+    "place": "Desert Hot Springs--Palm Springs / Joshua Tree KOA",
+    "lat": 33.923,
+    "lon": -116.434,
+    "notable": true,
+    "near": "Keys View"
+   },
    {
     "code": "verfly",
     "name": "Vermilion Flycatcher",
@@ -768,18 +780,6 @@
     "near": "Hidden Valley"
    },
    {
-    "code": "whbnut",
-    "name": "White-breasted Nuthatch",
-    "sci": "Sitta carolinensis",
-    "count": 1,
-    "seen": "2026-11-29 08:47",
-    "place": "Joshua Tree NP--Black Rock Campground",
-    "lat": 34.074,
-    "lon": -116.391,
-    "notable": false,
-    "near": "Hidden Valley"
-   },
-   {
     "code": "whcspa",
     "name": "White-crowned Sparrow",
     "sci": "Zonotrichia leucophrys",
@@ -790,18 +790,6 @@
     "lon": -116.04,
     "notable": false,
     "near": "Twentynine Palms (Oasis of Mara)"
-   },
-   {
-    "code": "whtswi",
-    "name": "White-throated Swift",
-    "sci": "Aeronautes saxatalis",
-    "count": 6,
-    "seen": "2026-11-29 12:01",
-    "place": "Coachella Valley Preserve, Thousand Palms Oasis",
-    "lat": 33.837,
-    "lon": -116.31,
-    "notable": false,
-    "near": "Hidden Valley"
    },
    {
     "code": "yerwar",
