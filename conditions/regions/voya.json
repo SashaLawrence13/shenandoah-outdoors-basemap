@@ -1,8 +1,8 @@
 {
- "fetchedAt": "2026-12-11T07:39:54Z",
+ "fetchedAt": "2026-12-12T02:35:59Z",
  "region": "voya",
  "air": {
-  "status": "stale",
+  "status": "ok",
   "observations": [
    {
     "area": "Rainy Lake Visitor Center",
@@ -14,10 +14,10 @@
     "lat": 48.5841,
     "lon": -93.1621,
     "pollutant": "O3",
-    "aqi": 32,
+    "aqi": 29,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-10 8:00 local"
+    "observed": "2026-12-11 20:00 local"
    },
    {
     "area": "Kabetogama Lake",
@@ -28,11 +28,11 @@
     "source": "open-meteo",
     "lat": 48.4341,
     "lon": -92.8503,
-    "pollutant": "PM2.5",
-    "aqi": 32,
+    "pollutant": "O3",
+    "aqi": 30,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-10 8:00 local"
+    "observed": "2026-12-11 20:00 local"
    },
    {
     "area": "Crane Lake and Sand Point Lake",
@@ -44,28 +44,13 @@
     "lat": 48.36,
     "lon": -92.5,
     "pollutant": "PM2.5",
-    "aqi": 32,
+    "aqi": 40,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-10 8:00 local"
+    "observed": "2026-12-11 20:00 local"
    }
   ],
   "forecasts": [
-   {
-    "area": "Rainy Lake Visitor Center",
-    "state": "MN",
-    "near": "voya-rainy-lake",
-    "side": "forest",
-    "region": "voya",
-    "source": "open-meteo",
-    "date": "2026-12-10",
-    "pollutant": "PM2.5",
-    "aqi": 37,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
    {
     "area": "Rainy Lake Visitor Center",
     "state": "MN",
@@ -82,15 +67,15 @@
     "discussion": ""
    },
    {
-    "area": "Kabetogama Lake",
+    "area": "Rainy Lake Visitor Center",
     "state": "MN",
-    "near": "voya-kabetogama",
+    "near": "voya-rainy-lake",
     "side": "forest",
     "region": "voya",
     "source": "open-meteo",
-    "date": "2026-12-10",
+    "date": "2026-12-12",
     "pollutant": "PM2.5",
-    "aqi": 38,
+    "aqi": 31,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -105,7 +90,22 @@
     "source": "open-meteo",
     "date": "2026-12-11",
     "pollutant": "O3",
-    "aqi": 33,
+    "aqi": 32,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Kabetogama Lake",
+    "state": "MN",
+    "near": "voya-kabetogama",
+    "side": "forest",
+    "region": "voya",
+    "source": "open-meteo",
+    "date": "2026-12-12",
+    "pollutant": "O3",
+    "aqi": 30,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -118,31 +118,30 @@
     "side": "forest",
     "region": "voya",
     "source": "open-meteo",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
+    "pollutant": "PM2.5",
+    "aqi": 42,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Crane Lake and Sand Point Lake",
+    "state": "MN",
+    "near": "voya-crane-lake",
+    "side": "forest",
+    "region": "voya",
+    "source": "open-meteo",
+    "date": "2026-12-12",
     "pollutant": "PM2.5",
     "aqi": 37,
     "category": "Good",
     "level": 1,
     "actionDay": false,
     "discussion": ""
-   },
-   {
-    "area": "Crane Lake and Sand Point Lake",
-    "state": "MN",
-    "near": "voya-crane-lake",
-    "side": "forest",
-    "region": "voya",
-    "source": "open-meteo",
-    "date": "2026-12-11",
-    "pollutant": "O3",
-    "aqi": 34,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
    }
-  ],
-  "staleSince": "2026-12-11T07:39:54Z"
+  ]
  },
  "birds": {
   "status": "stale",
@@ -160,6 +159,6 @@
     "near": "Rainy Lake Visitor Center"
    }
   ],
-  "staleSince": "2026-12-11T07:39:54Z"
+  "staleSince": "2026-12-12T02:35:59Z"
  }
 }

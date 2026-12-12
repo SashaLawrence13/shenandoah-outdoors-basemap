@@ -1,8 +1,8 @@
 {
- "fetchedAt": "2026-12-11T07:39:54Z",
+ "fetchedAt": "2026-12-12T02:35:59Z",
  "region": "whsa",
  "air": {
-  "status": "stale",
+  "status": "ok",
   "observations": [
    {
     "area": "White Sands Visitor Center",
@@ -13,11 +13,11 @@
     "source": "open-meteo",
     "lat": 32.7797,
     "lon": -106.1719,
-    "pollutant": "PM10",
-    "aqi": 45,
+    "pollutant": "PM2.5",
+    "aqi": 42,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-10 7:00 local"
+    "observed": "2026-12-11 19:00 local"
    },
    {
     "area": "Alkali Flat trailhead",
@@ -29,10 +29,10 @@
     "lat": 32.8205,
     "lon": -106.2731,
     "pollutant": "O3",
-    "aqi": 26,
+    "aqi": 38,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-10 7:00 local"
+    "observed": "2026-12-11 19:00 local"
    }
   ],
   "forecasts": [
@@ -43,9 +43,9 @@
     "side": "forest",
     "region": "whsa",
     "source": "open-meteo",
-    "date": "2026-12-10",
-    "pollutant": "PM10",
-    "aqi": 50,
+    "date": "2026-12-11",
+    "pollutant": "PM2.5",
+    "aqi": 42,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -58,7 +58,7 @@
     "side": "forest",
     "region": "whsa",
     "source": "open-meteo",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "pollutant": "O3",
     "aqi": 43,
     "category": "Good",
@@ -73,9 +73,9 @@
     "side": "forest",
     "region": "whsa",
     "source": "open-meteo",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "pollutant": "O3",
-    "aqi": 39,
+    "aqi": 38,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -88,16 +88,15 @@
     "side": "forest",
     "region": "whsa",
     "source": "open-meteo",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "pollutant": "O3",
-    "aqi": 39,
+    "aqi": 42,
     "category": "Good",
     "level": 1,
     "actionDay": false,
     "discussion": ""
    }
-  ],
-  "staleSince": "2026-12-11T07:39:54Z"
+  ]
  },
  "birds": {
   "status": "ok",
@@ -127,14 +126,26 @@
     "near": "White Sands Visitor Center"
    },
    {
-    "code": "crithr",
-    "name": "Crissal Thrasher",
-    "sci": "Toxostoma crissale",
+    "code": "chirav",
+    "name": "Chihuahuan Raven",
+    "sci": "Corvus cryptoleucus",
+    "count": 1,
+    "seen": "2026-12-11 14:20",
+    "place": "White Sands NP",
+    "lat": 32.783,
+    "lon": -106.188,
+    "notable": false,
+    "near": "White Sands Visitor Center"
+   },
+   {
+    "code": "comrav",
+    "name": "Common Raven",
+    "sci": "Corvus corax",
     "count": 2,
-    "seen": "2026-12-04 07:47",
-    "place": "White Sands NP--Dune Life Nature Trail",
-    "lat": 32.794,
-    "lon": -106.213,
+    "seen": "2026-12-11 14:20",
+    "place": "White Sands NP",
+    "lat": 32.783,
+    "lon": -106.188,
     "notable": false,
     "near": "White Sands Visitor Center"
    },
@@ -163,6 +174,18 @@
     "near": "White Sands Visitor Center"
    },
    {
+    "code": "houspa",
+    "name": "House Sparrow",
+    "sci": "Passer domesticus",
+    "count": 6,
+    "seen": "2026-12-11 15:02",
+    "place": "White Sands NP--Visitor Center",
+    "lat": 32.78,
+    "lon": -106.173,
+    "notable": false,
+    "near": "White Sands Visitor Center"
+   },
+   {
     "code": "logshr",
     "name": "Loggerhead Shrike",
     "sci": "Lanius ludovicianus",
@@ -175,28 +198,16 @@
     "near": "White Sands Visitor Center"
    },
    {
-    "code": "sagspa1",
-    "name": "Sagebrush Sparrow",
-    "sci": "Artemisiospiza nevadensis",
-    "count": 2,
-    "seen": "2026-12-04 07:47",
-    "place": "White Sands NP--Dune Life Nature Trail",
-    "lat": 32.794,
-    "lon": -106.213,
-    "notable": false,
-    "near": "White Sands Visitor Center"
-   },
-   {
     "code": "whcspa",
     "name": "White-crowned Sparrow",
     "sci": "Zonotrichia leucophrys",
-    "count": 1,
-    "seen": "2026-12-04 07:47",
-    "place": "White Sands NP--Dune Life Nature Trail",
-    "lat": 32.794,
-    "lon": -106.213,
+    "count": 2,
+    "seen": "2026-12-11 14:20",
+    "place": "White Sands NP",
+    "lat": 32.783,
+    "lon": -106.188,
     "notable": false,
-    "near": "Alkali Flat trailhead"
+    "near": "White Sands Visitor Center"
    }
   ]
  }

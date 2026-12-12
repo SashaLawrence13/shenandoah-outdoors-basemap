@@ -1,8 +1,8 @@
 {
- "fetchedAt": "2026-12-11T07:39:54Z",
+ "fetchedAt": "2026-12-12T02:35:59Z",
  "region": "chis",
  "air": {
-  "status": "stale",
+  "status": "ok",
   "observations": [
    {
     "area": "Scorpion Anchorage, Santa Cruz Island",
@@ -14,10 +14,10 @@
     "lat": 34.0496,
     "lon": -119.556,
     "pollutant": "O3",
-    "aqi": 33,
+    "aqi": 40,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-10 6:00 local"
+    "observed": "2026-12-11 18:00 local"
    },
    {
     "area": "East Anacapa Island",
@@ -29,10 +29,10 @@
     "lat": 34.0155,
     "lon": -119.3635,
     "pollutant": "PM2.5",
-    "aqi": 45,
+    "aqi": 37,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-10 6:00 local"
+    "observed": "2026-12-11 18:00 local"
    },
    {
     "area": "Bechers Bay, Santa Rosa Island",
@@ -43,11 +43,11 @@
     "source": "open-meteo",
     "lat": 34.0083,
     "lon": -120.0469,
-    "pollutant": "O3",
-    "aqi": 29,
+    "pollutant": "PM2.5",
+    "aqi": 49,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-10 6:00 local"
+    "observed": "2026-12-11 18:00 local"
    },
    {
     "area": "Cuyler Harbor, San Miguel Island",
@@ -59,10 +59,10 @@
     "lat": 34.0467,
     "lon": -120.3527,
     "pollutant": "PM2.5",
-    "aqi": 49,
-    "category": "Good",
-    "level": 1,
-    "observed": "2026-12-10 6:00 local"
+    "aqi": 53,
+    "category": "Moderate",
+    "level": 2,
+    "observed": "2026-12-11 18:00 local"
    },
    {
     "area": "Santa Barbara Island",
@@ -74,10 +74,10 @@
     "lat": 33.4815,
     "lon": -119.0295,
     "pollutant": "PM2.5",
-    "aqi": 38,
+    "aqi": 49,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-10 6:00 local"
+    "observed": "2026-12-11 18:00 local"
    }
   ],
   "forecasts": [
@@ -88,9 +88,9 @@
     "side": "forest",
     "region": "chis",
     "source": "open-meteo",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "pollutant": "O3",
-    "aqi": 38,
+    "aqi": 40,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -103,9 +103,9 @@
     "side": "forest",
     "region": "chis",
     "source": "open-meteo",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "pollutant": "PM2.5",
-    "aqi": 40,
+    "aqi": 43,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -118,9 +118,9 @@
     "side": "forest",
     "region": "chis",
     "source": "open-meteo",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "pollutant": "PM2.5",
-    "aqi": 50,
+    "aqi": 45,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -130,6 +130,81 @@
     "area": "East Anacapa Island",
     "state": "CA",
     "near": "chis-anacapa",
+    "side": "forest",
+    "region": "chis",
+    "source": "open-meteo",
+    "date": "2026-12-12",
+    "pollutant": "PM2.5",
+    "aqi": 55,
+    "category": "Moderate",
+    "level": 2,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Bechers Bay, Santa Rosa Island",
+    "state": "CA",
+    "near": "chis-santa-rosa",
+    "side": "forest",
+    "region": "chis",
+    "source": "open-meteo",
+    "date": "2026-12-11",
+    "pollutant": "PM2.5",
+    "aqi": 50,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Bechers Bay, Santa Rosa Island",
+    "state": "CA",
+    "near": "chis-santa-rosa",
+    "side": "forest",
+    "region": "chis",
+    "source": "open-meteo",
+    "date": "2026-12-12",
+    "pollutant": "PM2.5",
+    "aqi": 48,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Cuyler Harbor, San Miguel Island",
+    "state": "CA",
+    "near": "chis-san-miguel",
+    "side": "forest",
+    "region": "chis",
+    "source": "open-meteo",
+    "date": "2026-12-11",
+    "pollutant": "PM2.5",
+    "aqi": 55,
+    "category": "Moderate",
+    "level": 2,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Cuyler Harbor, San Miguel Island",
+    "state": "CA",
+    "near": "chis-san-miguel",
+    "side": "forest",
+    "region": "chis",
+    "source": "open-meteo",
+    "date": "2026-12-12",
+    "pollutant": "PM2.5",
+    "aqi": 47,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Santa Barbara Island",
+    "state": "CA",
+    "near": "chis-santa-barbara",
     "side": "forest",
     "region": "chis",
     "source": "open-meteo",
@@ -142,113 +217,25 @@
     "discussion": ""
    },
    {
-    "area": "Bechers Bay, Santa Rosa Island",
-    "state": "CA",
-    "near": "chis-santa-rosa",
-    "side": "forest",
-    "region": "chis",
-    "source": "open-meteo",
-    "date": "2026-12-10",
-    "pollutant": "PM2.5",
-    "aqi": 47,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Bechers Bay, Santa Rosa Island",
-    "state": "CA",
-    "near": "chis-santa-rosa",
-    "side": "forest",
-    "region": "chis",
-    "source": "open-meteo",
-    "date": "2026-12-11",
-    "pollutant": "PM2.5",
-    "aqi": 53,
-    "category": "Moderate",
-    "level": 2,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Cuyler Harbor, San Miguel Island",
-    "state": "CA",
-    "near": "chis-san-miguel",
-    "side": "forest",
-    "region": "chis",
-    "source": "open-meteo",
-    "date": "2026-12-10",
-    "pollutant": "PM2.5",
-    "aqi": 56,
-    "category": "Moderate",
-    "level": 2,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Cuyler Harbor, San Miguel Island",
-    "state": "CA",
-    "near": "chis-san-miguel",
-    "side": "forest",
-    "region": "chis",
-    "source": "open-meteo",
-    "date": "2026-12-11",
-    "pollutant": "PM2.5",
-    "aqi": 56,
-    "category": "Moderate",
-    "level": 2,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
     "area": "Santa Barbara Island",
     "state": "CA",
     "near": "chis-santa-barbara",
     "side": "forest",
     "region": "chis",
     "source": "open-meteo",
-    "date": "2026-12-10",
+    "date": "2026-12-12",
     "pollutant": "PM2.5",
-    "aqi": 51,
-    "category": "Moderate",
-    "level": 2,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Santa Barbara Island",
-    "state": "CA",
-    "near": "chis-santa-barbara",
-    "side": "forest",
-    "region": "chis",
-    "source": "open-meteo",
-    "date": "2026-12-11",
-    "pollutant": "PM2.5",
-    "aqi": 54,
+    "aqi": 59,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
     "discussion": ""
    }
-  ],
-  "staleSince": "2026-12-11T07:39:54Z"
+  ]
  },
  "birds": {
   "status": "ok",
   "list": [
-   {
-    "code": "cocboo1",
-    "name": "Cocos Booby",
-    "sci": "Sula brewsteri",
-    "count": 2,
-    "seen": "2026-12-08 14:43",
-    "place": "Hollywood Beach",
-    "lat": 34.166,
-    "lon": -119.231,
-    "notable": true,
-    "near": "East Anacapa Island"
-   },
    {
     "code": "coohaw",
     "name": "Cooper's Hawk",
@@ -634,18 +621,6 @@
     "near": "East Anacapa Island"
    },
    {
-    "code": "caltow",
-    "name": "California Towhee",
-    "sci": "Melozone crissalis",
-    "count": 1,
-    "seen": "2026-12-04 15:28",
-    "place": "Ormond Beach--Perkins Rd. access",
-    "lat": 34.138,
-    "lon": -119.184,
-    "notable": false,
-    "near": "East Anacapa Island"
-   },
-   {
     "code": "caster1",
     "name": "Caspian Tern",
     "sci": "Hydroprogne caspia",
@@ -678,6 +653,18 @@
     "place": "Ormond Beach--Arnold Rd. access",
     "lat": 34.123,
     "lon": -119.157,
+    "notable": false,
+    "near": "East Anacapa Island"
+   },
+   {
+    "code": "cocboo1",
+    "name": "Cocos Booby",
+    "sci": "Sula brewsteri",
+    "count": 2,
+    "seen": "2026-12-08 14:43",
+    "place": "Hollywood Beach",
+    "lat": 34.166,
+    "lon": -119.231,
     "notable": false,
     "near": "East Anacapa Island"
    },
@@ -834,18 +821,6 @@
     "place": "Ormond Beach--Arnold Rd. access",
     "lat": 34.123,
     "lon": -119.157,
-    "notable": false,
-    "near": "East Anacapa Island"
-   },
-   {
-    "code": "grtgra",
-    "name": "Great-tailed Grackle",
-    "sci": "Quiscalus mexicanus",
-    "count": 68,
-    "seen": "2026-12-04 15:28",
-    "place": "Ormond Beach--Perkins Rd. access",
-    "lat": 34.138,
-    "lon": -119.184,
     "notable": false,
     "near": "East Anacapa Island"
    },
