@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-12T02:35:59Z",
+ "fetchedAt": "2026-12-12T18:31:47Z",
  "region": "bisc",
  "air": {
   "status": "ok",
@@ -13,11 +13,11 @@
     "source": "open-meteo",
     "lat": 25.4646,
     "lon": -80.3349,
-    "pollutant": "O3",
-    "aqi": 41,
+    "pollutant": "PM2.5",
+    "aqi": 47,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-11 21:00 local"
+    "observed": "2026-12-12 13:00 local"
    },
    {
     "area": "Elliott Key",
@@ -28,11 +28,11 @@
     "source": "open-meteo",
     "lat": 25.4532,
     "lon": -80.1966,
-    "pollutant": "O3",
-    "aqi": 46,
+    "pollutant": "PM2.5",
+    "aqi": 42,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-11 21:00 local"
+    "observed": "2026-12-12 13:00 local"
    }
   ],
   "forecasts": [
@@ -43,9 +43,9 @@
     "side": "forest",
     "region": "bisc",
     "source": "open-meteo",
-    "date": "2026-12-11",
-    "pollutant": "O3",
-    "aqi": 42,
+    "date": "2026-12-12",
+    "pollutant": "PM2.5",
+    "aqi": 50,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -58,26 +58,11 @@
     "side": "forest",
     "region": "bisc",
     "source": "open-meteo",
-    "date": "2026-12-12",
-    "pollutant": "O3",
-    "aqi": 43,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Elliott Key",
-    "state": "FL",
-    "near": "bisc-elliott",
-    "side": "forest",
-    "region": "bisc",
-    "source": "open-meteo",
-    "date": "2026-12-11",
-    "pollutant": "O3",
-    "aqi": 46,
-    "category": "Good",
-    "level": 1,
+    "date": "2026-12-13",
+    "pollutant": "PM2.5",
+    "aqi": 51,
+    "category": "Moderate",
+    "level": 2,
     "actionDay": false,
     "discussion": ""
    },
@@ -90,9 +75,24 @@
     "source": "open-meteo",
     "date": "2026-12-12",
     "pollutant": "PM2.5",
-    "aqi": 44,
+    "aqi": 45,
     "category": "Good",
     "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Elliott Key",
+    "state": "FL",
+    "near": "bisc-elliott",
+    "side": "forest",
+    "region": "bisc",
+    "source": "open-meteo",
+    "date": "2026-12-13",
+    "pollutant": "PM2.5",
+    "aqi": 52,
+    "category": "Moderate",
+    "level": 2,
     "actionDay": false,
     "discussion": ""
    }
@@ -101,18 +101,6 @@
  "birds": {
   "status": "ok",
   "list": [
-   {
-    "code": "amepip",
-    "name": "American Pipit",
-    "sci": "Anthus rubescens",
-    "count": 1,
-    "seen": "2026-12-05 06:48",
-    "place": "L31W Canal (north of SR9336)",
-    "lat": 25.399,
-    "lon": -80.573,
-    "notable": true,
-    "near": "Convoy Point"
-   },
    {
     "code": "babwar",
     "name": "Bay-breasted Warbler",
@@ -174,18 +162,6 @@
     "near": "Convoy Point"
    },
    {
-    "code": "yelwar1",
-    "name": "Northern Yellow Warbler",
-    "sci": "Setophaga aestiva",
-    "count": 1,
-    "seen": "2026-12-05 07:28",
-    "place": "L31W Canal (north of SR9336)",
-    "lat": 25.399,
-    "lon": -80.573,
-    "notable": true,
-    "near": "Convoy Point"
-   },
-   {
     "code": "redhea",
     "name": "Redhead",
     "sci": "Aythya americana",
@@ -194,6 +170,18 @@
     "place": "Dump Marsh West",
     "lat": 25.538,
     "lon": -80.356,
+    "notable": true,
+    "near": "Convoy Point"
+   },
+   {
+    "code": "smbani",
+    "name": "Smooth-billed Ani",
+    "sci": "Crotophaga ani",
+    "count": 1,
+    "seen": "2026-12-11 07:52",
+    "place": "Cutler Wetlands Flow Way",
+    "lat": 25.554,
+    "lon": -80.346,
     "notable": true,
     "near": "Convoy Point"
    },
@@ -214,7 +202,7 @@
     "name": "Vermilion Flycatcher",
     "sci": "Pyrocephalus rubinus",
     "count": 1,
-    "seen": "2026-12-08 07:40",
+    "seen": "2026-12-12 10:46",
     "place": "Southern Glades Trail (C111 Canal outside ENP)",
     "lat": 25.403,
     "lon": -80.559,
@@ -369,8 +357,8 @@
     "code": "bkbplo",
     "name": "Black-bellied Plover",
     "sci": "Pluvialis squatarola",
-    "count": 2,
-    "seen": "2026-12-10 08:22",
+    "count": 1,
+    "seen": "2026-12-11 11:27",
     "place": "Bill Baggs Cape Florida SP",
     "lat": 25.673,
     "lon": -80.158,
@@ -582,18 +570,6 @@
     "near": "Convoy Point"
    },
    {
-    "code": "comloo",
-    "name": "Common Loon",
-    "sci": "Gavia immer",
-    "count": 1,
-    "seen": "2026-12-05 08:12",
-    "place": "Biscayne NP--Dante Fascell Visitor Center",
-    "lat": 25.464,
-    "lon": -80.335,
-    "notable": false,
-    "near": "Convoy Point"
-   },
-   {
     "code": "comyel",
     "name": "Common Yellowthroat",
     "sci": "Geothlypis trichas",
@@ -714,18 +690,6 @@
     "near": "Convoy Point"
    },
    {
-    "code": "gloibi",
-    "name": "Glossy Ibis",
-    "sci": "Plegadis falcinellus",
-    "count": 4,
-    "seen": "2026-12-05 06:48",
-    "place": "L31W Canal (north of SR9336)",
-    "lat": 25.399,
-    "lon": -80.573,
-    "notable": false,
-    "near": "Convoy Point"
-   },
-   {
     "code": "graspa",
     "name": "Grasshopper Sparrow",
     "sci": "Ammodramus savannarum",
@@ -815,18 +779,6 @@
     "sci": "Anas crecca",
     "count": 5,
     "seen": "2026-12-06 16:54",
-    "place": "Dump Marsh West",
-    "lat": 25.538,
-    "lon": -80.356,
-    "notable": false,
-    "near": "Convoy Point"
-   },
-   {
-    "code": "hoomer",
-    "name": "Hooded Merganser",
-    "sci": "Lophodytes cucullatus",
-    "count": 1,
-    "seen": "2026-12-05 07:54",
     "place": "Dump Marsh West",
     "lat": 25.538,
     "lon": -80.356,
@@ -942,18 +894,6 @@
     "near": "Convoy Point"
    },
    {
-    "code": "lessca",
-    "name": "Lesser Scaup",
-    "sci": "Aythya affinis",
-    "count": 1,
-    "seen": "2026-12-05 07:54",
-    "place": "Dump Marsh West",
-    "lat": 25.538,
-    "lon": -80.356,
-    "notable": false,
-    "near": "Convoy Point"
-   },
-   {
     "code": "lesyel",
     "name": "Lesser Yellowlegs",
     "sci": "Tringa flavipes",
@@ -962,18 +902,6 @@
     "place": "Dump Marsh West",
     "lat": 25.538,
     "lon": -80.356,
-    "notable": false,
-    "near": "Convoy Point"
-   },
-   {
-    "code": "licpar",
-    "name": "Lilac-crowned Amazon",
-    "sci": "Amazona finschi",
-    "count": 1,
-    "seen": "2026-12-05 07:30",
-    "place": "Fairchild Tropical Botanic Garden",
-    "lat": 25.676,
-    "lon": -80.271,
     "notable": false,
     "near": "Convoy Point"
    },
@@ -1012,6 +940,18 @@
     "lon": -80.567,
     "notable": false,
     "near": "Convoy Point"
+   },
+   {
+    "code": "magfri",
+    "name": "Magnificent Frigatebird",
+    "sci": "Fregata magnificens",
+    "count": 3,
+    "seen": "2026-12-11 11:27",
+    "place": "Bill Baggs Cape Florida SP",
+    "lat": 25.673,
+    "lon": -80.158,
+    "notable": false,
+    "near": "Elliott Key"
    },
    {
     "code": "mallar3",
@@ -1302,18 +1242,6 @@
     "near": "Convoy Point"
    },
    {
-    "code": "recpar",
-    "name": "Red-crowned Amazon",
-    "sci": "Amazona viridigenalis",
-    "count": 1,
-    "seen": "2026-12-05 07:30",
-    "place": "Fairchild Tropical Botanic Garden",
-    "lat": 25.676,
-    "lon": -80.271,
-    "notable": false,
-    "near": "Convoy Point"
-   },
-   {
     "code": "rempar",
     "name": "Red-masked Parakeet",
     "sci": "Psittacara erythrogenys",
@@ -1461,8 +1389,8 @@
     "code": "sander",
     "name": "Sanderling",
     "sci": "Calidris alba",
-    "count": 51,
-    "seen": "2026-12-10 08:22",
+    "count": 4,
+    "seen": "2026-12-11 11:27",
     "place": "Bill Baggs Cape Florida SP",
     "lat": 25.673,
     "lon": -80.158,
