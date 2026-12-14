@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-13T09:10:05Z",
+ "fetchedAt": "2026-12-14T01:06:16Z",
  "region": "jotr",
  "air": {
   "status": "ok",
@@ -14,10 +14,10 @@
     "lat": 34.1283,
     "lon": -116.0369,
     "pollutant": "O3",
-    "aqi": 34,
+    "aqi": 39,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-13 1:00 local"
+    "observed": "2026-12-13 17:00 local"
    },
    {
     "area": "Hidden Valley",
@@ -29,10 +29,10 @@
     "lat": 34.0126,
     "lon": -116.1685,
     "pollutant": "O3",
-    "aqi": 34,
+    "aqi": 39,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-13 1:00 local"
+    "observed": "2026-12-13 17:00 local"
    },
    {
     "area": "Keys View",
@@ -44,10 +44,10 @@
     "lat": 33.9268,
     "lon": -116.1874,
     "pollutant": "O3",
-    "aqi": 34,
+    "aqi": 39,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-13 1:00 local"
+    "observed": "2026-12-13 17:00 local"
    },
    {
     "area": "Cottonwood Spring",
@@ -58,11 +58,11 @@
     "source": "open-meteo",
     "lat": 33.7375,
     "lon": -115.8106,
-    "pollutant": "PM2.5",
-    "aqi": 42,
+    "pollutant": "O3",
+    "aqi": 39,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-13 1:00 local"
+    "observed": "2026-12-13 17:00 local"
    }
   ],
   "forecasts": [
@@ -75,7 +75,7 @@
     "source": "open-meteo",
     "date": "2026-12-13",
     "pollutant": "O3",
-    "aqi": 40,
+    "aqi": 39,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -105,7 +105,7 @@
     "source": "open-meteo",
     "date": "2026-12-13",
     "pollutant": "O3",
-    "aqi": 40,
+    "aqi": 39,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -135,7 +135,7 @@
     "source": "open-meteo",
     "date": "2026-12-13",
     "pollutant": "O3",
-    "aqi": 40,
+    "aqi": 39,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -165,7 +165,7 @@
     "source": "open-meteo",
     "date": "2026-12-13",
     "pollutant": "PM2.5",
-    "aqi": 43,
+    "aqi": 40,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -180,7 +180,7 @@
     "source": "open-meteo",
     "date": "2026-12-14",
     "pollutant": "O3",
-    "aqi": 36,
+    "aqi": 35,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -191,30 +191,6 @@
  "birds": {
   "status": "ok",
   "list": [
-   {
-    "code": "amecro",
-    "name": "American Crow",
-    "sci": "Corvus brachyrhynchos",
-    "count": 4,
-    "seen": "2026-12-12 10:36",
-    "place": "Marriott's Shadow Ridge Golf Club",
-    "lat": 33.779,
-    "lon": -116.382,
-    "notable": true,
-    "near": "Keys View"
-   },
-   {
-    "code": "cowscj1",
-    "name": "California Scrub-Jay",
-    "sci": "Aphelocoma californica",
-    "count": 2,
-    "seen": "2026-12-11 14:22",
-    "place": "Joshua Tree NP--Barker Dam area",
-    "lat": 34.031,
-    "lon": -116.146,
-    "notable": true,
-    "near": "Twentynine Palms (Oasis of Mara)"
-   },
    {
     "code": "cedwax",
     "name": "Cedar Waxwing",
@@ -244,6 +220,18 @@
     "name": "American Coot",
     "sci": "Fulica americana",
     "count": 3,
+    "seen": "2026-12-12 10:36",
+    "place": "Marriott's Shadow Ridge Golf Club",
+    "lat": 33.779,
+    "lon": -116.382,
+    "notable": false,
+    "near": "Keys View"
+   },
+   {
+    "code": "amecro",
+    "name": "American Crow",
+    "sci": "Corvus brachyrhynchos",
+    "count": 4,
     "seen": "2026-12-12 10:36",
     "place": "Marriott's Shadow Ridge Golf Club",
     "lat": 33.779,
@@ -384,6 +372,18 @@
     "near": "Twentynine Palms (Oasis of Mara)"
    },
    {
+    "code": "cowscj1",
+    "name": "California Scrub-Jay",
+    "sci": "Aphelocoma californica",
+    "count": 2,
+    "seen": "2026-12-11 14:22",
+    "place": "Joshua Tree NP--Barker Dam area",
+    "lat": 34.031,
+    "lon": -116.146,
+    "notable": false,
+    "near": "Twentynine Palms (Oasis of Mara)"
+   },
+   {
     "code": "caltow",
     "name": "California Towhee",
     "sci": "Melozone crissalis",
@@ -423,25 +423,13 @@
     "code": "comrav",
     "name": "Common Raven",
     "sci": "Corvus corax",
-    "count": 6,
-    "seen": "2026-12-12 16:09",
-    "place": "Joshua Tree NP--High View Nature Loop Trail",
-    "lat": 34.076,
-    "lon": -116.399,
+    "count": 5,
+    "seen": "2026-12-12 13:43",
+    "place": "Joshua Tree NP--Ryan Mountain",
+    "lat": 33.986,
+    "lon": -116.135,
     "notable": false,
-    "near": "Hidden Valley"
-   },
-   {
-    "code": "coohaw",
-    "name": "Cooper's Hawk",
-    "sci": "Astur cooperii",
-    "count": 1,
-    "seen": "2026-12-08 07:40",
-    "place": "Joshua Tree NP--West Loop Trail",
-    "lat": 34.063,
-    "lon": -116.406,
-    "notable": false,
-    "near": "Hidden Valley"
+    "near": "Twentynine Palms (Oasis of Mara)"
    },
    {
     "code": "coshum",
@@ -718,6 +706,18 @@
     "lon": -116.399,
     "notable": false,
     "near": "Hidden Valley"
+   },
+   {
+    "code": "prafal",
+    "name": "Prairie Falcon",
+    "sci": "Falco mexicanus",
+    "count": 1,
+    "seen": "2026-12-09 14:00",
+    "place": "Joshua Tree NP--Cap Rock area",
+    "lat": 33.988,
+    "lon": -116.162,
+    "notable": false,
+    "near": "Twentynine Palms (Oasis of Mara)"
    },
    {
     "code": "rethaw",
