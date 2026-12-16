@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-16T08:41:48Z",
+ "fetchedAt": "2026-12-16T19:30:42Z",
  "region": "blca",
  "air": {
   "status": "ok",
@@ -17,7 +17,7 @@
     "aqi": 40,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-16 1:00 local"
+    "observed": "2026-12-16 12:00 local"
    },
    {
     "area": "North Rim Ranger Station",
@@ -32,7 +32,7 @@
     "aqi": 40,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-16 1:00 local"
+    "observed": "2026-12-16 12:00 local"
    }
   ],
   "forecasts": [
@@ -60,7 +60,7 @@
     "source": "open-meteo",
     "date": "2026-12-17",
     "pollutant": "O3",
-    "aqi": 42,
+    "aqi": 44,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -90,7 +90,7 @@
     "source": "open-meteo",
     "date": "2026-12-17",
     "pollutant": "O3",
-    "aqi": 42,
+    "aqi": 44,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -99,30 +99,18 @@
   ]
  },
  "birds": {
-  "status": "stale",
+  "status": "ok",
   "list": [
    {
-    "code": "doccor",
-    "name": "Double-crested Cormorant",
-    "sci": "Nannopterum auritum",
-    "count": 1,
-    "seen": "2026-12-09 10:51",
-    "place": "Otter Pond area",
-    "lat": 38.448,
-    "lon": -107.858,
-    "notable": true,
-    "near": "South Rim Visitor Center"
-   },
-   {
-    "code": "greegr",
-    "name": "Great Egret",
-    "sci": "Ardea alba",
-    "count": 1,
-    "seen": "2026-12-09 10:51",
-    "place": "Otter Pond area",
-    "lat": 38.448,
-    "lon": -107.858,
-    "notable": true,
+    "code": "amekes",
+    "name": "American Kestrel",
+    "sci": "Falco sparverius",
+    "count": 2,
+    "seen": "2026-12-16 09:33",
+    "place": "Bostwick Park Road",
+    "lat": 38.539,
+    "lon": -107.753,
+    "notable": false,
     "near": "South Rim Visitor Center"
    },
    {
@@ -141,11 +129,23 @@
     "code": "amewig",
     "name": "American Wigeon",
     "sci": "Mareca americana",
-    "count": 11,
-    "seen": "2026-12-12 10:17",
-    "place": "Otter Pond area",
-    "lat": 38.448,
-    "lon": -107.858,
+    "count": 16,
+    "seen": "2026-12-15 14:07",
+    "place": "Marine Road Park",
+    "lat": 38.483,
+    "lon": -107.896,
+    "notable": false,
+    "near": "South Rim Visitor Center"
+   },
+   {
+    "code": "baleag",
+    "name": "Bald Eagle",
+    "sci": "Haliaeetus leucocephalus",
+    "count": 1,
+    "seen": "2026-12-15 14:07",
+    "place": "Marine Road Park",
+    "lat": 38.483,
+    "lon": -107.896,
     "notable": false,
     "near": "South Rim Visitor Center"
    },
@@ -165,13 +165,13 @@
     "code": "bkbmag1",
     "name": "Black-billed Magpie",
     "sci": "Pica hudsonia",
-    "count": 8,
-    "seen": "2026-12-09 09:47",
+    "count": 6,
+    "seen": "2026-12-16 09:33",
     "place": "Bostwick Park Road",
     "lat": 38.539,
     "lon": -107.753,
     "notable": false,
-    "near": "North Rim Ranger Station"
+    "near": "South Rim Visitor Center"
    },
    {
     "code": "brncre",
@@ -194,18 +194,6 @@
     "place": "Otter Pond area",
     "lat": 38.448,
     "lon": -107.858,
-    "notable": false,
-    "near": "South Rim Visitor Center"
-   },
-   {
-    "code": "cangoo",
-    "name": "Canada Goose",
-    "sci": "Branta canadensis",
-    "count": 52,
-    "seen": "2026-12-12 10:48",
-    "place": "Ute Indian Museum area",
-    "lat": 38.435,
-    "lon": -107.867,
     "notable": false,
     "near": "South Rim Visitor Center"
    },
@@ -246,14 +234,86 @@
     "near": "South Rim Visitor Center"
    },
    {
-    "code": "eargre",
-    "name": "Eared Grebe",
-    "sci": "Podiceps nigricollis",
+    "code": "comrav",
+    "name": "Common Raven",
+    "sci": "Corvus corax",
+    "count": 4,
+    "seen": "2026-12-16 09:33",
+    "place": "Bostwick Park Road",
+    "lat": 38.539,
+    "lon": -107.753,
+    "notable": false,
+    "near": "South Rim Visitor Center"
+   },
+   {
+    "code": "daejun",
+    "name": "Dark-eyed Junco",
+    "sci": "Junco hyemalis",
+    "count": 17,
+    "seen": "2026-12-16 09:33",
+    "place": "Bostwick Park Road",
+    "lat": 38.539,
+    "lon": -107.753,
+    "notable": false,
+    "near": "South Rim Visitor Center"
+   },
+   {
+    "code": "eucdov",
+    "name": "Eurasian Collared-Dove",
+    "sci": "Streptopelia decaocto",
+    "count": 9,
+    "seen": "2026-12-16 09:33",
+    "place": "Bostwick Park Road",
+    "lat": 38.539,
+    "lon": -107.753,
+    "notable": false,
+    "near": "South Rim Visitor Center"
+   },
+   {
+    "code": "gadwal",
+    "name": "Gadwall",
+    "sci": "Mareca strepera",
+    "count": 5,
+    "seen": "2026-12-15 14:07",
+    "place": "Marine Road Park",
+    "lat": 38.483,
+    "lon": -107.896,
+    "notable": false,
+    "near": "South Rim Visitor Center"
+   },
+   {
+    "code": "grbher3",
+    "name": "Great Blue Heron",
+    "sci": "Ardea herodias",
     "count": 1,
-    "seen": "2026-12-09 10:51",
-    "place": "Otter Pond area",
-    "lat": 38.448,
-    "lon": -107.858,
+    "seen": "2026-12-15 14:07",
+    "place": "Marine Road Park",
+    "lat": 38.483,
+    "lon": -107.896,
+    "notable": false,
+    "near": "South Rim Visitor Center"
+   },
+   {
+    "code": "gnwtea",
+    "name": "Green-winged Teal",
+    "sci": "Anas crecca",
+    "count": 15,
+    "seen": "2026-12-15 14:07",
+    "place": "Marine Road Park",
+    "lat": 38.483,
+    "lon": -107.896,
+    "notable": false,
+    "near": "South Rim Visitor Center"
+   },
+   {
+    "code": "houfin",
+    "name": "House Finch",
+    "sci": "Haemorhous mexicanus",
+    "count": null,
+    "seen": "2026-12-16 09:33",
+    "place": "Bostwick Park Road",
+    "lat": 38.539,
+    "lon": -107.753,
     "notable": false,
     "near": "South Rim Visitor Center"
    },
@@ -262,10 +322,22 @@
     "name": "House Sparrow",
     "sci": "Passer domesticus",
     "count": null,
-    "seen": "2026-12-12 10:48",
-    "place": "Ute Indian Museum area",
-    "lat": 38.435,
-    "lon": -107.867,
+    "seen": "2026-12-16 09:33",
+    "place": "Bostwick Park Road",
+    "lat": 38.539,
+    "lon": -107.753,
+    "notable": false,
+    "near": "South Rim Visitor Center"
+   },
+   {
+    "code": "juntit1",
+    "name": "Juniper Titmouse",
+    "sci": "Baeolophus ridgwayi",
+    "count": 1,
+    "seen": "2026-12-16 09:33",
+    "place": "Bostwick Park Road",
+    "lat": 38.539,
+    "lon": -107.753,
     "notable": false,
     "near": "South Rim Visitor Center"
    },
@@ -285,35 +357,35 @@
     "code": "mallar3",
     "name": "Mallard",
     "sci": "Anas platyrhynchos",
-    "count": 2,
-    "seen": "2026-12-12 10:48",
-    "place": "Ute Indian Museum area",
-    "lat": 38.435,
-    "lon": -107.867,
+    "count": 15,
+    "seen": "2026-12-16 09:33",
+    "place": "Bostwick Park Road",
+    "lat": 38.539,
+    "lon": -107.753,
     "notable": false,
     "near": "South Rim Visitor Center"
    },
    {
-    "code": "norfli",
-    "name": "Northern Flicker",
-    "sci": "Colaptes auratus",
+    "code": "rethaw",
+    "name": "Red-tailed Hawk",
+    "sci": "Buteo jamaicensis",
     "count": 1,
-    "seen": "2026-12-12 10:48",
-    "place": "Ute Indian Museum area",
-    "lat": 38.435,
-    "lon": -107.867,
+    "seen": "2026-12-16 09:33",
+    "place": "Bostwick Park Road",
+    "lat": 38.539,
+    "lon": -107.753,
     "notable": false,
     "near": "South Rim Visitor Center"
    },
    {
-    "code": "norsho",
-    "name": "Northern Shoveler",
-    "sci": "Spatula clypeata",
-    "count": 4,
-    "seen": "2026-12-12 10:17",
-    "place": "Otter Pond area",
-    "lat": 38.448,
-    "lon": -107.858,
+    "code": "rewbla",
+    "name": "Red-winged Blackbird",
+    "sci": "Agelaius phoeniceus",
+    "count": 9,
+    "seen": "2026-12-16 09:33",
+    "place": "Bostwick Park Road",
+    "lat": 38.539,
+    "lon": -107.753,
     "notable": false,
     "near": "South Rim Visitor Center"
    },
@@ -330,14 +402,38 @@
     "near": "South Rim Visitor Center"
    },
    {
+    "code": "rocpig",
+    "name": "Rock Pigeon",
+    "sci": "Columba livia",
+    "count": 22,
+    "seen": "2026-12-16 09:33",
+    "place": "Bostwick Park Road",
+    "lat": 38.539,
+    "lon": -107.753,
+    "notable": false,
+    "near": "South Rim Visitor Center"
+   },
+   {
     "code": "ruckin",
     "name": "Ruby-crowned Kinglet",
     "sci": "Corthylio calendula",
     "count": 1,
-    "seen": "2026-12-12 10:48",
-    "place": "Ute Indian Museum area",
-    "lat": 38.435,
-    "lon": -107.867,
+    "seen": "2026-12-15 14:07",
+    "place": "Marine Road Park",
+    "lat": 38.483,
+    "lon": -107.896,
+    "notable": false,
+    "near": "South Rim Visitor Center"
+   },
+   {
+    "code": "sonspa",
+    "name": "Song Sparrow",
+    "sci": "Melospiza melodia",
+    "count": 3,
+    "seen": "2026-12-15 14:07",
+    "place": "Marine Road Park",
+    "lat": 38.483,
+    "lon": -107.896,
     "notable": false,
     "near": "South Rim Visitor Center"
    },
@@ -364,8 +460,19 @@
     "lon": -107.691,
     "notable": false,
     "near": "South Rim Visitor Center"
+   },
+   {
+    "code": "whbnut",
+    "name": "White-breasted Nuthatch",
+    "sci": "Sitta carolinensis",
+    "count": 1,
+    "seen": "2026-12-16 09:33",
+    "place": "Bostwick Park Road",
+    "lat": 38.539,
+    "lon": -107.753,
+    "notable": false,
+    "near": "South Rim Visitor Center"
    }
-  ],
-  "staleSince": "2026-12-16T08:41:48Z"
+  ]
  }
 }

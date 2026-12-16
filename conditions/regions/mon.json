@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-16T08:41:48Z",
+ "fetchedAt": "2026-12-16T19:30:42Z",
  "region": "mon",
  "air": {
   "status": "ok",
@@ -14,10 +14,10 @@
     "lat": 39.07,
     "lon": -79.38,
     "pollutant": "O3",
-    "aqi": 24,
+    "aqi": 28,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-16 3:00 local"
+    "observed": "2026-12-16 14:00 local"
    },
    {
     "area": "Spruce Knob",
@@ -29,10 +29,10 @@
     "lat": 38.7,
     "lon": -79.53,
     "pollutant": "O3",
-    "aqi": 26,
+    "aqi": 31,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-16 3:00 local"
+    "observed": "2026-12-16 14:00 local"
    },
    {
     "area": "Cranberry and Greenbrier",
@@ -44,10 +44,10 @@
     "lat": 38.22,
     "lon": -80.26,
     "pollutant": "O3",
-    "aqi": 28,
+    "aqi": 31,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-16 3:00 local"
+    "observed": "2026-12-16 14:00 local"
    },
    {
     "area": "Southern Monongahela",
@@ -59,10 +59,10 @@
     "lat": 37.95,
     "lon": -80.25,
     "pollutant": "O3",
-    "aqi": 27,
+    "aqi": 31,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-16 3:00 local"
+    "observed": "2026-12-16 14:00 local"
    }
   ],
   "forecasts": [
@@ -75,7 +75,7 @@
     "source": "open-meteo",
     "date": "2026-12-16",
     "pollutant": "O3",
-    "aqi": 32,
+    "aqi": 31,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -90,7 +90,7 @@
     "source": "open-meteo",
     "date": "2026-12-17",
     "pollutant": "PM2.5",
-    "aqi": 38,
+    "aqi": 36,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -104,6 +104,21 @@
     "region": "mon",
     "source": "open-meteo",
     "date": "2026-12-16",
+    "pollutant": "O3",
+    "aqi": 32,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Spruce Knob",
+    "state": "WV",
+    "near": "mon-spruce-knob",
+    "side": "forest",
+    "region": "mon",
+    "source": "open-meteo",
+    "date": "2026-12-17",
     "pollutant": "O3",
     "aqi": 34,
     "category": "Good",
@@ -112,13 +127,13 @@
     "discussion": ""
    },
    {
-    "area": "Spruce Knob",
+    "area": "Cranberry and Greenbrier",
     "state": "WV",
-    "near": "mon-spruce-knob",
+    "near": "mon-cranberry",
     "side": "forest",
     "region": "mon",
     "source": "open-meteo",
-    "date": "2026-12-17",
+    "date": "2026-12-16",
     "pollutant": "O3",
     "aqi": 31,
     "category": "Good",
@@ -133,24 +148,9 @@
     "side": "forest",
     "region": "mon",
     "source": "open-meteo",
-    "date": "2026-12-16",
-    "pollutant": "O3",
-    "aqi": 33,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Cranberry and Greenbrier",
-    "state": "WV",
-    "near": "mon-cranberry",
-    "side": "forest",
-    "region": "mon",
-    "source": "open-meteo",
     "date": "2026-12-17",
     "pollutant": "O3",
-    "aqi": 31,
+    "aqi": 34,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -165,7 +165,7 @@
     "source": "open-meteo",
     "date": "2026-12-16",
     "pollutant": "O3",
-    "aqi": 33,
+    "aqi": 32,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -179,8 +179,8 @@
     "region": "mon",
     "source": "open-meteo",
     "date": "2026-12-17",
-    "pollutant": "PM2.5",
-    "aqi": 31,
+    "pollutant": "O3",
+    "aqi": 30,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -204,6 +204,18 @@
     "near": "Spruce Knob"
    },
    {
+    "code": "amecro",
+    "name": "American Crow",
+    "sci": "Corvus brachyrhynchos",
+    "count": 4,
+    "seen": "2026-12-16 09:44",
+    "place": "River Gap Rd.",
+    "lat": 38.661,
+    "lon": -79.319,
+    "notable": false,
+    "near": "Spruce Knob"
+   },
+   {
     "code": "amegfi",
     "name": "American Goldfinch",
     "sci": "Spinus tristis",
@@ -214,18 +226,6 @@
     "lon": -79.977,
     "notable": false,
     "near": "Southern Monongahela"
-   },
-   {
-    "code": "amerob",
-    "name": "American Robin",
-    "sci": "Turdus migratorius",
-    "count": 2,
-    "seen": "2026-12-09 09:39",
-    "place": "Monongahela NF--Cranberry Glades Boardwalk",
-    "lat": 38.199,
-    "lon": -80.273,
-    "notable": false,
-    "near": "Cranberry and Greenbrier"
    },
    {
     "code": "baleag",
@@ -244,12 +244,12 @@
     "name": "Belted Kingfisher",
     "sci": "Megaceryle alcyon",
     "count": 1,
-    "seen": "2026-12-14 15:34",
-    "place": "Stony River Dam Rd./Germany Hollow Rd. Reservoir",
-    "lat": 39.108,
-    "lon": -79.233,
+    "seen": "2026-12-16 09:44",
+    "place": "River Gap Rd.",
+    "lat": 38.661,
+    "lon": -79.319,
     "notable": false,
-    "near": "Dolly Sods and Canaan"
+    "near": "Spruce Knob"
    },
    {
     "code": "bkcchi",
@@ -264,16 +264,40 @@
     "near": "Dolly Sods and Canaan"
    },
    {
+    "code": "brncre",
+    "name": "Brown Creeper",
+    "sci": "Certhia americana",
+    "count": 1,
+    "seen": "2026-12-16 09:44",
+    "place": "River Gap Rd.",
+    "lat": 38.661,
+    "lon": -79.319,
+    "notable": false,
+    "near": "Spruce Knob"
+   },
+   {
     "code": "cangoo",
     "name": "Canada Goose",
     "sci": "Branta canadensis",
-    "count": 35,
-    "seen": "2026-12-12 10:04",
-    "place": "Greenbrier River Trail--Seebert",
-    "lat": 38.127,
-    "lon": -80.176,
+    "count": 26,
+    "seen": "2026-12-16 09:44",
+    "place": "River Gap Rd.",
+    "lat": 38.661,
+    "lon": -79.319,
     "notable": false,
-    "near": "Cranberry and Greenbrier"
+    "near": "Spruce Knob"
+   },
+   {
+    "code": "carwre",
+    "name": "Carolina Wren",
+    "sci": "Thryothorus ludovicianus",
+    "count": 2,
+    "seen": "2026-12-16 09:44",
+    "place": "River Gap Rd.",
+    "lat": 38.661,
+    "lon": -79.319,
+    "notable": false,
+    "near": "Spruce Knob"
    },
    {
     "code": "commer",
@@ -444,14 +468,26 @@
     "near": "Cranberry and Greenbrier"
    },
    {
+    "code": "normoc",
+    "name": "Northern Mockingbird",
+    "sci": "Mimus polyglottos",
+    "count": 1,
+    "seen": "2026-12-16 09:44",
+    "place": "River Gap Rd.",
+    "lat": 38.661,
+    "lon": -79.319,
+    "notable": false,
+    "near": "Spruce Knob"
+   },
+   {
     "code": "pilwoo",
     "name": "Pileated Woodpecker",
     "sci": "Dryocopus pileatus",
     "count": 1,
-    "seen": "2026-12-12 12:25",
-    "place": "Franklin Low Water Bridge",
-    "lat": 38.639,
-    "lon": -79.332,
+    "seen": "2026-12-16 09:44",
+    "place": "River Gap Rd.",
+    "lat": 38.661,
+    "lon": -79.319,
     "notable": false,
     "near": "Spruce Knob"
    },
@@ -490,18 +526,6 @@
     "lon": -79.233,
     "notable": false,
     "near": "Dolly Sods and Canaan"
-   },
-   {
-    "code": "rufgro",
-    "name": "Ruffed Grouse",
-    "sci": "Bonasa umbellus",
-    "count": 1,
-    "seen": "2026-12-09 09:39",
-    "place": "Monongahela NF--Cranberry Glades Boardwalk",
-    "lat": 38.199,
-    "lon": -80.273,
-    "notable": false,
-    "near": "Cranberry and Greenbrier"
    },
    {
     "code": "sonspa",
@@ -555,11 +579,23 @@
     "code": "whtspa",
     "name": "White-throated Sparrow",
     "sci": "Zonotrichia albicollis",
-    "count": 2,
-    "seen": "2026-12-12 12:25",
-    "place": "Franklin Low Water Bridge",
-    "lat": 38.639,
-    "lon": -79.332,
+    "count": 1,
+    "seen": "2026-12-12 10:04",
+    "place": "Greenbrier River Trail--Seebert",
+    "lat": 38.127,
+    "lon": -80.176,
+    "notable": false,
+    "near": "Cranberry and Greenbrier"
+   },
+   {
+    "code": "winwre3",
+    "name": "Winter Wren",
+    "sci": "Nannus hiemalis",
+    "count": 1,
+    "seen": "2026-12-16 09:44",
+    "place": "River Gap Rd.",
+    "lat": 38.661,
+    "lon": -79.319,
     "notable": false,
     "near": "Spruce Knob"
    }
