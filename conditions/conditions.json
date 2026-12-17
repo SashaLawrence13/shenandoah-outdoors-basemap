@@ -1,14 +1,534 @@
 {
- "fetchedAt": "2026-12-17T10:04:30Z",
+ "fetchedAt": "2026-12-17T17:57:33Z",
  "fires": {
   "status": "ok",
   "sources": {
    "VIIRS_SNPP_NRT": "ok (0 rows); ok (0 rows); ok (0 rows); ok (0 rows); ok (0 rows); ok (0 rows)",
-   "VIIRS_NOAA20_NRT": "ok (0 rows); ok (59 rows); ok (592 rows); ok (0 rows); ok (410 rows); ok (50 rows)",
-   "VIIRS_NOAA21_NRT": "ok (0 rows); ok (62 rows); ok (690 rows); ok (0 rows); ok (348 rows); ok (23 rows)",
-   "MODIS_NRT": "ok (0 rows); ok (9 rows); ok (61 rows); ok (0 rows); ok (15 rows); ok (0 rows)"
+   "VIIRS_NOAA20_NRT": "ok (0 rows); ok (80 rows); ok (686 rows); ok (0 rows); ok (406 rows); ok (50 rows)",
+   "VIIRS_NOAA21_NRT": "ok (0 rows); ok (94 rows); ok (700 rows); ok (0 rows); ok (359 rows); ok (27 rows)",
+   "MODIS_NRT": "ok (0 rows); ok (16 rows); ok (61 rows); ok (0 rows); ok (15 rows); ok (0 rows)"
   },
   "detections": [
+   {
+    "lat": 40.2075,
+    "lon": -81.4244,
+    "detected": "2026-12-17T17:24:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 3.78,
+    "day": true,
+    "region": "wvwma"
+   },
+   {
+    "lat": 36.7327,
+    "lon": -81.2447,
+    "detected": "2026-12-17T17:23:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 3.63,
+    "day": true,
+    "region": "gwnf"
+   },
+   {
+    "lat": 36.7358,
+    "lon": -81.247,
+    "detected": "2026-12-17T17:23:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 4.88,
+    "day": true,
+    "region": "gwnf"
+   },
+   {
+    "lat": 33.6547,
+    "lon": -81.2737,
+    "detected": "2026-12-17T17:22:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 26.69,
+    "day": true,
+    "region": "cong"
+   },
+   {
+    "lat": 33.7144,
+    "lon": -81.3743,
+    "detected": "2026-12-17T17:22:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 7.23,
+    "day": true,
+    "region": "cong"
+   },
+   {
+    "lat": 19.4014,
+    "lon": -155.284,
+    "detected": "2026-12-17T12:10:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 6.84,
+    "day": false,
+    "region": "havo"
+   },
+   {
+    "lat": 19.402,
+    "lon": -155.2877,
+    "detected": "2026-12-17T12:10:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 5.56,
+    "day": false,
+    "region": "havo"
+   },
+   {
+    "lat": 19.4053,
+    "lon": -155.2871,
+    "detected": "2026-12-17T12:10:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 5.56,
+    "day": false,
+    "region": "havo"
+   },
+   {
+    "lat": 19.4057,
+    "lon": -155.2682,
+    "detected": "2026-12-17T12:10:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 4.51,
+    "day": false,
+    "region": "havo"
+   },
+   {
+    "lat": 19.4068,
+    "lon": -155.2755,
+    "detected": "2026-12-17T12:10:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 5.62,
+    "day": false,
+    "region": "havo"
+   },
+   {
+    "lat": 19.3999,
+    "lon": -155.2745,
+    "detected": "2026-12-17T11:12:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 4.83,
+    "day": false,
+    "region": "havo"
+   },
+   {
+    "lat": 19.4051,
+    "lon": -155.2641,
+    "detected": "2026-12-17T11:12:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 6.64,
+    "day": false,
+    "region": "havo"
+   },
+   {
+    "lat": 19.4182,
+    "lon": -155.273,
+    "detected": "2026-12-17T11:12:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 2.61,
+    "day": false,
+    "region": "havo"
+   },
+   {
+    "lat": 42.2185,
+    "lon": -123.0163,
+    "detected": "2026-12-17T11:04:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 0.74,
+    "day": false,
+    "region": "redw"
+   },
+   {
+    "lat": 33.4913,
+    "lon": -117.6167,
+    "detected": "2026-12-17T10:23:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 0.49,
+    "day": false,
+    "region": "jotr"
+   },
+   {
+    "lat": 33.7155,
+    "lon": -117.7115,
+    "detected": "2026-12-17T10:23:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 0.82,
+    "day": false,
+    "region": "jotr"
+   },
+   {
+    "lat": 33.8214,
+    "lon": -118.2464,
+    "detected": "2026-12-17T10:23:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.06,
+    "day": false,
+    "region": "chis"
+   },
+   {
+    "lat": 33.8557,
+    "lon": -118.3317,
+    "detected": "2026-12-17T10:23:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.09,
+    "day": false,
+    "region": "chis"
+   },
+   {
+    "lat": 40.5196,
+    "lon": -123.7785,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.19,
+    "day": false,
+    "region": "redw"
+   },
+   {
+    "lat": 42.1492,
+    "lon": -123.3373,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 0.75,
+    "day": false,
+    "region": "redw"
+   },
+   {
+    "lat": 42.8242,
+    "lon": -124.0645,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 0.81,
+    "day": false,
+    "region": "redw"
+   },
+   {
+    "lat": 42.8267,
+    "lon": -124.0589,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 0.81,
+    "day": false,
+    "region": "redw"
+   },
+   {
+    "lat": 42.8528,
+    "lon": -123.8753,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 4.8,
+    "day": false,
+    "region": "redw"
+   },
+   {
+    "lat": 42.856,
+    "lon": -123.8743,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 5.02,
+    "day": false,
+    "region": "redw"
+   },
+   {
+    "lat": 42.8875,
+    "lon": -123.8796,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.23,
+    "day": false,
+    "region": "redw"
+   },
+   {
+    "lat": 42.8901,
+    "lon": -123.874,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.52,
+    "day": false,
+    "region": "redw"
+   },
+   {
+    "lat": 42.898,
+    "lon": -123.8813,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.47,
+    "day": false,
+    "region": "redw"
+   },
+   {
+    "lat": 33.7953,
+    "lon": -117.4734,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.35,
+    "day": false,
+    "region": "jotr"
+   },
+   {
+    "lat": 34.1429,
+    "lon": -117.4273,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 0.92,
+    "day": false,
+    "region": "jotr"
+   },
+   {
+    "lat": 34.6216,
+    "lon": -117.1046,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 2.2,
+    "day": false,
+    "region": "jotr"
+   },
+   {
+    "lat": 34.6254,
+    "lon": -117.1023,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.36,
+    "day": false,
+    "region": "jotr"
+   },
+   {
+    "lat": 34.1514,
+    "lon": -118.1924,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.61,
+    "day": false,
+    "region": "chis"
+   },
+   {
+    "lat": 34.2955,
+    "lon": -118.8411,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 10.3,
+    "day": false,
+    "region": "chis"
+   },
+   {
+    "lat": 34.2967,
+    "lon": -118.8462,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 6.55,
+    "day": false,
+    "region": "chis"
+   },
+   {
+    "lat": 34.3263,
+    "lon": -118.53,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 0.38,
+    "day": false,
+    "region": "chis"
+   },
+   {
+    "lat": 34.3336,
+    "lon": -118.5207,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.38,
+    "day": false,
+    "region": "chis"
+   },
+   {
+    "lat": 34.4322,
+    "lon": -118.6449,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.11,
+    "day": false,
+    "region": "chis"
+   },
+   {
+    "lat": 33.4212,
+    "lon": -110.8629,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 3.74,
+    "day": false,
+    "region": "sagu"
+   },
+   {
+    "lat": 34.7815,
+    "lon": -112.0866,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 0.73,
+    "day": false,
+    "region": "grca"
+   },
+   {
+    "lat": 35.8288,
+    "lon": -118.6301,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 0.64,
+    "day": false,
+    "region": "seki"
+   },
+   {
+    "lat": 37.0256,
+    "lon": -120.1997,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 0.97,
+    "day": false,
+    "region": "yose"
+   },
+   {
+    "lat": 38.0981,
+    "lon": -120.0122,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.25,
+    "day": false,
+    "region": "yose"
+   },
+   {
+    "lat": 38.1045,
+    "lon": -120.0038,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.22,
+    "day": false,
+    "region": "yose"
+   },
+   {
+    "lat": 38.5718,
+    "lon": -120.4727,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.49,
+    "day": false,
+    "region": "yose"
+   },
+   {
+    "lat": 37.4538,
+    "lon": -121.9315,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.01,
+    "day": false,
+    "region": "pinn"
+   },
+   {
+    "lat": 37.4555,
+    "lon": -121.9333,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.06,
+    "day": false,
+    "region": "pinn"
+   },
+   {
+    "lat": 42.7286,
+    "lon": -122.9047,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.03,
+    "day": false,
+    "region": "crla"
+   },
+   {
+    "lat": 42.7294,
+    "lon": -122.9094,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.03,
+    "day": false,
+    "region": "crla"
+   },
+   {
+    "lat": 42.7359,
+    "lon": -122.9074,
+    "detected": "2026-12-17T10:21:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.7,
+    "day": false,
+    "region": "crla"
+   },
+   {
+    "lat": 44.2283,
+    "lon": -123.8398,
+    "detected": "2026-12-17T10:19:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 2.15,
+    "day": false,
+    "region": "crla"
+   },
+   {
+    "lat": 46.9748,
+    "lon": -122.2932,
+    "detected": "2026-12-17T10:19:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 0.9,
+    "day": false,
+    "region": "mora"
+   },
+   {
+    "lat": 47.5691,
+    "lon": -122.3434,
+    "detected": "2026-12-17T10:19:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 0.9,
+    "day": false,
+    "region": "olym"
+   },
    {
     "lat": 32.5969,
     "lon": -117.0134,
@@ -25,7 +545,7 @@
     "detected": "2026-12-17T09:26:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
-    "frp": 1.03,
+    "frp": 1.04,
     "day": false,
     "region": "jotr"
    },
@@ -45,17 +565,47 @@
     "detected": "2026-12-17T09:26:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
-    "frp": 1.05,
+    "frp": 1.06,
     "day": false,
     "region": "jotr"
    },
    {
-    "lat": 33.4909,
-    "lon": -117.6193,
+    "lat": 33.7931,
+    "lon": -117.4731,
     "detected": "2026-12-17T09:26:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
-    "frp": 0.85,
+    "frp": 1.74,
+    "day": false,
+    "region": "jotr"
+   },
+   {
+    "lat": 33.8756,
+    "lon": -116.9977,
+    "detected": "2026-12-17T09:26:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 0.75,
+    "day": false,
+    "region": "jotr"
+   },
+   {
+    "lat": 34.0785,
+    "lon": -117.4993,
+    "detected": "2026-12-17T09:26:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 0.93,
+    "day": false,
+    "region": "jotr"
+   },
+   {
+    "lat": 34.3531,
+    "lon": -116.8507,
+    "detected": "2026-12-17T09:26:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 0.6,
     "day": false,
     "region": "jotr"
    },
@@ -65,94 +615,24 @@
     "detected": "2026-12-17T09:26:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
-    "frp": 0.81,
+    "frp": 0.82,
     "day": false,
     "region": "chis"
    },
    {
-    "lat": 33.7163,
-    "lon": -117.7125,
-    "detected": "2026-12-17T09:25:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 1.53,
-    "day": false,
-    "region": "jotr"
-   },
-   {
-    "lat": 33.7931,
-    "lon": -117.4731,
-    "detected": "2026-12-17T09:25:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 1.73,
-    "day": false,
-    "region": "jotr"
-   },
-   {
-    "lat": 33.8756,
-    "lon": -116.9977,
-    "detected": "2026-12-17T09:25:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 0.74,
-    "day": false,
-    "region": "jotr"
-   },
-   {
-    "lat": 34.0785,
-    "lon": -117.4993,
-    "detected": "2026-12-17T09:25:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 0.93,
-    "day": false,
-    "region": "jotr"
-   },
-   {
-    "lat": 34.1416,
-    "lon": -117.4267,
-    "detected": "2026-12-17T09:25:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 1.21,
-    "day": false,
-    "region": "jotr"
-   },
-   {
-    "lat": 34.3531,
-    "lon": -116.8507,
-    "detected": "2026-12-17T09:25:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 0.6,
-    "day": false,
-    "region": "jotr"
-   },
-   {
-    "lat": 34.6228,
-    "lon": -117.0986,
-    "detected": "2026-12-17T09:25:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 0.93,
-    "day": false,
-    "region": "jotr"
-   },
-   {
     "lat": 33.7766,
     "lon": -118.237,
-    "detected": "2026-12-17T09:25:00Z",
+    "detected": "2026-12-17T09:26:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
-    "frp": 0.96,
+    "frp": 0.97,
     "day": false,
     "region": "chis"
    },
    {
     "lat": 33.8191,
     "lon": -118.2429,
-    "detected": "2026-12-17T09:25:00Z",
+    "detected": "2026-12-17T09:26:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
     "frp": 1.77,
@@ -162,7 +642,7 @@
    {
     "lat": 33.852,
     "lon": -118.3297,
-    "detected": "2026-12-17T09:25:00Z",
+    "detected": "2026-12-17T09:26:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
     "frp": 1.23,
@@ -172,27 +652,27 @@
    {
     "lat": 33.9315,
     "lon": -117.8412,
-    "detected": "2026-12-17T09:25:00Z",
+    "detected": "2026-12-17T09:26:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
-    "frp": 0.79,
+    "frp": 0.8,
     "day": false,
     "region": "chis"
    },
    {
     "lat": 34.0368,
     "lon": -118.1067,
-    "detected": "2026-12-17T09:25:00Z",
+    "detected": "2026-12-17T09:26:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
-    "frp": 0.56,
+    "frp": 0.57,
     "day": false,
     "region": "chis"
    },
    {
     "lat": 34.0411,
     "lon": -117.8233,
-    "detected": "2026-12-17T09:25:00Z",
+    "detected": "2026-12-17T09:26:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
     "frp": 0.79,
@@ -202,7 +682,7 @@
    {
     "lat": 34.1146,
     "lon": -117.9233,
-    "detected": "2026-12-17T09:25:00Z",
+    "detected": "2026-12-17T09:26:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
     "frp": 0.59,
@@ -212,7 +692,7 @@
    {
     "lat": 34.1522,
     "lon": -118.1958,
-    "detected": "2026-12-17T09:25:00Z",
+    "detected": "2026-12-17T09:26:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
     "frp": 2.13,
@@ -222,7 +702,7 @@
    {
     "lat": 34.323,
     "lon": -118.5257,
-    "detected": "2026-12-17T09:25:00Z",
+    "detected": "2026-12-17T09:26:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
     "frp": 0.69,
@@ -230,79 +710,29 @@
     "region": "chis"
    },
    {
-    "lat": 34.3334,
-    "lon": -118.5189,
-    "detected": "2026-12-17T09:25:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 2.41,
-    "day": false,
-    "region": "chis"
-   },
-   {
     "lat": 34.4303,
     "lon": -118.6464,
-    "detected": "2026-12-17T09:25:00Z",
+    "detected": "2026-12-17T09:26:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
-    "frp": 1.57,
+    "frp": 1.58,
     "day": false,
     "region": "chis"
    },
    {
     "lat": 34.8198,
     "lon": -118.7515,
-    "detected": "2026-12-17T09:25:00Z",
+    "detected": "2026-12-17T09:26:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
-    "frp": 0.82,
+    "frp": 0.83,
     "day": false,
     "region": "chis"
    },
    {
-    "lat": 31.9145,
-    "lon": -103.5256,
-    "detected": "2026-12-17T09:25:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 0.59,
-    "day": false,
-    "region": "cave"
-   },
-   {
-    "lat": 31.9165,
-    "lon": -103.526,
-    "detected": "2026-12-17T09:25:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 1.46,
-    "day": false,
-    "region": "cave"
-   },
-   {
-    "lat": 32.6048,
-    "lon": -103.584,
-    "detected": "2026-12-17T09:25:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 0.58,
-    "day": false,
-    "region": "cave"
-   },
-   {
-    "lat": 33.4161,
-    "lon": -110.8648,
-    "detected": "2026-12-17T09:25:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 36.48,
-    "day": false,
-    "region": "sagu"
-   },
-   {
     "lat": 35.5183,
     "lon": -113.3159,
-    "detected": "2026-12-17T09:25:00Z",
+    "detected": "2026-12-17T09:26:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
     "frp": 1.23,
@@ -312,97 +742,77 @@
    {
     "lat": 35.7447,
     "lon": -111.473,
-    "detected": "2026-12-17T09:25:00Z",
+    "detected": "2026-12-17T09:26:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
-    "frp": 0.57,
+    "frp": 0.58,
     "day": false,
     "region": "grca"
    },
    {
     "lat": 36.6941,
     "lon": -120.5826,
-    "detected": "2026-12-17T09:25:00Z",
+    "detected": "2026-12-17T09:26:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
-    "frp": 0.79,
+    "frp": 0.8,
     "day": false,
     "region": "pinn"
    },
    {
-    "lat": 38.0961,
-    "lon": -120.0099,
-    "detected": "2026-12-17T09:24:00Z",
+    "lat": 31.9145,
+    "lon": -103.5256,
+    "detected": "2026-12-17T09:26:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
-    "frp": 6.6,
+    "frp": 0.6,
     "day": false,
-    "region": "yose"
+    "region": "cave"
    },
    {
-    "lat": 38.1035,
-    "lon": -119.9986,
-    "detected": "2026-12-17T09:24:00Z",
+    "lat": 31.9165,
+    "lon": -103.526,
+    "detected": "2026-12-17T09:26:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
-    "frp": 0.77,
+    "frp": 1.46,
     "day": false,
-    "region": "yose"
+    "region": "cave"
    },
    {
-    "lat": 38.5705,
-    "lon": -120.4689,
-    "detected": "2026-12-17T09:24:00Z",
+    "lat": 32.6048,
+    "lon": -103.584,
+    "detected": "2026-12-17T09:26:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
-    "frp": 2.89,
+    "frp": 0.59,
     "day": false,
-    "region": "yose"
-   },
-   {
-    "lat": 40.5171,
-    "lon": -123.7803,
-    "detected": "2026-12-17T09:24:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 2.01,
-    "day": false,
-    "region": "redw"
-   },
-   {
-    "lat": 42.8892,
-    "lon": -123.883,
-    "detected": "2026-12-17T09:23:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 2.07,
-    "day": false,
-    "region": "redw"
+    "region": "cave"
    },
    {
     "lat": 42.7054,
     "lon": -122.7041,
-    "detected": "2026-12-17T09:23:00Z",
+    "detected": "2026-12-17T09:24:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
-    "frp": 1.47,
+    "frp": 1.48,
     "day": false,
     "region": "crla"
    },
    {
     "lat": 42.7325,
     "lon": -121.8212,
-    "detected": "2026-12-17T09:23:00Z",
+    "detected": "2026-12-17T09:24:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
-    "frp": 3.65,
+    "frp": 3.66,
     "day": false,
     "region": "crla"
    },
    {
     "lat": 42.733,
     "lon": -121.829,
-    "detected": "2026-12-17T09:23:00Z",
+    "detected": "2026-12-17T09:24:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
     "frp": 1.64,
@@ -412,7 +822,7 @@
    {
     "lat": 42.7656,
     "lon": -122.6169,
-    "detected": "2026-12-17T09:23:00Z",
+    "detected": "2026-12-17T09:24:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
     "frp": 0.7,
@@ -422,7 +832,7 @@
    {
     "lat": 42.7895,
     "lon": -122.5931,
-    "detected": "2026-12-17T09:23:00Z",
+    "detected": "2026-12-17T09:24:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
     "frp": 1.95,
@@ -432,27 +842,47 @@
    {
     "lat": 46.5861,
     "lon": -121.0768,
-    "detected": "2026-12-17T09:22:00Z",
+    "detected": "2026-12-17T09:21:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
-    "frp": 8.23,
+    "frp": 8.24,
     "day": false,
     "region": "mora"
    },
    {
     "lat": 46.5866,
     "lon": -121.0858,
-    "detected": "2026-12-17T09:22:00Z",
+    "detected": "2026-12-17T09:21:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
-    "frp": 8.23,
+    "frp": 8.24,
     "day": false,
     "region": "mora"
    },
    {
+    "lat": 42.6836,
+    "lon": -111.5938,
+    "detected": "2026-12-17T09:21:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 4.75,
+    "day": false,
+    "region": "grte"
+   },
+   {
+    "lat": 42.6868,
+    "lon": -111.5928,
+    "detected": "2026-12-17T09:21:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 4.75,
+    "day": false,
+    "region": "grte"
+   },
+   {
     "lat": 47.2713,
     "lon": -111.9229,
-    "detected": "2026-12-17T09:22:00Z",
+    "detected": "2026-12-17T09:21:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
     "frp": 3.72,
@@ -462,7 +892,7 @@
    {
     "lat": 47.2761,
     "lon": -111.9327,
-    "detected": "2026-12-17T09:22:00Z",
+    "detected": "2026-12-17T09:21:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
     "frp": 0.82,
@@ -470,149 +900,19 @@
     "region": "glac"
    },
    {
-    "lat": 47.5665,
-    "lon": -122.3426,
-    "detected": "2026-12-17T09:22:00Z",
-    "source": "VIIRS_NOAA21",
+    "lat": 31.2664,
+    "lon": -103.0883,
+    "detected": "2026-12-17T08:43:00Z",
+    "source": "VIIRS_NOAA20",
     "confidence": "n",
     "frp": 0.79,
     "day": false,
-    "region": "olym"
+    "region": "cave"
    },
    {
-    "lat": 31.2667,
-    "lon": -103.0878,
+    "lat": 31.2761,
+    "lon": -103.1529,
     "detected": "2026-12-17T08:43:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 0.78,
-    "day": false,
-    "region": "cave"
-   },
-   {
-    "lat": 31.2765,
-    "lon": -103.1524,
-    "detected": "2026-12-17T08:43:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 0.51,
-    "day": false,
-    "region": "cave"
-   },
-   {
-    "lat": 31.4624,
-    "lon": -103.2596,
-    "detected": "2026-12-17T08:43:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.13,
-    "day": false,
-    "region": "cave"
-   },
-   {
-    "lat": 31.499,
-    "lon": -103.5303,
-    "detected": "2026-12-17T08:43:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 0.76,
-    "day": false,
-    "region": "cave"
-   },
-   {
-    "lat": 28.1231,
-    "lon": -103.8322,
-    "detected": "2026-12-17T08:43:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 0.81,
-    "day": false,
-    "region": "bibe"
-   },
-   {
-    "lat": 28.1237,
-    "lon": -103.8361,
-    "detected": "2026-12-17T08:43:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 0.81,
-    "day": false,
-    "region": "bibe"
-   },
-   {
-    "lat": 34.6108,
-    "lon": -117.3397,
-    "detected": "2026-12-17T08:42:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.45,
-    "day": false,
-    "region": "jotr"
-   },
-   {
-    "lat": 31.7789,
-    "lon": -103.6301,
-    "detected": "2026-12-17T08:42:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 0.68,
-    "day": false,
-    "region": "cave"
-   },
-   {
-    "lat": 31.8022,
-    "lon": -103.2359,
-    "detected": "2026-12-17T08:42:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 2.47,
-    "day": false,
-    "region": "cave"
-   },
-   {
-    "lat": 31.8055,
-    "lon": -103.2352,
-    "detected": "2026-12-17T08:42:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 2.47,
-    "day": false,
-    "region": "cave"
-   },
-   {
-    "lat": 31.811,
-    "lon": -103.8992,
-    "detected": "2026-12-17T08:42:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 0.4,
-    "day": false,
-    "region": "cave"
-   },
-   {
-    "lat": 32.005,
-    "lon": -104.0036,
-    "detected": "2026-12-17T08:42:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 0.73,
-    "day": false,
-    "region": "cave"
-   },
-   {
-    "lat": 32.1225,
-    "lon": -103.2896,
-    "detected": "2026-12-17T08:42:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 2.82,
-    "day": false,
-    "region": "cave"
-   },
-   {
-    "lat": 32.2174,
-    "lon": -103.5235,
-    "detected": "2026-12-17T08:42:00Z",
     "source": "VIIRS_NOAA20",
     "confidence": "n",
     "frp": 0.52,
@@ -620,9 +920,139 @@
     "region": "cave"
    },
    {
-    "lat": 32.2213,
-    "lon": -103.527,
-    "detected": "2026-12-17T08:42:00Z",
+    "lat": 28.1228,
+    "lon": -103.8327,
+    "detected": "2026-12-17T08:43:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 0.79,
+    "day": false,
+    "region": "bibe"
+   },
+   {
+    "lat": 28.1234,
+    "lon": -103.8366,
+    "detected": "2026-12-17T08:43:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 0.79,
+    "day": false,
+    "region": "bibe"
+   },
+   {
+    "lat": 34.6103,
+    "lon": -117.3425,
+    "detected": "2026-12-17T08:41:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.45,
+    "day": false,
+    "region": "jotr"
+   },
+   {
+    "lat": 33.4168,
+    "lon": -110.8671,
+    "detected": "2026-12-17T08:41:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 7.58,
+    "day": false,
+    "region": "sagu"
+   },
+   {
+    "lat": 31.462,
+    "lon": -103.2601,
+    "detected": "2026-12-17T08:41:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.14,
+    "day": false,
+    "region": "cave"
+   },
+   {
+    "lat": 31.4986,
+    "lon": -103.5308,
+    "detected": "2026-12-17T08:41:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 0.77,
+    "day": false,
+    "region": "cave"
+   },
+   {
+    "lat": 31.7785,
+    "lon": -103.6306,
+    "detected": "2026-12-17T08:41:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 0.68,
+    "day": false,
+    "region": "cave"
+   },
+   {
+    "lat": 31.8018,
+    "lon": -103.2364,
+    "detected": "2026-12-17T08:41:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 2.48,
+    "day": false,
+    "region": "cave"
+   },
+   {
+    "lat": 31.8051,
+    "lon": -103.2357,
+    "detected": "2026-12-17T08:41:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 2.48,
+    "day": false,
+    "region": "cave"
+   },
+   {
+    "lat": 31.8107,
+    "lon": -103.8997,
+    "detected": "2026-12-17T08:41:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 0.4,
+    "day": false,
+    "region": "cave"
+   },
+   {
+    "lat": 32.0046,
+    "lon": -104.0041,
+    "detected": "2026-12-17T08:41:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 0.73,
+    "day": false,
+    "region": "cave"
+   },
+   {
+    "lat": 32.1221,
+    "lon": -103.2901,
+    "detected": "2026-12-17T08:41:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 2.83,
+    "day": false,
+    "region": "cave"
+   },
+   {
+    "lat": 32.217,
+    "lon": -103.524,
+    "detected": "2026-12-17T08:41:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 0.53,
+    "day": false,
+    "region": "cave"
+   },
+   {
+    "lat": 32.2209,
+    "lon": -103.5275,
+    "detected": "2026-12-17T08:41:00Z",
     "source": "VIIRS_NOAA20",
     "confidence": "n",
     "frp": 0.8,
@@ -630,38 +1060,28 @@
     "region": "cave"
    },
    {
-    "lat": 32.3291,
-    "lon": -103.4039,
-    "detected": "2026-12-17T08:42:00Z",
+    "lat": 32.3288,
+    "lon": -103.4044,
+    "detected": "2026-12-17T08:41:00Z",
     "source": "VIIRS_NOAA20",
     "confidence": "n",
-    "frp": 0.46,
+    "frp": 0.47,
     "day": false,
     "region": "cave"
    },
    {
-    "lat": 33.4172,
-    "lon": -110.8661,
-    "detected": "2026-12-17T08:42:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 7.57,
-    "day": false,
-    "region": "sagu"
-   },
-   {
-    "lat": 38.0241,
-    "lon": -106.3687,
+    "lat": 38.0237,
+    "lon": -106.3695,
     "detected": "2026-12-17T08:41:00Z",
     "source": "VIIRS_NOAA20",
     "confidence": "n",
-    "frp": 3.18,
+    "frp": 3.19,
     "day": false,
     "region": "grsa"
    },
    {
-    "lat": 35.4091,
-    "lon": -93.7735,
+    "lat": 35.4088,
+    "lon": -93.7743,
     "detected": "2026-12-17T08:41:00Z",
     "source": "VIIRS_NOAA20",
     "confidence": "n",
@@ -670,74 +1090,54 @@
     "region": "hosp"
    },
    {
-    "lat": 39.6542,
-    "lon": -104.7085,
-    "detected": "2026-12-17T08:40:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 0.97,
-    "day": false,
-    "region": "romo"
-   },
-   {
-    "lat": 41.4755,
-    "lon": -106.5419,
-    "detected": "2026-12-17T08:40:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 3.2,
-    "day": false,
-    "region": "romo"
-   },
-   {
-    "lat": 42.6842,
-    "lon": -111.5956,
-    "detected": "2026-12-17T08:40:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 8.77,
-    "day": false,
-    "region": "grte"
-   },
-   {
-    "lat": 42.6849,
-    "lon": -111.5938,
-    "detected": "2026-12-17T08:40:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "h",
-    "frp": 10.24,
-    "day": false,
-    "region": "grte"
-   },
-   {
-    "lat": 42.6897,
-    "lon": -111.5949,
-    "detected": "2026-12-17T08:40:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 4.45,
-    "day": false,
-    "region": "grte"
-   },
-   {
-    "lat": 38.838,
-    "lon": -84.2399,
+    "lat": 42.6838,
+    "lon": -111.5971,
     "detected": "2026-12-17T08:39:00Z",
     "source": "VIIRS_NOAA20",
     "confidence": "n",
-    "frp": 2.66,
+    "frp": 8.66,
+    "day": false,
+    "region": "grte"
+   },
+   {
+    "lat": 42.6893,
+    "lon": -111.5965,
+    "detected": "2026-12-17T08:39:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 4.35,
+    "day": false,
+    "region": "grte"
+   },
+   {
+    "lat": 39.6538,
+    "lon": -104.7091,
+    "detected": "2026-12-17T08:39:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 0.98,
+    "day": false,
+    "region": "romo"
+   },
+   {
+    "lat": 41.4751,
+    "lon": -106.5427,
+    "detected": "2026-12-17T08:39:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 3.21,
+    "day": false,
+    "region": "romo"
+   },
+   {
+    "lat": 38.8382,
+    "lon": -84.2423,
+    "detected": "2026-12-17T08:39:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 2.67,
     "day": false,
     "region": "vsp"
-   },
-   {
-    "lat": 41.4621,
-    "lon": -81.6736,
-    "detected": "2026-12-17T08:39:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 2.84,
-    "day": false,
-    "region": "cuva"
    },
    {
     "lat": 31.5236,
@@ -748,6 +1148,46 @@
     "frp": 2.83,
     "day": false,
     "region": "cave"
+   },
+   {
+    "lat": 33.0037,
+    "lon": -79.8783,
+    "detected": "2026-12-17T07:43:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 1.21,
+    "day": false,
+    "region": "cong"
+   },
+   {
+    "lat": 33.586,
+    "lon": -81.7836,
+    "detected": "2026-12-17T07:43:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 0.77,
+    "day": false,
+    "region": "cong"
+   },
+   {
+    "lat": 34.3748,
+    "lon": -79.8849,
+    "detected": "2026-12-17T07:43:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 2.99,
+    "day": false,
+    "region": "cong"
+   },
+   {
+    "lat": 34.3769,
+    "lon": -79.8845,
+    "detected": "2026-12-17T07:43:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 0.78,
+    "day": false,
+    "region": "cong"
    },
    {
     "lat": 32.2137,
@@ -830,46 +1270,6 @@
     "region": "vsp"
    },
    {
-    "lat": 33.0037,
-    "lon": -79.8783,
-    "detected": "2026-12-17T07:43:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 1.21,
-    "day": false,
-    "region": "cong"
-   },
-   {
-    "lat": 33.586,
-    "lon": -81.7836,
-    "detected": "2026-12-17T07:43:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 0.77,
-    "day": false,
-    "region": "cong"
-   },
-   {
-    "lat": 34.3748,
-    "lon": -79.8849,
-    "detected": "2026-12-17T07:43:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 2.99,
-    "day": false,
-    "region": "cong"
-   },
-   {
-    "lat": 34.3769,
-    "lon": -79.8845,
-    "detected": "2026-12-17T07:43:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 0.78,
-    "day": false,
-    "region": "cong"
-   },
-   {
     "lat": 34.3446,
     "lon": -82.7749,
     "detected": "2026-12-17T07:43:00Z",
@@ -928,6 +1328,26 @@
     "frp": 0.56,
     "day": false,
     "region": "maca"
+   },
+   {
+    "lat": 40.3047,
+    "lon": -79.8782,
+    "detected": "2026-12-17T07:41:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 1.61,
+    "day": false,
+    "region": "wvwma"
+   },
+   {
+    "lat": 40.3904,
+    "lon": -79.8589,
+    "detected": "2026-12-17T07:41:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 1.2,
+    "day": false,
+    "region": "wvwma"
    },
    {
     "lat": 38.342,
@@ -1000,24 +1420,14 @@
     "region": "wvsp"
    },
    {
-    "lat": 40.3047,
-    "lon": -79.8782,
+    "lat": 41.4607,
+    "lon": -81.6746,
     "detected": "2026-12-17T07:41:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
-    "frp": 1.61,
+    "frp": 5.04,
     "day": false,
-    "region": "wvwma"
-   },
-   {
-    "lat": 40.3904,
-    "lon": -79.8589,
-    "detected": "2026-12-17T07:41:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 1.2,
-    "day": false,
-    "region": "wvwma"
+    "region": "cuva"
    },
    {
     "lat": 33.0069,
@@ -1050,14 +1460,84 @@
     "region": "cong"
    },
    {
-    "lat": 33.6831,
-    "lon": -92.7118,
-    "detected": "2026-12-17T07:01:00Z",
+    "lat": 33.6827,
+    "lon": -92.7144,
+    "detected": "2026-12-17T07:03:00Z",
     "source": "VIIRS_NOAA20",
     "confidence": "n",
     "frp": 1.62,
     "day": false,
     "region": "hosp"
+   },
+   {
+    "lat": 37.2345,
+    "lon": -82.0401,
+    "detected": "2026-12-17T07:01:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.87,
+    "day": false,
+    "region": "gwnf"
+   },
+   {
+    "lat": 37.2352,
+    "lon": -82.0383,
+    "detected": "2026-12-17T07:01:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.08,
+    "day": false,
+    "region": "gwnf"
+   },
+   {
+    "lat": 37.2735,
+    "lon": -80.0023,
+    "detected": "2026-12-17T07:01:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.48,
+    "day": false,
+    "region": "gwnf"
+   },
+   {
+    "lat": 38.4687,
+    "lon": -81.0916,
+    "detected": "2026-12-17T07:01:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 4.93,
+    "day": false,
+    "region": "gwnf"
+   },
+   {
+    "lat": 38.5965,
+    "lon": -82.8337,
+    "detected": "2026-12-17T07:01:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 0.69,
+    "day": false,
+    "region": "gwnf"
+   },
+   {
+    "lat": 39.0794,
+    "lon": -79.6932,
+    "detected": "2026-12-17T07:01:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.09,
+    "day": false,
+    "region": "gwnf"
+   },
+   {
+    "lat": 34.8419,
+    "lon": -79.7438,
+    "detected": "2026-12-17T07:01:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.74,
+    "day": false,
+    "region": "cong"
    },
    {
     "lat": 37.0653,
@@ -1138,16 +1618,6 @@
     "frp": 1.67,
     "day": false,
     "region": "vsp"
-   },
-   {
-    "lat": 34.8419,
-    "lon": -79.7438,
-    "detected": "2026-12-17T07:01:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.74,
-    "day": false,
-    "region": "cong"
    },
    {
     "lat": 34.2398,
@@ -1330,66 +1800,6 @@
     "region": "wvsp"
    },
    {
-    "lat": 37.2345,
-    "lon": -82.0401,
-    "detected": "2026-12-17T07:01:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.87,
-    "day": false,
-    "region": "gwnf"
-   },
-   {
-    "lat": 37.2352,
-    "lon": -82.0383,
-    "detected": "2026-12-17T07:01:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.08,
-    "day": false,
-    "region": "gwnf"
-   },
-   {
-    "lat": 37.2735,
-    "lon": -80.0023,
-    "detected": "2026-12-17T07:01:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.48,
-    "day": false,
-    "region": "gwnf"
-   },
-   {
-    "lat": 38.4687,
-    "lon": -81.0916,
-    "detected": "2026-12-17T07:01:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 4.93,
-    "day": false,
-    "region": "gwnf"
-   },
-   {
-    "lat": 38.5965,
-    "lon": -82.8337,
-    "detected": "2026-12-17T07:01:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 0.69,
-    "day": false,
-    "region": "gwnf"
-   },
-   {
-    "lat": 39.0794,
-    "lon": -79.6932,
-    "detected": "2026-12-17T07:01:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.09,
-    "day": false,
-    "region": "gwnf"
-   },
-   {
     "lat": 39.2082,
     "lon": -77.459,
     "detected": "2026-12-17T07:01:00Z",
@@ -1398,6 +1808,76 @@
     "frp": 0.99,
     "day": false,
     "region": "pot"
+   },
+   {
+    "lat": 39.7918,
+    "lon": -78.8814,
+    "detected": "2026-12-17T06:58:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 0.79,
+    "day": false,
+    "region": "wvwma"
+   },
+   {
+    "lat": 40.3053,
+    "lon": -79.8762,
+    "detected": "2026-12-17T06:58:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.82,
+    "day": false,
+    "region": "wvwma"
+   },
+   {
+    "lat": 40.3122,
+    "lon": -80.6105,
+    "detected": "2026-12-17T06:58:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 2.8,
+    "day": false,
+    "region": "wvwma"
+   },
+   {
+    "lat": 40.3945,
+    "lon": -79.8535,
+    "detected": "2026-12-17T06:58:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 4.07,
+    "day": false,
+    "region": "wvwma"
+   },
+   {
+    "lat": 40.3952,
+    "lon": -79.8599,
+    "detected": "2026-12-17T06:58:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 4.07,
+    "day": false,
+    "region": "wvwma"
+   },
+   {
+    "lat": 40.5707,
+    "lon": -83.1393,
+    "detected": "2026-12-17T06:58:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.4,
+    "day": false,
+    "region": "wvwma"
+   },
+   {
+    "lat": 40.8913,
+    "lon": -77.7128,
+    "detected": "2026-12-17T06:58:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.94,
+    "day": false,
+    "region": "wvwma"
    },
    {
     "lat": 39.5853,
@@ -1480,76 +1960,6 @@
     "region": "cuva"
    },
    {
-    "lat": 39.7918,
-    "lon": -78.8814,
-    "detected": "2026-12-17T06:58:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 0.79,
-    "day": false,
-    "region": "wvwma"
-   },
-   {
-    "lat": 40.3053,
-    "lon": -79.8762,
-    "detected": "2026-12-17T06:58:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.82,
-    "day": false,
-    "region": "wvwma"
-   },
-   {
-    "lat": 40.3122,
-    "lon": -80.6105,
-    "detected": "2026-12-17T06:58:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 2.8,
-    "day": false,
-    "region": "wvwma"
-   },
-   {
-    "lat": 40.3945,
-    "lon": -79.8535,
-    "detected": "2026-12-17T06:58:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 4.07,
-    "day": false,
-    "region": "wvwma"
-   },
-   {
-    "lat": 40.3952,
-    "lon": -79.8599,
-    "detected": "2026-12-17T06:58:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 4.07,
-    "day": false,
-    "region": "wvwma"
-   },
-   {
-    "lat": 40.5707,
-    "lon": -83.1393,
-    "detected": "2026-12-17T06:58:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.4,
-    "day": false,
-    "region": "wvwma"
-   },
-   {
-    "lat": 40.8913,
-    "lon": -77.7128,
-    "detected": "2026-12-17T06:58:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.94,
-    "day": false,
-    "region": "wvwma"
-   },
-   {
     "lat": 39.9414,
     "lon": -76.8162,
     "detected": "2026-12-17T06:58:00Z",
@@ -1588,66 +1998,6 @@
     "frp": 3.81,
     "day": false,
     "region": "cong"
-   },
-   {
-    "lat": 19.404,
-    "lon": -155.2669,
-    "detected": "2026-12-17T02:19:00Z",
-    "source": "MODIS",
-    "confidence": "72",
-    "frp": 30.85,
-    "day": true,
-    "region": "havo"
-   },
-   {
-    "lat": 19.4012,
-    "lon": -155.284,
-    "detected": "2026-12-17T00:22:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 23.43,
-    "day": true,
-    "region": "havo"
-   },
-   {
-    "lat": 19.4038,
-    "lon": -155.2868,
-    "detected": "2026-12-17T00:22:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "h",
-    "frp": 36.94,
-    "day": true,
-    "region": "havo"
-   },
-   {
-    "lat": 19.4053,
-    "lon": -155.2706,
-    "detected": "2026-12-17T00:22:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 20.47,
-    "day": true,
-    "region": "havo"
-   },
-   {
-    "lat": 19.407,
-    "lon": -155.2905,
-    "detected": "2026-12-17T00:22:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 23.43,
-    "day": true,
-    "region": "havo"
-   },
-   {
-    "lat": 19.4075,
-    "lon": -155.2847,
-    "detected": "2026-12-17T00:22:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "h",
-    "frp": 23.43,
-    "day": true,
-    "region": "havo"
    },
    {
     "lat": 19.4169,
@@ -2100,34 +2450,24 @@
     "region": "chis"
    },
    {
-    "lat": 35.6737,
-    "lon": -120.5743,
+    "lat": 35.8306,
+    "lon": -118.6267,
     "detected": "2026-12-16T21:03:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
-    "frp": 10.31,
+    "frp": 9.21,
     "day": true,
-    "region": "pinn"
+    "region": "seki"
    },
    {
-    "lat": 35.7133,
-    "lon": -120.6084,
+    "lat": 37.0706,
+    "lon": -119.2017,
     "detected": "2026-12-16T21:03:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
-    "frp": 4.89,
+    "frp": 3.14,
     "day": true,
-    "region": "pinn"
-   },
-   {
-    "lat": 37.0634,
-    "lon": -122.1535,
-    "detected": "2026-12-16T21:03:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 4.58,
-    "day": true,
-    "region": "pinn"
+    "region": "seki"
    },
    {
     "lat": 38.1623,
@@ -2160,6 +2500,36 @@
     "region": "yose"
    },
    {
+    "lat": 35.6737,
+    "lon": -120.5743,
+    "detected": "2026-12-16T21:03:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 10.31,
+    "day": true,
+    "region": "pinn"
+   },
+   {
+    "lat": 35.7133,
+    "lon": -120.6084,
+    "detected": "2026-12-16T21:03:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 4.89,
+    "day": true,
+    "region": "pinn"
+   },
+   {
+    "lat": 37.0634,
+    "lon": -122.1535,
+    "detected": "2026-12-16T21:03:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 4.58,
+    "day": true,
+    "region": "pinn"
+   },
+   {
     "lat": 38.0255,
     "lon": -106.3523,
     "detected": "2026-12-16T21:03:00Z",
@@ -2190,26 +2560,6 @@
     "region": "deva"
    },
    {
-    "lat": 35.8306,
-    "lon": -118.6267,
-    "detected": "2026-12-16T21:03:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 9.21,
-    "day": true,
-    "region": "seki"
-   },
-   {
-    "lat": 37.0706,
-    "lon": -119.2017,
-    "detected": "2026-12-16T21:03:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 3.14,
-    "day": true,
-    "region": "seki"
-   },
-   {
     "lat": 42.2263,
     "lon": -123.0149,
     "detected": "2026-12-16T20:25:00Z",
@@ -2238,6 +2588,36 @@
     "frp": 45.59,
     "day": true,
     "region": "yell"
+   },
+   {
+    "lat": 40.8434,
+    "lon": -123.8232,
+    "detected": "2026-12-16T20:23:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 2.76,
+    "day": true,
+    "region": "redw"
+   },
+   {
+    "lat": 37.5335,
+    "lon": -120.0509,
+    "detected": "2026-12-16T20:23:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 2.42,
+    "day": true,
+    "region": "yose"
+   },
+   {
+    "lat": 38.5328,
+    "lon": -120.8081,
+    "detected": "2026-12-16T20:23:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 2.14,
+    "day": true,
+    "region": "yose"
    },
    {
     "lat": 35.5129,
@@ -2300,34 +2680,14 @@
     "region": "pinn"
    },
    {
-    "lat": 37.5335,
-    "lon": -120.0509,
+    "lat": 43.5211,
+    "lon": -109.716,
     "detected": "2026-12-16T20:23:00Z",
     "source": "VIIRS_NOAA20",
     "confidence": "n",
-    "frp": 2.42,
+    "frp": 22.07,
     "day": true,
-    "region": "yose"
-   },
-   {
-    "lat": 38.5328,
-    "lon": -120.8081,
-    "detected": "2026-12-16T20:23:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 2.14,
-    "day": true,
-    "region": "yose"
-   },
-   {
-    "lat": 40.8434,
-    "lon": -123.8232,
-    "detected": "2026-12-16T20:23:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 2.76,
-    "day": true,
-    "region": "redw"
+    "region": "grte"
    },
    {
     "lat": 47.2063,
@@ -2418,16 +2778,6 @@
     "frp": 23.36,
     "day": true,
     "region": "grsa"
-   },
-   {
-    "lat": 43.5211,
-    "lon": -109.716,
-    "detected": "2026-12-16T20:23:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 22.07,
-    "day": true,
-    "region": "grte"
    },
    {
     "lat": 39.3206,
@@ -2730,6 +3080,56 @@
     "region": "indu"
    },
    {
+    "lat": 40.3922,
+    "lon": -79.8487,
+    "detected": "2026-12-16T18:40:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 3.5,
+    "day": true,
+    "region": "wvwma"
+   },
+   {
+    "lat": 36.6024,
+    "lon": -78.5766,
+    "detected": "2026-12-16T18:40:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 2.89,
+    "day": true,
+    "region": "gwnf"
+   },
+   {
+    "lat": 36.6699,
+    "lon": -78.4942,
+    "detected": "2026-12-16T18:40:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 3.75,
+    "day": true,
+    "region": "gwnf"
+   },
+   {
+    "lat": 37.6245,
+    "lon": -78.3634,
+    "detected": "2026-12-16T18:40:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 3.23,
+    "day": true,
+    "region": "gwnf"
+   },
+   {
+    "lat": 39.12,
+    "lon": -80.6988,
+    "detected": "2026-12-16T18:40:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 2.95,
+    "day": true,
+    "region": "gwnf"
+   },
+   {
     "lat": 34.0922,
     "lon": -93.1281,
     "detected": "2026-12-16T18:40:00Z",
@@ -2910,56 +3310,6 @@
     "region": "blri"
    },
    {
-    "lat": 40.3922,
-    "lon": -79.8487,
-    "detected": "2026-12-16T18:40:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 3.5,
-    "day": true,
-    "region": "wvwma"
-   },
-   {
-    "lat": 36.6024,
-    "lon": -78.5766,
-    "detected": "2026-12-16T18:40:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 2.89,
-    "day": true,
-    "region": "gwnf"
-   },
-   {
-    "lat": 36.6699,
-    "lon": -78.4942,
-    "detected": "2026-12-16T18:40:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 3.75,
-    "day": true,
-    "region": "gwnf"
-   },
-   {
-    "lat": 37.6245,
-    "lon": -78.3634,
-    "detected": "2026-12-16T18:40:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 3.23,
-    "day": true,
-    "region": "gwnf"
-   },
-   {
-    "lat": 39.12,
-    "lon": -80.6988,
-    "detected": "2026-12-16T18:40:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 2.95,
-    "day": true,
-    "region": "gwnf"
-   },
-   {
     "lat": 41.635,
     "lon": -87.1394,
     "detected": "2026-12-16T18:40:00Z",
@@ -3080,26 +3430,6 @@
     "region": "pn"
    },
    {
-    "lat": 36.9784,
-    "lon": -77.0055,
-    "detected": "2026-12-16T17:41:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 2.2,
-    "day": true,
-    "region": "vsp"
-   },
-   {
-    "lat": 36.0707,
-    "lon": -79.376,
-    "detected": "2026-12-16T17:41:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 6.88,
-    "day": true,
-    "region": "blri"
-   },
-   {
     "lat": 36.6063,
     "lon": -78.5758,
     "detected": "2026-12-16T17:41:00Z",
@@ -3118,6 +3448,26 @@
     "frp": 2.56,
     "day": true,
     "region": "gwnf"
+   },
+   {
+    "lat": 36.9784,
+    "lon": -77.0055,
+    "detected": "2026-12-16T17:41:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 2.2,
+    "day": true,
+    "region": "vsp"
+   },
+   {
+    "lat": 36.0707,
+    "lon": -79.376,
+    "detected": "2026-12-16T17:41:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 6.88,
+    "day": true,
+    "region": "blri"
    },
    {
     "lat": 19.4084,
@@ -3320,26 +3670,6 @@
     "region": "pinn"
    },
    {
-    "lat": 38.1022,
-    "lon": -119.9963,
-    "detected": "2026-12-16T10:40:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 3.76,
-    "day": false,
-    "region": "yose"
-   },
-   {
-    "lat": 38.104,
-    "lon": -119.9827,
-    "detected": "2026-12-16T10:40:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.27,
-    "day": false,
-    "region": "yose"
-   },
-   {
     "lat": 40.4213,
     "lon": -123.4512,
     "detected": "2026-12-16T10:40:00Z",
@@ -3478,6 +3808,26 @@
     "frp": 1.12,
     "day": false,
     "region": "redw"
+   },
+   {
+    "lat": 38.1022,
+    "lon": -119.9963,
+    "detected": "2026-12-16T10:40:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 3.76,
+    "day": false,
+    "region": "yose"
+   },
+   {
+    "lat": 38.104,
+    "lon": -119.9827,
+    "detected": "2026-12-16T10:40:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.27,
+    "day": false,
+    "region": "yose"
    },
    {
     "lat": 42.7328,
@@ -3780,6 +4130,16 @@
     "region": "noca"
    },
    {
+    "lat": 40.4528,
+    "lon": -123.7651,
+    "detected": "2026-12-16T09:43:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 1.64,
+    "day": false,
+    "region": "redw"
+   },
+   {
     "lat": 32.8555,
     "lon": -117.147,
     "detected": "2026-12-16T09:43:00Z",
@@ -4000,46 +4360,6 @@
     "region": "sagu"
    },
    {
-    "lat": 36.6947,
-    "lon": -120.5817,
-    "detected": "2026-12-16T09:43:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 1.1,
-    "day": false,
-    "region": "pinn"
-   },
-   {
-    "lat": 36.7133,
-    "lon": -121.7662,
-    "detected": "2026-12-16T09:43:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 0.71,
-    "day": false,
-    "region": "pinn"
-   },
-   {
-    "lat": 37.4542,
-    "lon": -121.9311,
-    "detected": "2026-12-16T09:43:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 1.37,
-    "day": false,
-    "region": "pinn"
-   },
-   {
-    "lat": 37.4563,
-    "lon": -121.9326,
-    "detected": "2026-12-16T09:43:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 1.22,
-    "day": false,
-    "region": "pinn"
-   },
-   {
     "lat": 37.2209,
     "lon": -120.3069,
     "detected": "2026-12-16T09:43:00Z",
@@ -4080,14 +4400,44 @@
     "region": "yose"
    },
    {
-    "lat": 40.4528,
-    "lon": -123.7651,
+    "lat": 36.6947,
+    "lon": -120.5817,
     "detected": "2026-12-16T09:43:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
-    "frp": 1.64,
+    "frp": 1.1,
     "day": false,
-    "region": "redw"
+    "region": "pinn"
+   },
+   {
+    "lat": 36.7133,
+    "lon": -121.7662,
+    "detected": "2026-12-16T09:43:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 0.71,
+    "day": false,
+    "region": "pinn"
+   },
+   {
+    "lat": 37.4542,
+    "lon": -121.9311,
+    "detected": "2026-12-16T09:43:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 1.37,
+    "day": false,
+    "region": "pinn"
+   },
+   {
+    "lat": 37.4563,
+    "lon": -121.9326,
+    "detected": "2026-12-16T09:43:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 1.22,
+    "day": false,
+    "region": "pinn"
    },
    {
     "lat": 46.3119,
@@ -4440,6 +4790,36 @@
     "region": "chis"
    },
    {
+    "lat": 33.2833,
+    "lon": -111.586,
+    "detected": "2026-12-16T09:02:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 0.67,
+    "day": false,
+    "region": "sagu"
+   },
+   {
+    "lat": 33.2853,
+    "lon": -111.5906,
+    "detected": "2026-12-16T09:02:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.47,
+    "day": false,
+    "region": "sagu"
+   },
+   {
+    "lat": 33.4169,
+    "lon": -110.8635,
+    "detected": "2026-12-16T09:02:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 2.32,
+    "day": false,
+    "region": "sagu"
+   },
+   {
     "lat": 31.2766,
     "lon": -103.1551,
     "detected": "2026-12-16T09:02:00Z",
@@ -4548,36 +4928,6 @@
     "frp": 0.38,
     "day": false,
     "region": "cave"
-   },
-   {
-    "lat": 33.2833,
-    "lon": -111.586,
-    "detected": "2026-12-16T09:02:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 0.67,
-    "day": false,
-    "region": "sagu"
-   },
-   {
-    "lat": 33.2853,
-    "lon": -111.5906,
-    "detected": "2026-12-16T09:02:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.47,
-    "day": false,
-    "region": "sagu"
-   },
-   {
-    "lat": 33.4169,
-    "lon": -110.8635,
-    "detected": "2026-12-16T09:02:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 2.32,
-    "day": false,
-    "region": "sagu"
    },
    {
     "lat": 31.9662,
@@ -4700,6 +5050,16 @@
     "region": "grba"
    },
    {
+    "lat": 42.6845,
+    "lon": -111.5953,
+    "detected": "2026-12-16T08:58:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 5.15,
+    "day": false,
+    "region": "grte"
+   },
+   {
     "lat": 47.4684,
     "lon": -116.1821,
     "detected": "2026-12-16T08:58:00Z",
@@ -4758,16 +5118,6 @@
     "frp": 1.85,
     "day": false,
     "region": "glac"
-   },
-   {
-    "lat": 42.6845,
-    "lon": -111.5953,
-    "detected": "2026-12-16T08:58:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 5.15,
-    "day": false,
-    "region": "grte"
    },
    {
     "lat": 41.6148,
@@ -5040,66 +5390,6 @@
     "region": "indu"
    },
    {
-    "lat": 33.9276,
-    "lon": -93.7827,
-    "detected": "2026-12-16T07:20:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 0.59,
-    "day": false,
-    "region": "hosp"
-   },
-   {
-    "lat": 34.3999,
-    "lon": -92.6061,
-    "detected": "2026-12-16T07:20:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 0.99,
-    "day": false,
-    "region": "hosp"
-   },
-   {
-    "lat": 34.9203,
-    "lon": -93.9646,
-    "detected": "2026-12-16T07:20:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.1,
-    "day": false,
-    "region": "hosp"
-   },
-   {
-    "lat": 34.9546,
-    "lon": -92.2706,
-    "detected": "2026-12-16T07:20:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.08,
-    "day": false,
-    "region": "hosp"
-   },
-   {
-    "lat": 34.9549,
-    "lon": -92.275,
-    "detected": "2026-12-16T07:20:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.08,
-    "day": false,
-    "region": "hosp"
-   },
-   {
-    "lat": 34.9551,
-    "lon": -92.2794,
-    "detected": "2026-12-16T07:20:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.97,
-    "day": false,
-    "region": "hosp"
-   },
-   {
     "lat": 32.7105,
     "lon": -80.6392,
     "detected": "2026-12-16T07:20:00Z",
@@ -5178,6 +5468,66 @@
     "frp": 0.69,
     "day": false,
     "region": "cong"
+   },
+   {
+    "lat": 33.9276,
+    "lon": -93.7827,
+    "detected": "2026-12-16T07:20:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 0.59,
+    "day": false,
+    "region": "hosp"
+   },
+   {
+    "lat": 34.3999,
+    "lon": -92.6061,
+    "detected": "2026-12-16T07:20:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 0.99,
+    "day": false,
+    "region": "hosp"
+   },
+   {
+    "lat": 34.9203,
+    "lon": -93.9646,
+    "detected": "2026-12-16T07:20:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.1,
+    "day": false,
+    "region": "hosp"
+   },
+   {
+    "lat": 34.9546,
+    "lon": -92.2706,
+    "detected": "2026-12-16T07:20:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.08,
+    "day": false,
+    "region": "hosp"
+   },
+   {
+    "lat": 34.9549,
+    "lon": -92.275,
+    "detected": "2026-12-16T07:20:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.08,
+    "day": false,
+    "region": "hosp"
+   },
+   {
+    "lat": 34.9551,
+    "lon": -92.2794,
+    "detected": "2026-12-16T07:20:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.97,
+    "day": false,
+    "region": "hosp"
    },
    {
     "lat": 34.5223,
@@ -5300,16 +5650,6 @@
     "region": "maca"
    },
    {
-    "lat": 38.0048,
-    "lon": -86.1481,
-    "detected": "2026-12-16T07:18:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.06,
-    "day": false,
-    "region": "maca"
-   },
-   {
     "lat": 38.5984,
     "lon": -82.8313,
     "detected": "2026-12-16T07:18:00Z",
@@ -5318,6 +5658,16 @@
     "frp": 1.38,
     "day": false,
     "region": "gwnf"
+   },
+   {
+    "lat": 38.0048,
+    "lon": -86.1481,
+    "detected": "2026-12-16T07:18:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.06,
+    "day": false,
+    "region": "maca"
    },
    {
     "lat": 41.6175,
@@ -5420,6 +5770,16 @@
     "region": "jeff"
    },
    {
+    "lat": 37.0623,
+    "lon": -79.8697,
+    "detected": "2026-12-16T06:22:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 0.89,
+    "day": false,
+    "region": "gwnf"
+   },
+   {
     "lat": 34.0118,
     "lon": -79.5885,
     "detected": "2026-12-16T06:22:00Z",
@@ -5448,16 +5808,6 @@
     "frp": 0.4,
     "day": false,
     "region": "vawma"
-   },
-   {
-    "lat": 37.0623,
-    "lon": -79.8697,
-    "detected": "2026-12-16T06:22:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 0.89,
-    "day": false,
-    "region": "gwnf"
    },
    {
     "lat": 42.731,
@@ -5500,16 +5850,6 @@
     "region": "crla"
    },
    {
-    "lat": 38.0981,
-    "lon": -120.0163,
-    "detected": "2026-12-16T00:07:00Z",
-    "source": "MODIS",
-    "confidence": "60",
-    "frp": 47.43,
-    "day": true,
-    "region": "yose"
-   },
-   {
     "lat": 42.1496,
     "lon": -123.3464,
     "detected": "2026-12-16T00:07:00Z",
@@ -5518,6 +5858,16 @@
     "frp": 39.73,
     "day": true,
     "region": "redw"
+   },
+   {
+    "lat": 38.0981,
+    "lon": -120.0163,
+    "detected": "2026-12-16T00:07:00Z",
+    "source": "MODIS",
+    "confidence": "60",
+    "frp": 47.43,
+    "day": true,
+    "region": "yose"
    },
    {
     "lat": 40.2185,
@@ -6014,7 +6364,7 @@
  "air": {
   "status": "ok",
   "sources": {
-   "airnow": "key refused (HTTP 410), stopped (0 readings; 74 of 340 centers due this run)",
+   "airnow": "key refused (HTTP 410), stopped (0 readings; 185 of 340 centers due this run)",
    "open-meteo": "ok (340 of 340 centers)"
   },
   "observations": [
@@ -6028,10 +6378,10 @@
     "lat": 38.8,
     "lon": -78.28,
     "pollutant": "PM2.5",
-    "aqi": 39,
-    "category": "Good",
-    "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "aqi": 55,
+    "category": "Moderate",
+    "level": 2,
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Shenandoah NP central",
@@ -6043,10 +6393,10 @@
     "lat": 38.53,
     "lon": -78.44,
     "pollutant": "PM2.5",
-    "aqi": 39,
-    "category": "Good",
-    "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "aqi": 54,
+    "category": "Moderate",
+    "level": 2,
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Shenandoah NP south",
@@ -6058,10 +6408,10 @@
     "lat": 38.2,
     "lon": -78.75,
     "pollutant": "PM2.5",
-    "aqi": 45,
-    "category": "Good",
-    "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "aqi": 57,
+    "category": "Moderate",
+    "level": 2,
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Lee district",
@@ -6073,10 +6423,10 @@
     "lat": 38.88,
     "lon": -78.5,
     "pollutant": "PM2.5",
-    "aqi": 39,
-    "category": "Good",
-    "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "aqi": 55,
+    "category": "Moderate",
+    "level": 2,
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "North River district",
@@ -6088,10 +6438,10 @@
     "lat": 38.4,
     "lon": -79.12,
     "pollutant": "PM2.5",
-    "aqi": 32,
+    "aqi": 47,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Glenwood-Pedlar district",
@@ -6103,10 +6453,10 @@
     "lat": 37.75,
     "lon": -79.25,
     "pollutant": "PM2.5",
-    "aqi": 38,
-    "category": "Good",
-    "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "aqi": 54,
+    "category": "Moderate",
+    "level": 2,
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Eastern Divide (Roanoke and Blacksburg)",
@@ -6118,10 +6468,10 @@
     "lat": 37.27,
     "lon": -80.05,
     "pollutant": "PM2.5",
-    "aqi": 41,
-    "category": "Good",
-    "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "aqi": 54,
+    "category": "Moderate",
+    "level": 2,
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Warm Springs district",
@@ -6133,10 +6483,10 @@
     "lat": 38.05,
     "lon": -79.83,
     "pollutant": "PM2.5",
-    "aqi": 31,
+    "aqi": 45,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "James River district",
@@ -6148,10 +6498,10 @@
     "lat": 37.78,
     "lon": -79.95,
     "pollutant": "PM2.5",
-    "aqi": 38,
-    "category": "Good",
-    "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "aqi": 53,
+    "category": "Moderate",
+    "level": 2,
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Mount Rogers and Grayson Highlands",
@@ -6163,10 +6513,10 @@
     "lat": 36.66,
     "lon": -81.5,
     "pollutant": "PM2.5",
-    "aqi": 39,
+    "aqi": 45,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Blue Ridge Parkway, Rocky Knob",
@@ -6178,10 +6528,10 @@
     "lat": 36.8,
     "lon": -80.3,
     "pollutant": "PM2.5",
-    "aqi": 36,
+    "aqi": 45,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Blue Ridge Parkway, Fancy Gap and Cumberland Knob",
@@ -6193,10 +6543,10 @@
     "lat": 36.62,
     "lon": -80.8,
     "pollutant": "PM2.5",
-    "aqi": 37,
+    "aqi": 45,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Great Falls and Washington",
@@ -6208,10 +6558,10 @@
     "lat": 38.998,
     "lon": -77.249,
     "pollutant": "PM2.5",
-    "aqi": 43,
-    "category": "Good",
-    "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "aqi": 61,
+    "category": "Moderate",
+    "level": 2,
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Harpers Ferry",
@@ -6223,10 +6573,10 @@
     "lat": 39.325,
     "lon": -77.739,
     "pollutant": "PM2.5",
-    "aqi": 36,
-    "category": "Good",
-    "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "aqi": 55,
+    "category": "Moderate",
+    "level": 2,
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Catoctin Mountain",
@@ -6238,10 +6588,10 @@
     "lat": 39.654,
     "lon": -77.442,
     "pollutant": "PM2.5",
-    "aqi": 41,
-    "category": "Good",
-    "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "aqi": 57,
+    "category": "Moderate",
+    "level": 2,
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Prince William Forest",
@@ -6253,10 +6603,10 @@
     "lat": 38.576,
     "lon": -77.343,
     "pollutant": "PM2.5",
-    "aqi": 33,
-    "category": "Good",
-    "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "aqi": 53,
+    "category": "Moderate",
+    "level": 2,
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "C&O Canal at Hancock",
@@ -6268,10 +6618,10 @@
     "lat": 39.7,
     "lon": -78.18,
     "pollutant": "PM2.5",
-    "aqi": 43,
-    "category": "Good",
-    "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "aqi": 58,
+    "category": "Moderate",
+    "level": 2,
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "C&O Canal at Cumberland",
@@ -6283,10 +6633,10 @@
     "lat": 39.65,
     "lon": -78.76,
     "pollutant": "PM2.5",
-    "aqi": 42,
-    "category": "Good",
-    "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "aqi": 54,
+    "category": "Moderate",
+    "level": 2,
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Dolly Sods and Canaan",
@@ -6298,10 +6648,10 @@
     "lat": 39.07,
     "lon": -79.38,
     "pollutant": "PM2.5",
-    "aqi": 36,
-    "category": "Good",
-    "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "aqi": 51,
+    "category": "Moderate",
+    "level": 2,
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Spruce Knob",
@@ -6313,10 +6663,10 @@
     "lat": 38.7,
     "lon": -79.53,
     "pollutant": "PM2.5",
-    "aqi": 32,
+    "aqi": 41,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Cranberry and Greenbrier",
@@ -6328,10 +6678,10 @@
     "lat": 38.22,
     "lon": -80.26,
     "pollutant": "PM2.5",
-    "aqi": 36,
+    "aqi": 44,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Southern Monongahela",
@@ -6343,10 +6693,10 @@
     "lat": 37.95,
     "lon": -80.25,
     "pollutant": "PM2.5",
-    "aqi": 32,
+    "aqi": 43,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Sugarlands and Newfound Gap",
@@ -6358,10 +6708,10 @@
     "lat": 35.69,
     "lon": -83.45,
     "pollutant": "PM2.5",
-    "aqi": 39,
+    "aqi": 40,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Deep Creek and Fontana",
@@ -6373,10 +6723,10 @@
     "lat": 35.46,
     "lon": -83.44,
     "pollutant": "PM2.5",
-    "aqi": 39,
+    "aqi": 40,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Cades Cove",
@@ -6391,7 +6741,7 @@
     "aqi": 44,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Cataloochee and Big Creek",
@@ -6403,10 +6753,10 @@
     "lat": 35.68,
     "lon": -83.1,
     "pollutant": "PM2.5",
-    "aqi": 38,
+    "aqi": 41,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "New River Gorge north",
@@ -6418,10 +6768,10 @@
     "lat": 38.12,
     "lon": -81,
     "pollutant": "PM2.5",
-    "aqi": 36,
+    "aqi": 43,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "New River Gorge middle",
@@ -6433,10 +6783,10 @@
     "lat": 37.9,
     "lon": -80.95,
     "pollutant": "PM2.5",
-    "aqi": 36,
+    "aqi": 43,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "New River Gorge south",
@@ -6448,10 +6798,10 @@
     "lat": 37.62,
     "lon": -81,
     "pollutant": "PM2.5",
-    "aqi": 37,
+    "aqi": 47,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Pisgah district near Brevard",
@@ -6463,10 +6813,10 @@
     "lat": 35.28,
     "lon": -82.75,
     "pollutant": "PM2.5",
-    "aqi": 41,
+    "aqi": 48,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Black Balsam and Shining Rock",
@@ -6478,10 +6828,10 @@
     "lat": 35.325,
     "lon": -82.875,
     "pollutant": "PM2.5",
-    "aqi": 41,
+    "aqi": 48,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Parkway near Asheville",
@@ -6493,10 +6843,10 @@
     "lat": 35.62,
     "lon": -82.5,
     "pollutant": "PM2.5",
-    "aqi": 53,
+    "aqi": 57,
     "category": "Moderate",
     "level": 2,
-    "observed": "2026-12-17 5:00 local"
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Craggy Gardens",
@@ -6508,10 +6858,10 @@
     "lat": 35.7,
     "lon": -82.38,
     "pollutant": "PM2.5",
-    "aqi": 53,
+    "aqi": 57,
     "category": "Moderate",
     "level": 2,
-    "observed": "2026-12-17 5:00 local"
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Mount Mitchell and the Black Mountains",
@@ -6523,10 +6873,10 @@
     "lat": 35.765,
     "lon": -82.265,
     "pollutant": "PM2.5",
-    "aqi": 53,
+    "aqi": 57,
     "category": "Moderate",
     "level": 2,
-    "observed": "2026-12-17 5:00 local"
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Roan Highlands at Carvers Gap",
@@ -6538,10 +6888,10 @@
     "lat": 36.106,
     "lon": -82.109,
     "pollutant": "PM2.5",
-    "aqi": 40,
+    "aqi": 45,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Linville Gorge and Grandfather",
@@ -6553,10 +6903,10 @@
     "lat": 35.9,
     "lon": -81.9,
     "pollutant": "PM2.5",
-    "aqi": 40,
+    "aqi": 45,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Hot Springs and Max Patch",
@@ -6568,10 +6918,10 @@
     "lat": 35.89,
     "lon": -82.82,
     "pollutant": "PM2.5",
-    "aqi": 51,
+    "aqi": 53,
     "category": "Moderate",
     "level": 2,
-    "observed": "2026-12-17 5:00 local"
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Panthertown and Highlands",
@@ -6583,10 +6933,10 @@
     "lat": 35.19,
     "lon": -83,
     "pollutant": "PM2.5",
-    "aqi": 41,
+    "aqi": 48,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Wayah Bald and Standing Indian",
@@ -6598,10 +6948,10 @@
     "lat": 35.15,
     "lon": -83.55,
     "pollutant": "PM2.5",
-    "aqi": 33,
+    "aqi": 37,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "observed": "2026-12-17 12:00 local"
    },
    {
     "area": "Joyce Kilmer and the Cheoah district",
@@ -6613,10 +6963,10 @@
     "lat": 35.37,
     "lon": -83.95,
     "pollutant": "PM2.5",
-    "aqi": 31,
+    "aqi": 35,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 5:00 local"
+    "observed": "2026-12-17 12:00 local"
    }
   ],
   "forecasts": [
@@ -8968,18 +9318,6 @@
     "near": "Lee district"
    },
    {
-    "code": "wiltur",
-    "name": "Wild Turkey",
-    "sci": "Meleagris gallopavo",
-    "count": 16,
-    "seen": "2026-12-10 09:44",
-    "place": "West Augusta Road",
-    "lat": 38.264,
-    "lon": -79.335,
-    "notable": false,
-    "near": "North River district"
-   },
-   {
     "code": "winwre3",
     "name": "Winter Wren",
     "sci": "Nannus hiemalis",
@@ -9035,7 +9373,7 @@
      "name": "Black Scoter",
      "sci": "Melanitta americana",
      "count": 1,
-     "seen": "2026-12-15 09:27",
+     "seen": "2026-12-17 08:22",
      "place": "Burke Lake Park",
      "lat": 38.761,
      "lon": -77.302,
@@ -9119,7 +9457,7 @@
      "name": "Mute Swan",
      "sci": "Cygnus olor",
      "count": 1,
-     "seen": "2026-12-16 13:44",
+     "seen": "2026-12-17 09:39",
      "place": "Gunners Lake",
      "lat": 39.164,
      "lon": -77.255,
@@ -9167,7 +9505,7 @@
      "name": "Red-flanked Bluetail",
      "sci": "Tarsiger cyanurus",
      "count": 1,
-     "seen": "2026-12-16 10:19",
+     "seen": "2026-12-17 08:36",
      "place": "Great Falls Park",
      "lat": 38.994,
      "lon": -77.255,
@@ -9347,12 +9685,12 @@
      "name": "Bald Eagle",
      "sci": "Haliaeetus leucocephalus",
      "count": 2,
-     "seen": "2026-12-16 11:39",
-     "place": "Kershner's Pond",
-     "lat": 39.363,
-     "lon": -77.641,
+     "seen": "2026-12-16 13:14",
+     "place": "Great Falls Park",
+     "lat": 38.994,
+     "lon": -77.255,
      "notable": false,
-     "near": "Harpers Ferry"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "brdowl",
@@ -9382,10 +9720,10 @@
      "code": "blkvul",
      "name": "Black Vulture",
      "sci": "Coragyps atratus",
-     "count": 1,
-     "seen": "2026-12-16 12:17",
-     "place": "Gunners Lake",
-     "lat": 39.164,
+     "count": 4,
+     "seen": "2026-12-16 13:14",
+     "place": "Great Falls Park",
+     "lat": 38.994,
      "lon": -77.255,
      "notable": false,
      "near": "Great Falls and Washington"
@@ -9791,12 +10129,12 @@
      "name": "Golden-crowned Kinglet",
      "sci": "Regulus satrapa",
      "count": 1,
-     "seen": "2026-12-16 11:19",
-     "place": "Frostburg State University Arboretum",
-     "lat": 39.65,
-     "lon": -78.938,
+     "seen": "2026-12-16 13:14",
+     "place": "Great Falls Park",
+     "lat": 38.994,
+     "lon": -77.255,
      "notable": false,
-     "near": "C&O Canal at Cumberland"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "grycat",
@@ -9887,12 +10225,12 @@
      "name": "Hairy Woodpecker",
      "sci": "Leuconotopicus villosus",
      "count": 1,
-     "seen": "2026-12-16 07:04",
-     "place": "Cool Spring Preserve",
-     "lat": 39.242,
-     "lon": -77.926,
+     "seen": "2026-12-16 13:14",
+     "place": "Great Falls Park",
+     "lat": 38.994,
+     "lon": -77.255,
      "notable": false,
-     "near": "Harpers Ferry"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "herthr",
@@ -10511,12 +10849,12 @@
      "name": "Winter Wren",
      "sci": "Nannus hiemalis",
      "count": 1,
-     "seen": "2026-12-16 11:20",
-     "place": "Lees Lane, Knoxville",
-     "lat": 39.366,
-     "lon": -77.623,
+     "seen": "2026-12-16 13:14",
+     "place": "Great Falls Park",
+     "lat": 38.994,
+     "lon": -77.255,
      "notable": false,
-     "near": "Harpers Ferry"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "wooduc",
@@ -11135,18 +11473,6 @@
      "near": "Cataloochee and Big Creek"
     },
     {
-     "code": "brncre",
-     "name": "Brown Creeper",
-     "sci": "Certhia americana",
-     "count": 1,
-     "seen": "2026-12-10 10:56",
-     "place": "Great Smoky Mountains NP--Cades Cove--Elijah Oliver Cabin & Access Trail",
-     "lat": 35.597,
-     "lon": -83.85,
-     "notable": false,
-     "near": "Cades Cove"
-    },
-    {
      "code": "brnthr",
      "name": "Brown Thrasher",
      "sci": "Toxostoma rufum",
@@ -11495,18 +11821,6 @@
      "near": "Cataloochee and Big Creek"
     },
     {
-     "code": "horgre",
-     "name": "Horned Grebe",
-     "sci": "Podiceps auritus",
-     "count": 1,
-     "seen": "2026-12-10 08:32",
-     "place": "Lake Junaluska",
-     "lat": 35.528,
-     "lon": -82.975,
-     "notable": false,
-     "near": "Cataloochee and Big Creek"
-    },
-    {
      "code": "houfin",
      "name": "House Finch",
      "sci": "Haemorhous mexicanus",
@@ -11711,18 +12025,6 @@
      "near": "Cataloochee and Big Creek"
     },
     {
-     "code": "pinsis",
-     "name": "Pine Siskin",
-     "sci": "Spinus pinus",
-     "count": 2,
-     "seen": "2026-12-10 09:46",
-     "place": "Great Smoky Mountains NP--Cades Cove--Hyatt Ln.",
-     "lat": 35.597,
-     "lon": -83.824,
-     "notable": false,
-     "near": "Cades Cove"
-    },
-    {
      "code": "purfin",
      "name": "Purple Finch",
      "sci": "Haemorhous purpureus",
@@ -11733,18 +12035,6 @@
      "lon": -82.981,
      "notable": false,
      "near": "Cataloochee and Big Creek"
-    },
-    {
-     "code": "redcro",
-     "name": "Red Crossbill",
-     "sci": "Loxia curvirostra",
-     "count": 2,
-     "seen": "2026-12-10 09:58",
-     "place": "Great Smoky Mountains NP--Cades Cove--Elijah Oliver Cabin & Access Trail",
-     "lat": 35.597,
-     "lon": -83.85,
-     "notable": false,
-     "near": "Cades Cove"
     },
     {
      "code": "rebwoo",
@@ -12459,18 +12749,6 @@
      "near": "Pisgah district near Brevard"
     },
     {
-     "code": "nswowl",
-     "name": "Northern Saw-whet Owl",
-     "sci": "Aegolius acadicus",
-     "count": 1,
-     "seen": "2026-12-10 06:45",
-     "place": "Blue Ridge Pkwy--Mills River Valley Overlook",
-     "lat": 35.443,
-     "lon": -82.72,
-     "notable": true,
-     "near": "Pisgah district near Brevard"
-    },
-    {
      "code": "rosgoo",
      "name": "Ross's Goose",
      "sci": "Anser rossii",
@@ -13015,7 +13293,7 @@
      "name": "Green-winged Teal",
      "sci": "Anas crecca",
      "count": 1,
-     "seen": "2026-12-16 08:00",
+     "seen": "2026-12-16 08:23",
      "place": "Lake Julian Park",
      "lat": 35.479,
      "lon": -82.538,
@@ -13648,13 +13926,13 @@
     "side": "forest",
     "lat": 38.64275,
     "lon": -78.611683,
-    "airC": -3.2,
-    "surfaceC": -2.2,
+    "airC": 2.6,
+    "surfaceC": 7.3,
     "visibilityM": null,
     "precipRate": 0.0,
-    "humidity": 83.0,
+    "humidity": 60.0,
     "windKph": 0.0,
-    "updated": "2026-12-17T05:06:26-05:00"
+    "updated": "2026-12-17T12:54:22-05:00"
    },
    {
     "id": "NWRO-ESS-I81-N-01830",
@@ -13662,13 +13940,13 @@
     "side": "forest",
     "lat": 37.70669,
     "lon": -79.46077,
-    "airC": -5.3,
-    "surfaceC": -4.6,
+    "airC": 5.1,
+    "surfaceC": 6.4,
     "visibilityM": 2000.0,
     "precipRate": 0.0,
-    "humidity": 93.0,
+    "humidity": 45.0,
     "windKph": 0.0,
-    "updated": "2026-12-17T05:02:26-05:00"
+    "updated": "2026-12-17T12:55:22-05:00"
    },
    {
     "id": "NWRO-ESS-US33-W-00455",
@@ -13676,13 +13954,13 @@
     "side": "park",
     "lat": 38.358447,
     "lon": -78.547354,
-    "airC": -5.9,
-    "surfaceC": -2.1,
+    "airC": 2.3,
+    "surfaceC": 9.2,
     "visibilityM": null,
     "precipRate": 0.0,
-    "humidity": 80.0,
+    "humidity": 48.0,
     "windKph": 0.0,
-    "updated": "2026-12-17T05:05:25-05:00"
+    "updated": "2026-12-17T12:53:10-05:00"
    },
    {
     "id": "NWRO-ESS-I66-W-00149",
@@ -13690,13 +13968,13 @@
     "side": "park",
     "lat": 38.912208,
     "lon": -78.075139,
-    "airC": -5.0,
-    "surfaceC": -3.3,
+    "airC": 4.9,
+    "surfaceC": 10.3,
     "visibilityM": 2000.0,
     "precipRate": 0.0,
-    "humidity": 94.0,
+    "humidity": 46.0,
     "windKph": 0.0,
-    "updated": "2026-12-17T05:02:14-05:00"
+    "updated": "2026-12-17T12:54:47-05:00"
    },
    {
     "id": "NWRO-ESS-I64-W-01011",
@@ -13704,13 +13982,13 @@
     "side": "park",
     "lat": 38.0382,
     "lon": -78.83838,
-    "airC": -2.7,
-    "surfaceC": -0.2,
+    "airC": 3.4,
+    "surfaceC": 9.1,
     "visibilityM": 2000.0,
     "precipRate": 0.0,
-    "humidity": 77.0,
-    "windKph": 1.0,
-    "updated": "2026-12-17T05:06:26-05:00"
+    "humidity": 47.0,
+    "windKph": 1.5,
+    "updated": "2026-12-17T12:55:58-05:00"
    },
    {
     "id": "NWRO-ESS-SR259-Bergton",
@@ -13718,13 +13996,13 @@
     "side": "forest",
     "lat": 38.752109,
     "lon": -78.915896,
-    "airC": -7.2,
-    "surfaceC": -3.2,
-    "visibilityM": 1858.0,
+    "airC": 2.9,
+    "surfaceC": 5.7,
+    "visibilityM": 1937.0,
     "precipRate": 0.0,
-    "humidity": 93.0,
-    "windKph": 0.5,
-    "updated": "2026-12-17T05:06:26-05:00"
+    "humidity": 50.0,
+    "windKph": 2.5,
+    "updated": "2026-12-17T12:55:58-05:00"
    },
    {
     "id": "NWRO-ESS-US211-E-00043",
@@ -13732,13 +14010,13 @@
     "side": "park",
     "lat": 38.660684,
     "lon": -78.318726,
-    "airC": -4.4,
-    "surfaceC": -3.9,
+    "airC": 3.1,
+    "surfaceC": 5.0,
     "visibilityM": 2000.0,
     "precipRate": 0.0,
-    "humidity": 74.0,
-    "windKph": 4.0,
-    "updated": "2026-12-17T00:18:44-05:00"
+    "humidity": 44.0,
+    "windKph": 3.4,
+    "updated": "2026-12-17T12:55:58-05:00"
    }
   ]
  },
@@ -13748,16 +14026,16 @@
    "feed": "incidentFiltered",
    "items": [
     {
-     "title": "Incident INNW11992857953-12162026 updated",
-     "description": "On US-250 in Albemarle County, in the vicinity of Critzers Shop Rd, Rte 151, motorists can expect delays due to an incident. All east lanes are alternating closures. All west lanes are alternating closures.",
-     "lat": 38.02968,
-     "lon": -78.80691,
+     "title": "Incident INNW11997007819-12172026 updated",
+     "description": "On US-250 in Albemarle County, in the vicinity of Little Rock Ln, Rte 172, motorists can expect delays due to a tractor trailer crash. All east lanes are closed.",
+     "lat": 38.03888,
+     "lon": -78.82836,
      "line": null,
      "published": null,
      "side": "park",
-     "milesFromTrailhead": 2.1,
-     "id": "https://data.511-atis-ttrip-prod.iteriscloud.com/smarterRoads/incidentFiltered/detail/current/VATRAFFIC-INNW11992857953-12162026.xml",
-     "link": "https://data.511-atis-ttrip-prod.iteriscloud.com/smarterRoads/incidentFiltered/detail/current/VATRAFFIC-INNW11992857953-12162026.xml",
+     "milesFromTrailhead": 1.5,
+     "id": "https://data.511-atis-ttrip-prod.iteriscloud.com/smarterRoads/incidentFiltered/detail/current/VATRAFFIC-INNW11997007819-12172026.xml",
+     "link": "https://data.511-atis-ttrip-prod.iteriscloud.com/smarterRoads/incidentFiltered/detail/current/VATRAFFIC-INNW11997007819-12172026.xml",
      "tags": [
       "description",
       "guid",
@@ -14055,93 +14333,6 @@
      "allLanesClosed": false
     },
     {
-     "title": "Planned Event WZSW4705893-12102026-2 updated",
-     "description": "On US-460 West (W Lynchburg Salem Tpke) in the County of Bedford from Beale Trail Rd; Rt. 741N/S (Bedford County) to Circle K Rd; Rt. 751N/S (Bedford County), motorists can expect potential delays in this area from 12/17/26 at 7:00 AM until 12/17/26 at 6:00 PM due to paving operations.",
-     "lat": 37.36918,
-     "lon": -79.69528,
-     "line": [
-      [
-       37.369177,
-       -79.695284
-      ],
-      [
-       37.36997,
-       -79.696931
-      ],
-      [
-       37.370205,
-       -79.697354
-      ],
-      [
-       37.370386,
-       -79.697643
-      ],
-      [
-       37.371018,
-       -79.69852
-      ],
-      [
-       37.371442,
-       -79.69915
-      ],
-      [
-       37.373623,
-       -79.702265
-      ],
-      [
-       37.374121,
-       -79.702954
-      ],
-      [
-       37.375421,
-       -79.704844
-      ],
-      [
-       37.375749,
-       -79.705403
-      ],
-      [
-       37.375975,
-       -79.705841
-      ],
-      [
-       37.37619,
-       -79.706316
-      ],
-      [
-       37.376385,
-       -79.706801
-      ],
-      [
-       37.376577,
-       -79.707365
-      ],
-      [
-       37.376722,
-       -79.707845
-      ],
-      [
-       37.377293,
-       -79.71012
-      ]
-     ],
-     "published": null,
-     "side": "forest",
-     "milesFromTrailhead": 3.0,
-     "id": "https://data.511-atis-ttrip-prod.iteriscloud.com/smarterRoads/eventFiltered/detail/current/VATRAFFIC-WZSW4705893-12102026-2.xml",
-     "link": "https://data.511-atis-ttrip-prod.iteriscloud.com/smarterRoads/eventFiltered/detail/current/VATRAFFIC-WZSW4705893-12102026-2.xml",
-     "tags": [
-      "description",
-      "guid",
-      "line",
-      "link",
-      "title"
-     ],
-     "start": "2026-12-17T07:00:00",
-     "end": "2026-12-17T18:00:00",
-     "allLanesClosed": false
-    },
-    {
      "title": "Planned Event WZNW4697974-11162026-2 updated",
      "description": "On Rt. 600 (Pickeral Ridge Ln) in the County of Rappahannock from Sycamore Ridge Rd; Rt. 653N/S (Rappahannock County) to Old Hollow Rd; Rt. 612E/W (Rappahannock County), motorists can expect potential delays in this area from 12/17/26 at 8:00 AM until 12/17/26 at 5:00 PM due to maintenance activities. All north lanes are alternating closures. All south lanes are alternating closures.",
      "lat": 38.6763,
@@ -14401,368 +14592,6 @@
       "title"
      ],
      "start": "2026-12-17T08:00:00",
-     "end": "2026-12-17T17:00:00",
-     "allLanesClosed": false
-    },
-    {
-     "title": "Planned Event WZNW4676602-09172026-2 updated",
-     "description": "On US-522 (Sperryville Park) in the County of Rappahannock from Fletchers Mill Rd; Rt. 620E/W (Rappahannock County) to Main St; Rt. 1001E/W (Rappahannock County), motorists can expect potential delays in this area from 12/17/26 at 7:00 AM until 12/17/26 at 5:00 PM due to maintenance activities. All north lanes are alternating closures. All south lanes are alternating closures.",
-     "lat": 38.64693,
-     "lon": -78.20872,
-     "line": [
-      [
-       38.646927,
-       -78.20872
-      ],
-      [
-       38.64738,
-       -78.209715
-      ],
-      [
-       38.647656,
-       -78.210291
-      ],
-      [
-       38.648,
-       -78.211039
-      ],
-      [
-       38.648214,
-       -78.211483
-      ],
-      [
-       38.648381,
-       -78.211857
-      ],
-      [
-       38.648905,
-       -78.21293
-      ],
-      [
-       38.649115,
-       -78.213321
-      ],
-      [
-       38.649387,
-       -78.213807
-      ],
-      [
-       38.649617,
-       -78.214184
-      ],
-      [
-       38.650809,
-       -78.216084
-      ],
-      [
-       38.651383,
-       -78.21703
-      ],
-      [
-       38.651549,
-       -78.217261
-      ],
-      [
-       38.653235,
-       -78.219916
-      ],
-      [
-       38.654166,
-       -78.221408
-      ],
-      [
-       38.656265,
-       -78.224737
-      ],
-      [
-       38.656584,
-       -78.225254
-      ],
-      [
-       38.656993,
-       -78.225886
-      ],
-      [
-       38.6572,
-       -78.226242
-      ]
-     ],
-     "published": null,
-     "side": "park",
-     "milesFromTrailhead": 2.9,
-     "id": "https://data.511-atis-ttrip-prod.iteriscloud.com/smarterRoads/eventFiltered/detail/current/VATRAFFIC-WZNW4676602-09172026-2.xml",
-     "link": "https://data.511-atis-ttrip-prod.iteriscloud.com/smarterRoads/eventFiltered/detail/current/VATRAFFIC-WZNW4676602-09172026-2.xml",
-     "tags": [
-      "description",
-      "guid",
-      "line",
-      "link",
-      "title"
-     ],
-     "start": "2026-12-17T07:00:00",
-     "end": "2026-12-17T17:00:00",
-     "allLanesClosed": false
-    },
-    {
-     "title": "Planned Event WZNW4685644-10142026-2 updated",
-     "description": "On Rt. 618 (Hawlin Rd) in the County of Rappahannock from F T Valley Rd; VA-231N/S to Hawlin Rd; Quaintance Rd; Rt. 607N/S (Rappahannock County), motorists can expect potential delays in this area from 12/17/26 at 7:00 AM until 12/17/26 at 5:00 PM due to maintenance activities. All east lanes are alternating closures. All west lanes are alternating closures.",
-     "lat": 38.59253,
-     "lon": -78.18768,
-     "line": [
-      [
-       38.592525,
-       -78.187677
-      ],
-      [
-       38.59252,
-       -78.187893
-      ],
-      [
-       38.592554,
-       -78.188121
-      ],
-      [
-       38.592769,
-       -78.189047
-      ],
-      [
-       38.592963,
-       -78.189819
-      ],
-      [
-       38.593157,
-       -78.190907
-      ],
-      [
-       38.593598,
-       -78.193133
-      ],
-      [
-       38.593684,
-       -78.193521
-      ],
-      [
-       38.593773,
-       -78.194025
-      ],
-      [
-       38.593781,
-       -78.194186
-      ],
-      [
-       38.59377,
-       -78.194319
-      ],
-      [
-       38.593692,
-       -78.194547
-      ],
-      [
-       38.593619,
-       -78.19468
-      ],
-      [
-       38.59356,
-       -78.194761
-      ],
-      [
-       38.593479,
-       -78.194852
-      ],
-      [
-       38.593371,
-       -78.19494
-      ],
-      [
-       38.593298,
-       -78.194979
-      ],
-      [
-       38.593228,
-       -78.194996
-      ],
-      [
-       38.593157,
-       -78.194997
-      ],
-      [
-       38.593102,
-       -78.194983
-      ],
-      [
-       38.593022,
-       -78.194945
-      ],
-      [
-       38.592974,
-       -78.194903
-      ],
-      [
-       38.592661,
-       -78.194478
-      ],
-      [
-       38.592561,
-       -78.194383
-      ],
-      [
-       38.592473,
-       -78.194342
-      ],
-      [
-       38.591971,
-       -78.194229
-      ],
-      [
-       38.591885,
-       -78.194225
-      ],
-      [
-       38.591764,
-       -78.19425
-      ],
-      [
-       38.591683,
-       -78.194289
-      ],
-      [
-       38.591595,
-       -78.194349
-      ],
-      [
-       38.591416,
-       -78.194518
-      ],
-      [
-       38.591328,
-       -78.19463
-      ],
-      [
-       38.591252,
-       -78.194753
-      ],
-      [
-       38.591163,
-       -78.194953
-      ],
-      [
-       38.591144,
-       -78.195103
-      ],
-      [
-       38.591172,
-       -78.195257
-      ],
-      [
-       38.591198,
-       -78.195316
-      ],
-      [
-       38.591252,
-       -78.195393
-      ],
-      [
-       38.591293,
-       -78.195505
-      ],
-      [
-       38.591317,
-       -78.195666
-      ],
-      [
-       38.591312,
-       -78.195788
-      ],
-      [
-       38.591218,
-       -78.196177
-      ],
-      [
-       38.591055,
-       -78.196709
-      ],
-      [
-       38.590951,
-       -78.197
-      ],
-      [
-       38.590915,
-       -78.197231
-      ],
-      [
-       38.590902,
-       -78.198222
-      ],
-      [
-       38.590908,
-       -78.199254
-      ],
-      [
-       38.590936,
-       -78.199509
-      ],
-      [
-       38.590997,
-       -78.199621
-      ],
-      [
-       38.591092,
-       -78.19975
-      ],
-      [
-       38.591254,
-       -78.19992
-      ],
-      [
-       38.591424,
-       -78.200144
-      ],
-      [
-       38.591576,
-       -78.200311
-      ],
-      [
-       38.591633,
-       -78.200412
-      ],
-      [
-       38.591668,
-       -78.20051
-      ],
-      [
-       38.591688,
-       -78.200611
-      ],
-      [
-       38.591777,
-       -78.2008
-      ],
-      [
-       38.591858,
-       -78.200905
-      ],
-      [
-       38.591969,
-       -78.201002
-      ],
-      [
-       38.59202,
-       -78.201061
-      ]
-     ],
-     "published": null,
-     "side": "park",
-     "milesFromTrailhead": 2.3,
-     "id": "https://data.511-atis-ttrip-prod.iteriscloud.com/smarterRoads/eventFiltered/detail/current/VATRAFFIC-WZNW4685644-10142026-2.xml",
-     "link": "https://data.511-atis-ttrip-prod.iteriscloud.com/smarterRoads/eventFiltered/detail/current/VATRAFFIC-WZNW4685644-10142026-2.xml",
-     "tags": [
-      "description",
-      "guid",
-      "line",
-      "link",
-      "title"
-     ],
-     "start": "2026-12-17T07:00:00",
      "end": "2026-12-17T17:00:00",
      "allLanesClosed": false
     },
@@ -18153,532 +17982,6 @@
      "allLanesClosed": false
     },
     {
-     "title": "Planned Event WZNW4699809-11192026-3 updated",
-     "description": "On Rt. 622 (Harris Hollow Rd) in the County of Rappahannock from Mount Marshall Rd; Rt. 625N/S (Rappahannock County) to Main St; Rt. 628N/S (Rappahannock County), motorists can expect potential delays in this area from 12/17/26 at 7:00 AM until 12/17/26 at 5:00 PM due to maintenance activities. All east lanes are alternating closures. All west lanes are alternating closures.",
-     "lat": 38.73494,
-     "lon": -78.19208,
-     "line": [
-      [
-       38.734937,
-       -78.192081
-      ],
-      [
-       38.734634,
-       -78.191953
-      ],
-      [
-       38.734517,
-       -78.191852
-      ],
-      [
-       38.734446,
-       -78.191751
-      ],
-      [
-       38.733975,
-       -78.190775
-      ],
-      [
-       38.733518,
-       -78.189869
-      ],
-      [
-       38.733448,
-       -78.18969
-      ],
-      [
-       38.733378,
-       -78.189403
-      ],
-      [
-       38.733307,
-       -78.188776
-      ],
-      [
-       38.733283,
-       -78.188671
-      ],
-      [
-       38.733255,
-       -78.188587
-      ],
-      [
-       38.73321,
-       -78.188492
-      ],
-      [
-       38.733044,
-       -78.188258
-      ],
-      [
-       38.733014,
-       -78.188202
-      ],
-      [
-       38.732968,
-       -78.188083
-      ],
-      [
-       38.732949,
-       -78.187999
-      ],
-      [
-       38.732939,
-       -78.187911
-      ],
-      [
-       38.732871,
-       -78.18612
-      ],
-      [
-       38.73284,
-       -78.185794
-      ],
-      [
-       38.732787,
-       -78.185469
-      ],
-      [
-       38.732752,
-       -78.185308
-      ],
-      [
-       38.732561,
-       -78.184667
-      ],
-      [
-       38.732329,
-       -78.184012
-      ],
-      [
-       38.732221,
-       -78.183638
-      ],
-      [
-       38.732139,
-       -78.183252
-      ],
-      [
-       38.73198,
-       -78.182317
-      ],
-      [
-       38.731949,
-       -78.182163
-      ],
-      [
-       38.731909,
-       -78.182016
-      ],
-      [
-       38.731835,
-       -78.181799
-      ],
-      [
-       38.731776,
-       -78.181663
-      ],
-      [
-       38.731602,
-       -78.18132
-      ],
-      [
-       38.73145,
-       -78.181054
-      ],
-      [
-       38.731336,
-       -78.180809
-      ],
-      [
-       38.731232,
-       -78.180554
-      ],
-      [
-       38.731012,
-       -78.179927
-      ],
-      [
-       38.730917,
-       -78.179703
-      ],
-      [
-       38.730732,
-       -78.179329
-      ],
-      [
-       38.730563,
-       -78.179039
-      ],
-      [
-       38.730416,
-       -78.178812
-      ],
-      [
-       38.72944,
-       -78.177435
-      ],
-      [
-       38.72911,
-       -78.176847
-      ],
-      [
-       38.728967,
-       -78.176518
-      ],
-      [
-       38.728922,
-       -78.176385
-      ],
-      [
-       38.728888,
-       -78.176221
-      ],
-      [
-       38.72882,
-       -78.175653
-      ],
-      [
-       38.728776,
-       -78.175461
-      ],
-      [
-       38.728663,
-       -78.175097
-      ],
-      [
-       38.728622,
-       -78.174894
-      ],
-      [
-       38.728605,
-       -78.174725
-      ],
-      [
-       38.728586,
-       -78.174105
-      ],
-      [
-       38.728567,
-       -78.173937
-      ],
-      [
-       38.728536,
-       -78.173825
-      ],
-      [
-       38.728492,
-       -78.17372
-      ],
-      [
-       38.728244,
-       -78.173349
-      ],
-      [
-       38.728191,
-       -78.173237
-      ],
-      [
-       38.72815,
-       -78.173115
-      ],
-      [
-       38.728126,
-       -78.173013
-      ],
-      [
-       38.72803,
-       -78.172365
-      ],
-      [
-       38.72794,
-       -78.171833
-      ],
-      [
-       38.727901,
-       -78.171675
-      ]
-     ],
-     "published": null,
-     "side": "park",
-     "milesFromTrailhead": 0.9,
-     "id": "https://data.511-atis-ttrip-prod.iteriscloud.com/smarterRoads/eventFiltered/detail/current/VATRAFFIC-WZNW4699809-11192026-3.xml",
-     "link": "https://data.511-atis-ttrip-prod.iteriscloud.com/smarterRoads/eventFiltered/detail/current/VATRAFFIC-WZNW4699809-11192026-3.xml",
-     "tags": [
-      "description",
-      "guid",
-      "line",
-      "link",
-      "title"
-     ],
-     "start": "2026-12-17T07:00:00",
-     "end": "2026-12-17T17:00:00",
-     "allLanesClosed": false
-    },
-    {
-     "title": "Planned Event WZNW4679231-09242026-4 updated",
-     "description": "On VA-231 (F T Valley Rd) in the County of Rappahannock from Oaks Ln; VA-231N to Hawlin Rd; Rt. 618E/W (Rappahannock County), motorists can expect potential delays in this area from 12/17/26 at 7:00 AM until 12/17/26 at 6:00 PM due to maintenance activities. All north lanes are alternating closures. All south lanes are alternating closures.",
-     "lat": 38.65086,
-     "lon": -78.21764,
-     "line": [
-      [
-       38.650861,
-       -78.21764
-      ],
-      [
-       38.650313,
-       -78.218177
-      ],
-      [
-       38.648835,
-       -78.21959
-      ],
-      [
-       38.645208,
-       -78.223116
-      ],
-      [
-       38.644624,
-       -78.223661
-      ],
-      [
-       38.644261,
-       -78.223974
-      ],
-      [
-       38.644012,
-       -78.224168
-      ],
-      [
-       38.642993,
-       -78.22484
-      ],
-      [
-       38.642505,
-       -78.225182
-      ],
-      [
-       38.642218,
-       -78.225417
-      ],
-      [
-       38.641922,
-       -78.225695
-      ],
-      [
-       38.641648,
-       -78.225997
-      ],
-      [
-       38.641233,
-       -78.226521
-      ],
-      [
-       38.640375,
-       -78.227686
-      ],
-      [
-       38.640142,
-       -78.227985
-      ],
-      [
-       38.63992,
-       -78.228297
-      ],
-      [
-       38.639415,
-       -78.228957
-      ],
-      [
-       38.639224,
-       -78.229168
-      ],
-      [
-       38.639055,
-       -78.22933
-      ],
-      [
-       38.638515,
-       -78.229752
-      ],
-      [
-       38.637961,
-       -78.230135
-      ],
-      [
-       38.633315,
-       -78.2335
-      ],
-      [
-       38.633057,
-       -78.233669
-      ],
-      [
-       38.632692,
-       -78.23388
-      ],
-      [
-       38.632437,
-       -78.233989
-      ],
-      [
-       38.63224,
-       -78.234043
-      ],
-      [
-       38.631031,
-       -78.234243
-      ],
-      [
-       38.629724,
-       -78.234441
-      ],
-      [
-       38.62612,
-       -78.235021
-      ],
-      [
-       38.625727,
-       -78.235054
-      ],
-      [
-       38.625447,
-       -78.235051
-      ],
-      [
-       38.625054,
-       -78.235021
-      ],
-      [
-       38.624887,
-       -78.234994
-      ],
-      [
-       38.624189,
-       -78.23493
-      ],
-      [
-       38.622907,
-       -78.234784
-      ],
-      [
-       38.622033,
-       -78.234672
-      ],
-      [
-       38.621575,
-       -78.234635
-      ],
-      [
-       38.620878,
-       -78.23462
-      ],
-      [
-       38.620482,
-       -78.234622
-      ],
-      [
-       38.620101,
-       -78.234637
-      ],
-      [
-       38.618653,
-       -78.234726
-      ],
-      [
-       38.61804,
-       -78.234781
-      ],
-      [
-       38.616251,
-       -78.234984
-      ],
-      [
-       38.615533,
-       -78.235056
-      ],
-      [
-       38.615016,
-       -78.235156
-      ],
-      [
-       38.614754,
-       -78.23522
-      ],
-      [
-       38.614356,
-       -78.235334
-      ],
-      [
-       38.612921,
-       -78.235801
-      ],
-      [
-       38.612173,
-       -78.236024
-      ],
-      [
-       38.610064,
-       -78.236704
-      ],
-      [
-       38.609094,
-       -78.236998
-      ],
-      [
-       38.60757,
-       -78.23749
-      ],
-      [
-       38.607042,
-       -78.23767
-      ],
-      [
-       38.606604,
-       -78.23777
-      ],
-      [
-       38.606468,
-       -78.237791
-      ],
-      [
-       38.606192,
-       -78.23782
-      ],
-      [
-       38.605914,
-       -78.237828
-      ],
-      [
-       38.60578,
-       -78.237815
-      ],
-      [
-       38.6055,
-       -78.23776
-      ],
-      [
-       38.605318,
-       -78.237708
-      ]
-     ],
-     "published": null,
-     "side": "park",
-     "milesFromTrailhead": 1.1,
-     "id": "https://data.511-atis-ttrip-prod.iteriscloud.com/smarterRoads/eventFiltered/detail/current/VATRAFFIC-WZNW4679231-09242026-4.xml",
-     "link": "https://data.511-atis-ttrip-prod.iteriscloud.com/smarterRoads/eventFiltered/detail/current/VATRAFFIC-WZNW4679231-09242026-4.xml",
-     "tags": [
-      "description",
-      "guid",
-      "line",
-      "link",
-      "title"
-     ],
-     "start": "2026-12-17T07:00:00",
-     "end": "2026-12-17T18:00:00",
-     "allLanesClosed": false
-    },
-    {
      "title": "Planned Event WZNW4685644-10142026-3 updated",
      "description": "On Rt. 618 (Hawlin Rd) in the County of Rappahannock from F T Valley Rd; VA-231N/S to Hawlin Rd; Quaintance Rd; Rt. 607N/S (Rappahannock County), motorists can expect potential delays in this area from 12/18/26 at 7:00 AM until 12/18/26 at 5:00 PM due to maintenance activities. All east lanes are alternating closures. All west lanes are alternating closures.",
      "lat": 38.59253,
@@ -18986,120 +18289,6 @@
      ],
      "start": "2026-12-18T08:00:00",
      "end": "2026-12-18T17:00:00",
-     "allLanesClosed": false
-    },
-    {
-     "title": "Planned Event WZNW4705253-12092026-4 updated",
-     "description": "On Rt. 619 (Rivermont Dr) in the County of Warren from Stonewall Jackson Hwy; /S; US-340N; US-340S to Catlett Mountain Rd; S River Rd; Rt. 679E/W (Warren County); Rt. 679E (Warren County), motorists can expect potential delays in this area from 12/17/26 at 7:00 AM until 12/17/26 at 4:00 PM due to bridge work. All north lanes are alternating closures. All south lanes are alternating closures.",
-     "lat": 38.90332,
-     "lon": -78.21084,
-     "line": [
-      [
-       38.903317,
-       -78.210835
-      ],
-      [
-       38.904766,
-       -78.216237
-      ]
-     ],
-     "published": null,
-     "side": "park",
-     "milesFromTrailhead": 0.8,
-     "id": "https://data.511-atis-ttrip-prod.iteriscloud.com/smarterRoads/eventFiltered/detail/current/VATRAFFIC-WZNW4705253-12092026-4.xml",
-     "link": "https://data.511-atis-ttrip-prod.iteriscloud.com/smarterRoads/eventFiltered/detail/current/VATRAFFIC-WZNW4705253-12092026-4.xml",
-     "tags": [
-      "description",
-      "guid",
-      "line",
-      "link",
-      "title"
-     ],
-     "start": "2026-12-17T07:00:00",
-     "end": "2026-12-17T16:00:00",
-     "allLanesClosed": false
-    },
-    {
-     "title": "Planned Event WZNW4706304-12112026-4 updated",
-     "description": "On I-64 in the County of Augusta from mile marker 98.8 to mile marker 99.3, motorists can expect potential delays in this area from 12/17/26 at 7:00 AM until 12/17/26 at 3:00 PM due to construction activities. The east left shoulder and right shoulder are closed. The west left shoulder and right shoulder are closed.",
-     "lat": 38.03353,
-     "lon": -78.86802,
-     "line": [
-      [
-       38.033531,
-       -78.868022
-      ],
-      [
-       38.033802,
-       -78.868504
-      ],
-      [
-       38.033952,
-       -78.868731
-      ],
-      [
-       38.034145,
-       -78.868985
-      ],
-      [
-       38.03452,
-       -78.869417
-      ],
-      [
-       38.034755,
-       -78.869637
-      ],
-      [
-       38.035033,
-       -78.869861
-      ],
-      [
-       38.035425,
-       -78.87012
-      ],
-      [
-       38.035943,
-       -78.870376
-      ],
-      [
-       38.03809,
-       -78.87112
-      ],
-      [
-       38.038708,
-       -78.871456
-      ],
-      [
-       38.03919,
-       -78.871799
-      ],
-      [
-       38.039555,
-       -78.872127
-      ],
-      [
-       38.039891,
-       -78.872479
-      ],
-      [
-       38.040289,
-       -78.872988
-      ]
-     ],
-     "published": null,
-     "side": "park",
-     "milesFromTrailhead": 0.5,
-     "id": "https://data.511-atis-ttrip-prod.iteriscloud.com/smarterRoads/eventFiltered/detail/current/VATRAFFIC-WZNW4706304-12112026-4.xml",
-     "link": "https://data.511-atis-ttrip-prod.iteriscloud.com/smarterRoads/eventFiltered/detail/current/VATRAFFIC-WZNW4706304-12112026-4.xml",
-     "tags": [
-      "description",
-      "guid",
-      "line",
-      "link",
-      "title"
-     ],
-     "start": "2026-12-17T07:00:00",
-     "end": "2026-12-17T15:00:00",
      "allLanesClosed": false
     },
     {
