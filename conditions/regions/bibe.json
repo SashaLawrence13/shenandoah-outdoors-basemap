@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-17T17:57:33Z",
+ "fetchedAt": "2026-12-17T22:14:54Z",
  "region": "bibe",
  "air": {
   "status": "ok",
@@ -13,11 +13,11 @@
     "source": "open-meteo",
     "lat": 29.2711,
     "lon": -103.3016,
-    "pollutant": "PM2.5",
-    "aqi": 22,
+    "pollutant": "O3",
+    "aqi": 32,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 11:00 local"
+    "observed": "2026-12-17 16:00 local"
    },
    {
     "area": "Panther Junction",
@@ -28,11 +28,11 @@
     "source": "open-meteo",
     "lat": 29.3301,
     "lon": -103.2063,
-    "pollutant": "PM2.5",
-    "aqi": 22,
+    "pollutant": "O3",
+    "aqi": 32,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 11:00 local"
+    "observed": "2026-12-17 16:00 local"
    },
    {
     "area": "Rio Grande Village",
@@ -43,11 +43,11 @@
     "source": "open-meteo",
     "lat": 29.1816,
     "lon": -102.9544,
-    "pollutant": "PM2.5",
-    "aqi": 25,
+    "pollutant": "O3",
+    "aqi": 33,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 11:00 local"
+    "observed": "2026-12-17 16:00 local"
    },
    {
     "area": "Santa Elena Canyon",
@@ -59,10 +59,10 @@
     "lat": 29.1664,
     "lon": -103.6113,
     "pollutant": "O3",
-    "aqi": 24,
+    "aqi": 33,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 11:00 local"
+    "observed": "2026-12-17 16:00 local"
    }
   ],
   "forecasts": [
@@ -90,7 +90,7 @@
     "source": "open-meteo",
     "date": "2026-12-18",
     "pollutant": "O3",
-    "aqi": 38,
+    "aqi": 39,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -120,7 +120,7 @@
     "source": "open-meteo",
     "date": "2026-12-18",
     "pollutant": "O3",
-    "aqi": 38,
+    "aqi": 39,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -189,7 +189,7 @@
   ]
  },
  "birds": {
-  "status": "stale",
+  "status": "ok",
   "list": [
    {
     "code": "gryvir",
@@ -214,6 +214,18 @@
     "lon": -102.953,
     "notable": true,
     "near": "Rio Grande Village"
+   },
+   {
+    "code": "vichum",
+    "name": "Violet-crowned Hummingbird",
+    "sci": "Ramosomyia violiceps",
+    "count": 1,
+    "seen": "2026-12-17 07:54",
+    "place": "Big Bend NP--Santa Elena Canyon (FWTX 39)",
+    "lat": 29.167,
+    "lon": -103.611,
+    "notable": true,
+    "near": "Santa Elena Canyon"
    },
    {
     "code": "acowoo",
@@ -315,25 +327,13 @@
     "code": "blkpho",
     "name": "Black Phoebe",
     "sci": "Sayornis nigricans",
-    "count": 2,
-    "seen": "2026-12-13 07:41",
-    "place": "Big Bend NP--Boquillas Canyon",
-    "lat": 29.194,
-    "lon": -102.923,
+    "count": 3,
+    "seen": "2026-12-17 07:54",
+    "place": "Big Bend NP--Santa Elena Canyon (FWTX 39)",
+    "lat": 29.167,
+    "lon": -103.611,
     "notable": false,
-    "near": "Rio Grande Village"
-   },
-   {
-    "code": "bkcspa",
-    "name": "Black-chinned Sparrow",
-    "sci": "Spizella atrogularis",
-    "count": 2,
-    "seen": "2026-12-10 15:14",
-    "place": "Big Bend NP--Window Trail",
-    "lat": 29.277,
-    "lon": -103.307,
-    "notable": false,
-    "near": "Chisos Basin"
+    "near": "Santa Elena Canyon"
    },
    {
     "code": "blctit4",
@@ -364,12 +364,12 @@
     "name": "Black-throated Gray Warbler",
     "sci": "Setophaga nigrescens",
     "count": 1,
-    "seen": "2026-12-13 07:36",
-    "place": "Big Bend NP--Daniels Ranch Rd.",
-    "lat": 29.184,
-    "lon": -102.965,
+    "seen": "2026-12-17 07:54",
+    "place": "Big Bend NP--Santa Elena Canyon (FWTX 39)",
+    "lat": 29.167,
+    "lon": -103.611,
     "notable": false,
-    "near": "Rio Grande Village"
+    "near": "Santa Elena Canyon"
    },
    {
     "code": "bktspa",
@@ -387,13 +387,13 @@
     "code": "buggna",
     "name": "Blue-gray Gnatcatcher",
     "sci": "Polioptila caerulea",
-    "count": 5,
-    "seen": "2026-12-15 10:37",
-    "place": "Big Bend NP--Lost Mine Trail",
-    "lat": 29.271,
-    "lon": -103.281,
+    "count": 1,
+    "seen": "2026-12-17 07:54",
+    "place": "Big Bend NP--Santa Elena Canyon (FWTX 39)",
+    "lat": 29.167,
+    "lon": -103.611,
     "notable": false,
-    "near": "Chisos Basin"
+    "near": "Santa Elena Canyon"
    },
    {
     "code": "brnthr",
@@ -459,8 +459,8 @@
     "code": "canwre",
     "name": "Canyon Wren",
     "sci": "Catherpes mexicanus",
-    "count": 2,
-    "seen": "2026-12-16 15:59",
+    "count": 1,
+    "seen": "2026-12-17 07:54",
     "place": "Big Bend NP--Santa Elena Canyon (FWTX 39)",
     "lat": 29.167,
     "lon": -103.611,
@@ -495,11 +495,11 @@
     "code": "comrav",
     "name": "Common Raven",
     "sci": "Corvus corax",
-    "count": 1,
-    "seen": "2026-12-16 15:59",
-    "place": "Big Bend NP--Santa Elena Canyon (FWTX 39)",
-    "lat": 29.167,
-    "lon": -103.611,
+    "count": 2,
+    "seen": "2026-12-17 08:46",
+    "place": "Big Bend NP--Cottonwood Campground (FWTX 40)",
+    "lat": 29.137,
+    "lon": -103.522,
     "notable": false,
     "near": "Santa Elena Canyon"
    },
@@ -508,7 +508,7 @@
     "name": "Common Yellowthroat",
     "sci": "Geothlypis trichas",
     "count": 1,
-    "seen": "2026-12-16 15:59",
+    "seen": "2026-12-17 07:54",
     "place": "Big Bend NP--Santa Elena Canyon (FWTX 39)",
     "lat": 29.167,
     "lon": -103.611,
@@ -532,12 +532,12 @@
     "name": "Crissal Thrasher",
     "sci": "Toxostoma crissale",
     "count": 1,
-    "seen": "2026-12-13 07:36",
-    "place": "Big Bend NP--Daniels Ranch Rd.",
-    "lat": 29.184,
-    "lon": -102.965,
+    "seen": "2026-12-17 07:54",
+    "place": "Big Bend NP--Santa Elena Canyon (FWTX 39)",
+    "lat": 29.167,
+    "lon": -103.611,
     "notable": false,
-    "near": "Rio Grande Village"
+    "near": "Santa Elena Canyon"
    },
    {
     "code": "cubthr",
@@ -555,13 +555,13 @@
     "code": "daejun",
     "name": "Dark-eyed Junco",
     "sci": "Junco hyemalis",
-    "count": 1,
-    "seen": "2026-12-15 08:40",
-    "place": "Big Bend NP--Emory Peak Trail",
-    "lat": 29.247,
-    "lon": -103.301,
+    "count": 2,
+    "seen": "2026-12-17 07:54",
+    "place": "Big Bend NP--Santa Elena Canyon (FWTX 39)",
+    "lat": 29.167,
+    "lon": -103.611,
     "notable": false,
-    "near": "Chisos Basin"
+    "near": "Santa Elena Canyon"
    },
    {
     "code": "eargre",
@@ -588,6 +588,18 @@
     "near": "Rio Grande Village"
    },
    {
+    "code": "easpho",
+    "name": "Eastern Phoebe",
+    "sci": "Sayornis phoebe",
+    "count": 1,
+    "seen": "2026-12-17 08:46",
+    "place": "Big Bend NP--Cottonwood Campground (FWTX 40)",
+    "lat": 29.137,
+    "lon": -103.522,
+    "notable": false,
+    "near": "Santa Elena Canyon"
+   },
+   {
     "code": "eucdov",
     "name": "Eurasian Collared-Dove",
     "sci": "Streptopelia decaocto",
@@ -598,6 +610,18 @@
     "lon": -103.206,
     "notable": false,
     "near": "Chisos Basin"
+   },
+   {
+    "code": "foxspa",
+    "name": "Fox Sparrow",
+    "sci": "Passerella iliaca",
+    "count": 1,
+    "seen": "2026-12-17 07:54",
+    "place": "Big Bend NP--Santa Elena Canyon (FWTX 39)",
+    "lat": 29.167,
+    "lon": -103.611,
+    "notable": false,
+    "near": "Santa Elena Canyon"
    },
    {
     "code": "gadwal",
@@ -634,6 +658,18 @@
     "lon": -103.281,
     "notable": false,
     "near": "Chisos Basin"
+   },
+   {
+    "code": "gofwoo",
+    "name": "Golden-fronted Woodpecker",
+    "sci": "Melanerpes aurifrons",
+    "count": 1,
+    "seen": "2026-12-17 08:46",
+    "place": "Big Bend NP--Cottonwood Campground (FWTX 40)",
+    "lat": 29.137,
+    "lon": -103.522,
+    "notable": false,
+    "near": "Santa Elena Canyon"
    },
    {
     "code": "grycat",
@@ -723,8 +759,8 @@
     "code": "houfin",
     "name": "House Finch",
     "sci": "Haemorhous mexicanus",
-    "count": 9,
-    "seen": "2026-12-16 15:59",
+    "count": 3,
+    "seen": "2026-12-17 07:54",
     "place": "Big Bend NP--Santa Elena Canyon (FWTX 39)",
     "lat": 29.167,
     "lon": -103.611,
@@ -744,18 +780,6 @@
     "near": "Chisos Basin"
    },
    {
-    "code": "hutvir",
-    "name": "Hutton's Vireo",
-    "sci": "Vireo huttoni",
-    "count": 1,
-    "seen": "2026-12-10 12:22",
-    "place": "Big Bend NP--Window Trail",
-    "lat": 29.277,
-    "lon": -103.307,
-    "notable": false,
-    "near": "Chisos Basin"
-   },
-   {
     "code": "incdov",
     "name": "Inca Dove",
     "sci": "Columbina inca",
@@ -771,13 +795,13 @@
     "code": "labwoo",
     "name": "Ladder-backed Woodpecker",
     "sci": "Dryobates scalaris",
-    "count": 3,
-    "seen": "2026-12-15 08:40",
-    "place": "Big Bend NP--Emory Peak Trail",
-    "lat": 29.247,
-    "lon": -103.301,
+    "count": 2,
+    "seen": "2026-12-17 08:46",
+    "place": "Big Bend NP--Cottonwood Campground (FWTX 40)",
+    "lat": 29.137,
+    "lon": -103.522,
     "notable": false,
-    "near": "Chisos Basin"
+    "near": "Santa Elena Canyon"
    },
    {
     "code": "larbun",
@@ -816,14 +840,26 @@
     "near": "Santa Elena Canyon"
    },
    {
+    "code": "linspa",
+    "name": "Lincoln's Sparrow",
+    "sci": "Melospiza lincolnii",
+    "count": 3,
+    "seen": "2026-12-17 07:54",
+    "place": "Big Bend NP--Santa Elena Canyon (FWTX 39)",
+    "lat": 29.167,
+    "lon": -103.611,
+    "notable": false,
+    "near": "Santa Elena Canyon"
+   },
+   {
     "code": "logshr",
     "name": "Loggerhead Shrike",
     "sci": "Lanius ludovicianus",
     "count": 1,
-    "seen": "2026-12-16 15:59",
-    "place": "Big Bend NP--Santa Elena Canyon (FWTX 39)",
-    "lat": 29.167,
-    "lon": -103.611,
+    "seen": "2026-12-17 08:46",
+    "place": "Big Bend NP--Cottonwood Campground (FWTX 40)",
+    "lat": 29.137,
+    "lon": -103.522,
     "notable": false,
     "near": "Santa Elena Canyon"
    },
@@ -880,24 +916,24 @@
     "name": "Northern Cardinal",
     "sci": "Cardinalis cardinalis",
     "count": 1,
-    "seen": "2026-12-12 16:04",
-    "place": "Big Bend NP--Chisos Basin Campground",
-    "lat": 29.276,
-    "lon": -103.303,
+    "seen": "2026-12-17 07:54",
+    "place": "Big Bend NP--Santa Elena Canyon (FWTX 39)",
+    "lat": 29.167,
+    "lon": -103.611,
     "notable": false,
-    "near": "Chisos Basin"
+    "near": "Santa Elena Canyon"
    },
    {
     "code": "norfli",
     "name": "Northern Flicker",
     "sci": "Colaptes auratus",
-    "count": 2,
-    "seen": "2026-12-13 07:36",
-    "place": "Big Bend NP--Daniels Ranch Rd.",
-    "lat": 29.184,
-    "lon": -102.965,
+    "count": 1,
+    "seen": "2026-12-17 07:54",
+    "place": "Big Bend NP--Santa Elena Canyon (FWTX 39)",
+    "lat": 29.167,
+    "lon": -103.611,
     "notable": false,
-    "near": "Rio Grande Village"
+    "near": "Santa Elena Canyon"
    },
    {
     "code": "norhar2",
@@ -939,13 +975,13 @@
     "code": "orcwar",
     "name": "Orange-crowned Warbler",
     "sci": "Leiothlypis celata",
-    "count": 1,
-    "seen": "2026-12-14 10:29",
-    "place": "Big Bend NP--Window Trail",
-    "lat": 29.277,
-    "lon": -103.307,
+    "count": 2,
+    "seen": "2026-12-17 07:54",
+    "place": "Big Bend NP--Santa Elena Canyon (FWTX 39)",
+    "lat": 29.167,
+    "lon": -103.611,
     "notable": false,
-    "near": "Chisos Basin"
+    "near": "Santa Elena Canyon"
    },
    {
     "code": "phaino",
@@ -1071,11 +1107,11 @@
     "code": "ruckin",
     "name": "Ruby-crowned Kinglet",
     "sci": "Corthylio calendula",
-    "count": 2,
-    "seen": "2026-12-16 15:59",
-    "place": "Big Bend NP--Santa Elena Canyon (FWTX 39)",
-    "lat": 29.167,
-    "lon": -103.611,
+    "count": 1,
+    "seen": "2026-12-17 08:46",
+    "place": "Big Bend NP--Cottonwood Campground (FWTX 40)",
+    "lat": 29.137,
+    "lon": -103.522,
     "notable": false,
     "near": "Santa Elena Canyon"
    },
@@ -1107,8 +1143,8 @@
     "code": "saypho",
     "name": "Say's Phoebe",
     "sci": "Sayornis saya",
-    "count": 1,
-    "seen": "2026-12-16 15:59",
+    "count": 2,
+    "seen": "2026-12-17 07:54",
     "place": "Big Bend NP--Santa Elena Canyon (FWTX 39)",
     "lat": 29.167,
     "lon": -103.611,
@@ -1167,11 +1203,23 @@
     "code": "verdin",
     "name": "Verdin",
     "sci": "Auriparus flaviceps",
-    "count": 1,
-    "seen": "2026-12-16 15:59",
+    "count": 2,
+    "seen": "2026-12-17 07:54",
     "place": "Big Bend NP--Santa Elena Canyon (FWTX 39)",
     "lat": 29.167,
     "lon": -103.611,
+    "notable": false,
+    "near": "Santa Elena Canyon"
+   },
+   {
+    "code": "verfly",
+    "name": "Vermilion Flycatcher",
+    "sci": "Pyrocephalus rubinus",
+    "count": 2,
+    "seen": "2026-12-17 08:46",
+    "place": "Big Bend NP--Cottonwood Campground (FWTX 40)",
+    "lat": 29.137,
+    "lon": -103.522,
     "notable": false,
     "near": "Santa Elena Canyon"
    },
@@ -1239,11 +1287,11 @@
     "code": "whwdov",
     "name": "White-winged Dove",
     "sci": "Zenaida asiatica",
-    "count": 7,
-    "seen": "2026-12-16 15:59",
-    "place": "Big Bend NP--Santa Elena Canyon (FWTX 39)",
-    "lat": 29.167,
-    "lon": -103.611,
+    "count": 5,
+    "seen": "2026-12-17 08:46",
+    "place": "Big Bend NP--Cottonwood Campground (FWTX 40)",
+    "lat": 29.137,
+    "lon": -103.522,
     "notable": false,
     "near": "Santa Elena Canyon"
    },
@@ -1252,26 +1300,25 @@
     "name": "Yellow-bellied Sapsucker",
     "sci": "Sphyrapicus varius",
     "count": 1,
-    "seen": "2026-12-13 07:36",
-    "place": "Big Bend NP--Daniels Ranch Rd.",
-    "lat": 29.184,
-    "lon": -102.965,
-    "notable": false,
-    "near": "Rio Grande Village"
-   },
-   {
-    "code": "yerwar",
-    "name": "Yellow-rumped Warbler",
-    "sci": "Setophaga coronata",
-    "count": 7,
-    "seen": "2026-12-16 15:59",
+    "seen": "2026-12-17 07:54",
     "place": "Big Bend NP--Santa Elena Canyon (FWTX 39)",
     "lat": 29.167,
     "lon": -103.611,
     "notable": false,
     "near": "Santa Elena Canyon"
+   },
+   {
+    "code": "yerwar",
+    "name": "Yellow-rumped Warbler",
+    "sci": "Setophaga coronata",
+    "count": 4,
+    "seen": "2026-12-17 08:46",
+    "place": "Big Bend NP--Cottonwood Campground (FWTX 40)",
+    "lat": 29.137,
+    "lon": -103.522,
+    "notable": false,
+    "near": "Santa Elena Canyon"
    }
-  ],
-  "staleSince": "2026-12-17T17:57:33Z"
+  ]
  }
 }
