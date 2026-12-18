@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-17T22:14:54Z",
+ "fetchedAt": "2026-12-18T05:36:37Z",
  "region": "mon",
  "air": {
   "status": "ok",
@@ -14,10 +14,10 @@
     "lat": 39.07,
     "lon": -79.38,
     "pollutant": "PM2.5",
-    "aqi": 51,
+    "aqi": 52,
     "category": "Moderate",
     "level": 2,
-    "observed": "2026-12-17 17:00 local"
+    "observed": "2026-12-18 0:00 local"
    },
    {
     "area": "Spruce Knob",
@@ -29,10 +29,10 @@
     "lat": 38.7,
     "lon": -79.53,
     "pollutant": "PM2.5",
-    "aqi": 39,
+    "aqi": 40,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 17:00 local"
+    "observed": "2026-12-18 0:00 local"
    },
    {
     "area": "Cranberry and Greenbrier",
@@ -44,10 +44,10 @@
     "lat": 38.22,
     "lon": -80.26,
     "pollutant": "PM2.5",
-    "aqi": 45,
+    "aqi": 43,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 17:00 local"
+    "observed": "2026-12-18 0:00 local"
    },
    {
     "area": "Southern Monongahela",
@@ -62,25 +62,10 @@
     "aqi": 46,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 17:00 local"
+    "observed": "2026-12-18 0:00 local"
    }
   ],
   "forecasts": [
-   {
-    "area": "Dolly Sods and Canaan",
-    "state": "WV",
-    "near": "mon-dolly-sods",
-    "side": "forest",
-    "region": "mon",
-    "source": "open-meteo",
-    "date": "2026-12-17",
-    "pollutant": "PM2.5",
-    "aqi": 51,
-    "category": "Moderate",
-    "level": 2,
-    "actionDay": false,
-    "discussion": ""
-   },
    {
     "area": "Dolly Sods and Canaan",
     "state": "WV",
@@ -97,15 +82,15 @@
     "discussion": ""
    },
    {
-    "area": "Spruce Knob",
+    "area": "Dolly Sods and Canaan",
     "state": "WV",
-    "near": "mon-spruce-knob",
+    "near": "mon-dolly-sods",
     "side": "forest",
     "region": "mon",
     "source": "open-meteo",
-    "date": "2026-12-17",
-    "pollutant": "PM2.5",
-    "aqi": 41,
+    "date": "2026-12-19",
+    "pollutant": "O3",
+    "aqi": 30,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -127,15 +112,15 @@
     "discussion": ""
    },
    {
-    "area": "Cranberry and Greenbrier",
+    "area": "Spruce Knob",
     "state": "WV",
-    "near": "mon-cranberry",
+    "near": "mon-spruce-knob",
     "side": "forest",
     "region": "mon",
     "source": "open-meteo",
-    "date": "2026-12-17",
-    "pollutant": "PM2.5",
-    "aqi": 47,
+    "date": "2026-12-19",
+    "pollutant": "O3",
+    "aqi": 28,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -157,15 +142,15 @@
     "discussion": ""
    },
    {
-    "area": "Southern Monongahela",
+    "area": "Cranberry and Greenbrier",
     "state": "WV",
-    "near": "mon-greenbrier-south",
+    "near": "mon-cranberry",
     "side": "forest",
     "region": "mon",
     "source": "open-meteo",
-    "date": "2026-12-17",
-    "pollutant": "PM2.5",
-    "aqi": 49,
+    "date": "2026-12-19",
+    "pollutant": "O3",
+    "aqi": 27,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -181,6 +166,21 @@
     "date": "2026-12-18",
     "pollutant": "PM2.5",
     "aqi": 46,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Southern Monongahela",
+    "state": "WV",
+    "near": "mon-greenbrier-south",
+    "side": "forest",
+    "region": "mon",
+    "source": "open-meteo",
+    "date": "2026-12-19",
+    "pollutant": "O3",
+    "aqi": 28,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -204,16 +204,28 @@
     "near": "Spruce Knob"
    },
    {
-    "code": "amegfi",
-    "name": "American Goldfinch",
-    "sci": "Spinus tristis",
-    "count": 4,
-    "seen": "2026-12-12 13:24",
-    "place": "Lake Moomaw (Bath Co.)",
-    "lat": 37.986,
-    "lon": -79.977,
+    "code": "redcro",
+    "name": "Red Crossbill",
+    "sci": "Loxia curvirostra",
+    "count": 1,
+    "seen": "2026-12-17 07:29",
+    "place": "Echo Park",
+    "lat": 38.989,
+    "lon": -79.221,
+    "notable": true,
+    "near": "Dolly Sods and Canaan"
+   },
+   {
+    "code": "ambduc",
+    "name": "American Black Duck",
+    "sci": "Anas rubripes",
+    "count": 1,
+    "seen": "2026-12-17 07:55",
+    "place": "Petersburg Waterfront Levee and Rt. 220 Bridge",
+    "lat": 38.99,
+    "lon": -79.126,
     "notable": false,
-    "near": "Southern Monongahela"
+    "near": "Dolly Sods and Canaan"
    },
    {
     "code": "amerob",
@@ -228,6 +240,18 @@
     "near": "Spruce Knob"
    },
    {
+    "code": "baleag",
+    "name": "Bald Eagle",
+    "sci": "Haliaeetus leucocephalus",
+    "count": 1,
+    "seen": "2026-12-17 13:03",
+    "place": "Dolly Sods Wilderness--FR 75 South Scenic Overlook",
+    "lat": 39.0,
+    "lon": -79.326,
+    "notable": false,
+    "near": "Dolly Sods and Canaan"
+   },
+   {
     "code": "belkin1",
     "name": "Belted Kingfisher",
     "sci": "Megaceryle alcyon",
@@ -240,26 +264,14 @@
     "near": "Spruce Knob"
    },
    {
-    "code": "cangoo",
-    "name": "Canada Goose",
-    "sci": "Branta canadensis",
-    "count": 35,
-    "seen": "2026-12-12 10:04",
-    "place": "Greenbrier River Trail--Seebert",
-    "lat": 38.127,
-    "lon": -80.176,
-    "notable": false,
-    "near": "Cranberry and Greenbrier"
-   },
-   {
     "code": "commer",
     "name": "Common Merganser",
     "sci": "Mergus merganser",
-    "count": 5,
-    "seen": "2026-12-14 15:34",
-    "place": "Stony River Dam Rd./Germany Hollow Rd. Reservoir",
-    "lat": 39.108,
-    "lon": -79.233,
+    "count": 4,
+    "seen": "2026-12-17 07:55",
+    "place": "Petersburg Waterfront Levee and Rt. 220 Bridge",
+    "lat": 38.99,
+    "lon": -79.126,
     "notable": false,
     "near": "Dolly Sods and Canaan"
    },
@@ -288,6 +300,18 @@
     "near": "Spruce Knob"
    },
    {
+    "code": "easpho",
+    "name": "Eastern Phoebe",
+    "sci": "Sayornis phoebe",
+    "count": 1,
+    "seen": "2026-12-17 07:55",
+    "place": "Petersburg Waterfront Levee and Rt. 220 Bridge",
+    "lat": 38.99,
+    "lon": -79.126,
+    "notable": false,
+    "near": "Dolly Sods and Canaan"
+   },
+   {
     "code": "eursta",
     "name": "European Starling",
     "sci": "Sturnus vulgaris",
@@ -303,49 +327,25 @@
     "code": "goleag",
     "name": "Golden Eagle",
     "sci": "Aquila chrysaetos",
-    "count": 2,
-    "seen": "2026-12-16 14:01",
-    "place": "Hardscrabble Road (Route 644)",
-    "lat": 38.526,
-    "lon": -79.57,
+    "count": 4,
+    "seen": "2026-12-17 13:03",
+    "place": "Dolly Sods Wilderness--FR 75 South Scenic Overlook",
+    "lat": 39.0,
+    "lon": -79.326,
     "notable": false,
-    "near": "Spruce Knob"
-   },
-   {
-    "code": "gockin",
-    "name": "Golden-crowned Kinglet",
-    "sci": "Regulus satrapa",
-    "count": 2,
-    "seen": "2026-12-12 10:04",
-    "place": "Greenbrier River Trail--Seebert",
-    "lat": 38.127,
-    "lon": -80.176,
-    "notable": false,
-    "near": "Cranberry and Greenbrier"
+    "near": "Dolly Sods and Canaan"
    },
    {
     "code": "haiwoo",
     "name": "Hairy Woodpecker",
     "sci": "Leuconotopicus villosus",
     "count": 1,
-    "seen": "2026-12-15 13:46",
-    "place": "Blackwater Falls SP--Harold S. Walters Nature Center",
-    "lat": 39.116,
-    "lon": -79.495,
+    "seen": "2026-12-12 10:04",
+    "place": "Greenbrier River Trail--Seebert",
+    "lat": 38.127,
+    "lon": -80.176,
     "notable": false,
-    "near": "Dolly Sods and Canaan"
-   },
-   {
-    "code": "mallar3",
-    "name": "Mallard",
-    "sci": "Anas platyrhynchos",
-    "count": 1,
-    "seen": "2026-12-14 15:34",
-    "place": "Stony River Dam Rd./Germany Hollow Rd. Reservoir",
-    "lat": 39.108,
-    "lon": -79.233,
-    "notable": false,
-    "near": "Dolly Sods and Canaan"
+    "near": "Cranberry and Greenbrier"
    },
    {
     "code": "merlin",
@@ -358,18 +358,6 @@
     "lon": -79.57,
     "notable": false,
     "near": "Spruce Knob"
-   },
-   {
-    "code": "moudov",
-    "name": "Mourning Dove",
-    "sci": "Zenaida macroura",
-    "count": 1,
-    "seen": "2026-12-14 09:06",
-    "place": "Blackwater Falls SP--Harold S. Walters Nature Center",
-    "lat": 39.116,
-    "lon": -79.495,
-    "notable": false,
-    "near": "Dolly Sods and Canaan"
    },
    {
     "code": "norfli",
@@ -408,26 +396,14 @@
     "near": "Cranberry and Greenbrier"
    },
    {
-    "code": "rebwoo",
-    "name": "Red-bellied Woodpecker",
-    "sci": "Melanerpes carolinus",
-    "count": 1,
-    "seen": "2026-12-12 13:24",
-    "place": "Lake Moomaw (Bath Co.)",
-    "lat": 37.986,
-    "lon": -79.977,
-    "notable": false,
-    "near": "Southern Monongahela"
-   },
-   {
-    "code": "rebnut",
-    "name": "Red-breasted Nuthatch",
-    "sci": "Sitta canadensis",
+    "code": "reshaw",
+    "name": "Red-shouldered Hawk",
+    "sci": "Buteo lineatus",
     "count": 2,
-    "seen": "2026-12-15 13:46",
-    "place": "Blackwater Falls SP--Harold S. Walters Nature Center",
-    "lat": 39.116,
-    "lon": -79.495,
+    "seen": "2026-12-17 10:44",
+    "place": "Hogueland Ln.",
+    "lat": 39.018,
+    "lon": -79.184,
     "notable": false,
     "near": "Dolly Sods and Canaan"
    },
@@ -442,18 +418,6 @@
     "lon": -79.57,
     "notable": false,
     "near": "Spruce Knob"
-   },
-   {
-    "code": "rocpig",
-    "name": "Rock Pigeon",
-    "sci": "Columba livia",
-    "count": 21,
-    "seen": "2026-12-14 15:34",
-    "place": "Stony River Dam Rd./Germany Hollow Rd. Reservoir",
-    "lat": 39.108,
-    "lon": -79.233,
-    "notable": false,
-    "near": "Dolly Sods and Canaan"
    },
    {
     "code": "savspa",
@@ -492,18 +456,6 @@
     "near": "Cranberry and Greenbrier"
    },
    {
-    "code": "whbnut",
-    "name": "White-breasted Nuthatch",
-    "sci": "Sitta carolinensis",
-    "count": 1,
-    "seen": "2026-12-12 13:24",
-    "place": "Lake Moomaw (Bath Co.)",
-    "lat": 37.986,
-    "lon": -79.977,
-    "notable": false,
-    "near": "Southern Monongahela"
-   },
-   {
     "code": "whcspa",
     "name": "White-crowned Sparrow",
     "sci": "Zonotrichia leucophrys",
@@ -514,18 +466,6 @@
     "lon": -79.324,
     "notable": false,
     "near": "Spruce Knob"
-   },
-   {
-    "code": "whtspa",
-    "name": "White-throated Sparrow",
-    "sci": "Zonotrichia albicollis",
-    "count": 1,
-    "seen": "2026-12-12 10:04",
-    "place": "Greenbrier River Trail--Seebert",
-    "lat": 38.127,
-    "lon": -80.176,
-    "notable": false,
-    "near": "Cranberry and Greenbrier"
    },
    {
     "code": "yerwar",
