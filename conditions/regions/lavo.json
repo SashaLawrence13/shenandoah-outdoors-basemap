@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-18T12:59:43Z",
+ "fetchedAt": "2026-12-18T19:51:00Z",
  "region": "lavo",
  "air": {
   "status": "ok",
@@ -13,11 +13,11 @@
     "source": "open-meteo",
     "lat": 40.4378,
     "lon": -121.5337,
-    "pollutant": "O3",
+    "pollutant": "PM2.5",
     "aqi": 31,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-18 4:00 local"
+    "observed": "2026-12-18 11:00 local"
    },
    {
     "area": "Manzanita Lake",
@@ -28,11 +28,11 @@
     "source": "open-meteo",
     "lat": 40.5375,
     "lon": -121.5636,
-    "pollutant": "O3",
+    "pollutant": "PM2.5",
     "aqi": 31,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-18 4:00 local"
+    "observed": "2026-12-18 11:00 local"
    },
    {
     "area": "Butte Lake",
@@ -44,10 +44,10 @@
     "lat": 40.564,
     "lon": -121.302,
     "pollutant": "PM2.5",
-    "aqi": 50,
-    "category": "Good",
-    "level": 1,
-    "observed": "2026-12-18 4:00 local"
+    "aqi": 55,
+    "category": "Moderate",
+    "level": 2,
+    "observed": "2026-12-18 11:00 local"
    },
    {
     "area": "Warner Valley",
@@ -59,10 +59,10 @@
     "lat": 40.4419,
     "lon": -121.3935,
     "pollutant": "PM2.5",
-    "aqi": 50,
-    "category": "Good",
-    "level": 1,
-    "observed": "2026-12-18 4:00 local"
+    "aqi": 55,
+    "category": "Moderate",
+    "level": 2,
+    "observed": "2026-12-18 11:00 local"
    }
   ],
   "forecasts": [
@@ -189,7 +189,7 @@
   ]
  },
  "birds": {
-  "status": "stale",
+  "status": "ok",
   "list": [
    {
     "code": "dunlin",
@@ -432,6 +432,42 @@
     "near": "Warner Valley"
    },
    {
+    "code": "calqua",
+    "name": "California Quail",
+    "sci": "Callipepla californica",
+    "count": 22,
+    "seen": "2026-12-17 14:50",
+    "place": "Hwy 36--Battle Creek Canyon Overlook",
+    "lat": 40.352,
+    "lon": -121.779,
+    "notable": false,
+    "near": "Southwest entrance"
+   },
+   {
+    "code": "cowscj1",
+    "name": "California Scrub-Jay",
+    "sci": "Aphelocoma californica",
+    "count": 1,
+    "seen": "2026-12-17 14:50",
+    "place": "Hwy 36--Battle Creek Canyon Overlook",
+    "lat": 40.352,
+    "lon": -121.779,
+    "notable": false,
+    "near": "Southwest entrance"
+   },
+   {
+    "code": "calthr",
+    "name": "California Thrasher",
+    "sci": "Toxostoma redivivum",
+    "count": 2,
+    "seen": "2026-12-17 14:50",
+    "place": "Hwy 36--Battle Creek Canyon Overlook",
+    "lat": 40.352,
+    "lon": -121.779,
+    "notable": false,
+    "near": "Southwest entrance"
+   },
+   {
     "code": "cangoo",
     "name": "Canada Goose",
     "sci": "Branta canadensis",
@@ -507,11 +543,11 @@
     "code": "comrav",
     "name": "Common Raven",
     "sci": "Corvus corax",
-    "count": 1,
-    "seen": "2026-12-16 14:56",
-    "place": "Battle Creek Campground",
-    "lat": 40.349,
-    "lon": -121.627,
+    "count": 2,
+    "seen": "2026-12-17 14:50",
+    "place": "Hwy 36--Battle Creek Canyon Overlook",
+    "lat": 40.352,
+    "lon": -121.779,
     "notable": false,
     "near": "Southwest entrance"
    },
@@ -531,11 +567,11 @@
     "code": "daejun",
     "name": "Dark-eyed Junco",
     "sci": "Junco hyemalis",
-    "count": 8,
-    "seen": "2026-12-16 10:45",
-    "place": "A-Line (walk-in only)",
-    "lat": 40.345,
-    "lon": -121.669,
+    "count": 4,
+    "seen": "2026-12-17 14:50",
+    "place": "Hwy 36--Battle Creek Canyon Overlook",
+    "lat": 40.352,
+    "lon": -121.779,
     "notable": false,
     "near": "Southwest entrance"
    },
@@ -600,6 +636,18 @@
     "near": "Warner Valley"
    },
    {
+    "code": "foxspa",
+    "name": "Fox Sparrow",
+    "sci": "Passerella iliaca",
+    "count": 1,
+    "seen": "2026-12-17 14:50",
+    "place": "Hwy 36--Battle Creek Canyon Overlook",
+    "lat": 40.352,
+    "lon": -121.779,
+    "notable": false,
+    "near": "Southwest entrance"
+   },
+   {
     "code": "gadwal",
     "name": "Gadwall",
     "sci": "Mareca strepera",
@@ -627,13 +675,13 @@
     "code": "gocspa",
     "name": "Golden-crowned Sparrow",
     "sci": "Zonotrichia atricapilla",
-    "count": 4,
-    "seen": "2026-12-16 14:46",
-    "place": "Chester railroad grade",
-    "lat": 40.305,
-    "lon": -121.22,
+    "count": 1,
+    "seen": "2026-12-17 14:50",
+    "place": "Hwy 36--Battle Creek Canyon Overlook",
+    "lat": 40.352,
+    "lon": -121.779,
     "notable": false,
-    "near": "Warner Valley"
+    "near": "Southwest entrance"
    },
    {
     "code": "grbher3",
@@ -1092,6 +1140,18 @@
     "near": "Warner Valley"
    },
    {
+    "code": "spotow",
+    "name": "Spotted Towhee",
+    "sci": "Pipilo maculatus",
+    "count": 1,
+    "seen": "2026-12-17 14:50",
+    "place": "Hwy 36--Battle Creek Canyon Overlook",
+    "lat": 40.352,
+    "lon": -121.779,
+    "notable": false,
+    "near": "Southwest entrance"
+   },
+   {
     "code": "stejay",
     "name": "Steller's Jay",
     "sci": "Cyanocitta stelleri",
@@ -1212,6 +1272,18 @@
     "near": "Warner Valley"
    },
    {
+    "code": "wrenti",
+    "name": "Wrentit",
+    "sci": "Chamaea fasciata",
+    "count": 3,
+    "seen": "2026-12-17 14:50",
+    "place": "Hwy 36--Battle Creek Canyon Overlook",
+    "lat": 40.352,
+    "lon": -121.779,
+    "notable": false,
+    "near": "Southwest entrance"
+   },
+   {
     "code": "yerwar",
     "name": "Yellow-rumped Warbler",
     "sci": "Setophaga coronata",
@@ -1223,7 +1295,6 @@
     "notable": false,
     "near": "Warner Valley"
    }
-  ],
-  "staleSince": "2026-12-18T12:59:43Z"
+  ]
  }
 }
