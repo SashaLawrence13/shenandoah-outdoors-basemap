@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-18T05:36:37Z",
+ "fetchedAt": "2026-12-18T12:59:43Z",
  "region": "lavo",
  "air": {
   "status": "ok",
@@ -14,10 +14,10 @@
     "lat": 40.4378,
     "lon": -121.5337,
     "pollutant": "O3",
-    "aqi": 35,
+    "aqi": 31,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 21:00 local"
+    "observed": "2026-12-18 4:00 local"
    },
    {
     "area": "Manzanita Lake",
@@ -29,10 +29,10 @@
     "lat": 40.5375,
     "lon": -121.5636,
     "pollutant": "O3",
-    "aqi": 35,
+    "aqi": 31,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 21:00 local"
+    "observed": "2026-12-18 4:00 local"
    },
    {
     "area": "Butte Lake",
@@ -43,11 +43,11 @@
     "source": "open-meteo",
     "lat": 40.564,
     "lon": -121.302,
-    "pollutant": "O3",
-    "aqi": 43,
+    "pollutant": "PM2.5",
+    "aqi": 50,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 21:00 local"
+    "observed": "2026-12-18 4:00 local"
    },
    {
     "area": "Warner Valley",
@@ -58,11 +58,11 @@
     "source": "open-meteo",
     "lat": 40.4419,
     "lon": -121.3935,
-    "pollutant": "O3",
-    "aqi": 43,
+    "pollutant": "PM2.5",
+    "aqi": 50,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-17 21:00 local"
+    "observed": "2026-12-18 4:00 local"
    }
   ],
   "forecasts": [
@@ -73,9 +73,9 @@
     "side": "forest",
     "region": "lavo",
     "source": "open-meteo",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "pollutant": "O3",
-    "aqi": 39,
+    "aqi": 38,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -88,9 +88,9 @@
     "side": "forest",
     "region": "lavo",
     "source": "open-meteo",
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "pollutant": "PM2.5",
-    "aqi": 37,
+    "aqi": 36,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -103,9 +103,9 @@
     "side": "forest",
     "region": "lavo",
     "source": "open-meteo",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "pollutant": "O3",
-    "aqi": 39,
+    "aqi": 38,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -118,9 +118,9 @@
     "side": "forest",
     "region": "lavo",
     "source": "open-meteo",
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "pollutant": "PM2.5",
-    "aqi": 37,
+    "aqi": 36,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -133,9 +133,9 @@
     "side": "forest",
     "region": "lavo",
     "source": "open-meteo",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "pollutant": "PM2.5",
-    "aqi": 57,
+    "aqi": 56,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -148,24 +148,9 @@
     "side": "forest",
     "region": "lavo",
     "source": "open-meteo",
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "pollutant": "PM2.5",
-    "aqi": 57,
-    "category": "Moderate",
-    "level": 2,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Warner Valley",
-    "state": "CA",
-    "near": "lavo-warner",
-    "side": "forest",
-    "region": "lavo",
-    "source": "open-meteo",
-    "date": "2026-12-17",
-    "pollutant": "PM2.5",
-    "aqi": 57,
+    "aqi": 54,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -180,7 +165,22 @@
     "source": "open-meteo",
     "date": "2026-12-18",
     "pollutant": "PM2.5",
-    "aqi": 57,
+    "aqi": 56,
+    "category": "Moderate",
+    "level": 2,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Warner Valley",
+    "state": "CA",
+    "near": "lavo-warner",
+    "side": "forest",
+    "region": "lavo",
+    "source": "open-meteo",
+    "date": "2026-12-19",
+    "pollutant": "PM2.5",
+    "aqi": 54,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -189,7 +189,7 @@
   ]
  },
  "birds": {
-  "status": "ok",
+  "status": "stale",
   "list": [
    {
     "code": "dunlin",
@@ -1223,6 +1223,7 @@
     "notable": false,
     "near": "Warner Valley"
    }
-  ]
+  ],
+  "staleSince": "2026-12-18T12:59:43Z"
  }
 }
