@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-19T00:40:29Z",
+ "fetchedAt": "2026-12-19T09:25:22Z",
  "region": "cuva",
  "air": {
   "status": "ok",
@@ -14,10 +14,10 @@
     "lat": 41.2646,
     "lon": -81.5461,
     "pollutant": "O3",
-    "aqi": 30,
+    "aqi": 22,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-18 19:00 local"
+    "observed": "2026-12-19 4:00 local"
    },
    {
     "area": "Brecksville and Station Road",
@@ -29,10 +29,10 @@
     "lat": 41.317,
     "lon": -81.624,
     "pollutant": "O3",
-    "aqi": 30,
+    "aqi": 22,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-18 19:00 local"
+    "observed": "2026-12-19 4:00 local"
    },
    {
     "area": "Virginia Kendall and the Ledges",
@@ -44,10 +44,10 @@
     "lat": 41.229,
     "lon": -81.526,
     "pollutant": "O3",
-    "aqi": 30,
+    "aqi": 22,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-18 19:00 local"
+    "observed": "2026-12-19 4:00 local"
    },
    {
     "area": "Hale Farm and the south end",
@@ -59,10 +59,10 @@
     "lat": 41.17,
     "lon": -81.545,
     "pollutant": "O3",
-    "aqi": 30,
+    "aqi": 22,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-18 19:00 local"
+    "observed": "2026-12-19 4:00 local"
    }
   ],
   "forecasts": [
@@ -73,11 +73,11 @@
     "side": "forest",
     "region": "cuva",
     "source": "open-meteo",
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "pollutant": "PM2.5",
-    "aqi": 59,
-    "category": "Moderate",
-    "level": 2,
+    "aqi": 35,
+    "category": "Good",
+    "level": 1,
     "actionDay": false,
     "discussion": ""
    },
@@ -88,6 +88,21 @@
     "side": "forest",
     "region": "cuva",
     "source": "open-meteo",
+    "date": "2026-12-20",
+    "pollutant": "PM2.5",
+    "aqi": 50,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Brecksville and Station Road",
+    "state": "OH",
+    "near": "cuva-brecksville",
+    "side": "forest",
+    "region": "cuva",
+    "source": "open-meteo",
     "date": "2026-12-19",
     "pollutant": "PM2.5",
     "aqi": 35,
@@ -103,41 +118,11 @@
     "side": "forest",
     "region": "cuva",
     "source": "open-meteo",
-    "date": "2026-12-18",
+    "date": "2026-12-20",
     "pollutant": "PM2.5",
-    "aqi": 59,
-    "category": "Moderate",
-    "level": 2,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Brecksville and Station Road",
-    "state": "OH",
-    "near": "cuva-brecksville",
-    "side": "forest",
-    "region": "cuva",
-    "source": "open-meteo",
-    "date": "2026-12-19",
-    "pollutant": "PM2.5",
-    "aqi": 35,
+    "aqi": 50,
     "category": "Good",
     "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Virginia Kendall and the Ledges",
-    "state": "OH",
-    "near": "cuva-ledges",
-    "side": "forest",
-    "region": "cuva",
-    "source": "open-meteo",
-    "date": "2026-12-18",
-    "pollutant": "PM2.5",
-    "aqi": 59,
-    "category": "Moderate",
-    "level": 2,
     "actionDay": false,
     "discussion": ""
    },
@@ -157,17 +142,17 @@
     "discussion": ""
    },
    {
-    "area": "Hale Farm and the south end",
+    "area": "Virginia Kendall and the Ledges",
     "state": "OH",
-    "near": "cuva-hale",
+    "near": "cuva-ledges",
     "side": "forest",
     "region": "cuva",
     "source": "open-meteo",
-    "date": "2026-12-18",
+    "date": "2026-12-20",
     "pollutant": "PM2.5",
-    "aqi": 59,
-    "category": "Moderate",
-    "level": 2,
+    "aqi": 50,
+    "category": "Good",
+    "level": 1,
     "actionDay": false,
     "discussion": ""
    },
@@ -181,6 +166,21 @@
     "date": "2026-12-19",
     "pollutant": "PM2.5",
     "aqi": 35,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Hale Farm and the south end",
+    "state": "OH",
+    "near": "cuva-hale",
+    "side": "forest",
+    "region": "cuva",
+    "source": "open-meteo",
+    "date": "2026-12-20",
+    "pollutant": "PM2.5",
+    "aqi": 50,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -189,7 +189,7 @@
   ]
  },
  "birds": {
-  "status": "ok",
+  "status": "stale",
   "list": [
    {
     "code": "brant",
@@ -1079,6 +1079,7 @@
     "notable": false,
     "near": "Virginia Kendall and the Ledges"
    }
-  ]
+  ],
+  "staleSince": "2026-12-19T09:25:22Z"
  }
 }

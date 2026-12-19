@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-19T00:40:29Z",
+ "fetchedAt": "2026-12-19T09:25:22Z",
  "region": "cany",
  "air": {
   "status": "ok",
@@ -14,10 +14,10 @@
     "lat": 38.4586,
     "lon": -109.8192,
     "pollutant": "PM2.5",
-    "aqi": 28,
+    "aqi": 29,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-18 17:00 local"
+    "observed": "2026-12-19 2:00 local"
    },
    {
     "area": "The Needles",
@@ -29,10 +29,10 @@
     "lat": 38.1698,
     "lon": -109.7597,
     "pollutant": "O3",
-    "aqi": 41,
+    "aqi": 32,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-18 17:00 local"
+    "observed": "2026-12-19 2:00 local"
    },
    {
     "area": "The Maze",
@@ -44,28 +44,13 @@
     "lat": 38.35,
     "lon": -110.2,
     "pollutant": "PM2.5",
-    "aqi": 28,
-    "category": "Good",
-    "level": 1,
-    "observed": "2026-12-18 17:00 local"
-   }
-  ],
-  "forecasts": [
-   {
-    "area": "Island in the Sky (Grand View Point)",
-    "state": "UT",
-    "near": "cany-island-in-the-sky",
-    "side": "forest",
-    "region": "cany",
-    "source": "open-meteo",
-    "date": "2026-12-18",
-    "pollutant": "PM2.5",
     "aqi": 29,
     "category": "Good",
     "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
+    "observed": "2026-12-19 2:00 local"
+   }
+  ],
+  "forecasts": [
    {
     "area": "Island in the Sky (Grand View Point)",
     "state": "UT",
@@ -82,15 +67,15 @@
     "discussion": ""
    },
    {
-    "area": "The Needles",
+    "area": "Island in the Sky (Grand View Point)",
     "state": "UT",
-    "near": "cany-needles",
+    "near": "cany-island-in-the-sky",
     "side": "forest",
     "region": "cany",
     "source": "open-meteo",
-    "date": "2026-12-18",
-    "pollutant": "O3",
-    "aqi": 41,
+    "date": "2026-12-20",
+    "pollutant": "PM2.5",
+    "aqi": 29,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -112,15 +97,15 @@
     "discussion": ""
    },
    {
-    "area": "The Maze",
+    "area": "The Needles",
     "state": "UT",
-    "near": "cany-maze",
+    "near": "cany-needles",
     "side": "forest",
     "region": "cany",
     "source": "open-meteo",
-    "date": "2026-12-18",
-    "pollutant": "PM2.5",
-    "aqi": 29,
+    "date": "2026-12-20",
+    "pollutant": "O3",
+    "aqi": 37,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -140,11 +125,26 @@
     "level": 1,
     "actionDay": false,
     "discussion": ""
+   },
+   {
+    "area": "The Maze",
+    "state": "UT",
+    "near": "cany-maze",
+    "side": "forest",
+    "region": "cany",
+    "source": "open-meteo",
+    "date": "2026-12-20",
+    "pollutant": "PM2.5",
+    "aqi": 29,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
    }
   ]
  },
  "birds": {
-  "status": "ok",
+  "status": "stale",
   "list": [
    {
     "code": "bkbmag1",
@@ -314,6 +314,7 @@
     "notable": false,
     "near": "The Needles"
    }
-  ]
+  ],
+  "staleSince": "2026-12-19T09:25:22Z"
  }
 }
