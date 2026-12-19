@@ -1,8 +1,8 @@
 {
- "fetchedAt": "2026-12-19T09:25:22Z",
+ "fetchedAt": "2026-12-19T17:11:00Z",
  "region": "grba",
  "air": {
-  "status": "ok",
+  "status": "stale",
   "observations": [
    {
     "area": "Wheeler Peak",
@@ -141,10 +141,11 @@
     "actionDay": false,
     "discussion": ""
    }
-  ]
+  ],
+  "staleSince": "2026-12-19T17:11:00Z"
  },
  "birds": {
-  "status": "stale",
+  "status": "ok",
   "list": [
    {
     "code": "amwpel",
@@ -155,6 +156,18 @@
     "place": "Hidden Canyon Ranch Bed & Breakfast",
     "lat": 38.876,
     "lon": -114.117,
+    "notable": true,
+    "near": "Wheeler Peak"
+   },
+   {
+    "code": "bohwax",
+    "name": "Bohemian Waxwing",
+    "sci": "Bombycilla garrulus",
+    "count": 1,
+    "seen": "2026-12-18 10:59",
+    "place": "Great Basin NP--Lower Lehman Creek Campground",
+    "lat": 39.017,
+    "lon": -114.238,
     "notable": true,
     "near": "Wheeler Peak"
    },
@@ -363,6 +376,18 @@
     "near": "Lehman Caves Visitor Center"
    },
    {
+    "code": "mouchi",
+    "name": "Mountain Chickadee",
+    "sci": "Poecile gambeli",
+    "count": 1,
+    "seen": "2026-12-18 10:59",
+    "place": "Great Basin NP--Lower Lehman Creek Campground",
+    "lat": 39.017,
+    "lon": -114.238,
+    "notable": false,
+    "near": "Wheeler Peak"
+   },
+   {
     "code": "norhar2",
     "name": "Northern Harrier",
     "sci": "Circus hudsonius",
@@ -459,6 +484,18 @@
     "near": "Wheeler Peak"
    },
    {
+    "code": "towsol",
+    "name": "Townsend's Solitaire",
+    "sci": "Myadestes townsendi",
+    "count": 2,
+    "seen": "2026-12-18 10:59",
+    "place": "Great Basin NP--Lower Lehman Creek Campground",
+    "lat": 39.017,
+    "lon": -114.238,
+    "notable": false,
+    "near": "Wheeler Peak"
+   },
+   {
     "code": "tunswa",
     "name": "Tundra Swan",
     "sci": "Cygnus columbianus",
@@ -494,7 +531,6 @@
     "notable": false,
     "near": "Wheeler Peak"
    }
-  ],
-  "staleSince": "2026-12-19T09:25:22Z"
+  ]
  }
 }
