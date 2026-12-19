@@ -1,8 +1,8 @@
 {
- "fetchedAt": "2026-12-19T17:11:00Z",
+ "fetchedAt": "2026-12-19T21:28:29Z",
  "region": "havo",
  "air": {
-  "status": "stale",
+  "status": "ok",
   "observations": [
    {
     "area": "Kīlauea Visitor Center",
@@ -13,11 +13,11 @@
     "source": "open-meteo",
     "lat": 19.4295,
     "lon": -155.2575,
-    "pollutant": "O3",
-    "aqi": 31,
+    "pollutant": "PM2.5",
+    "aqi": 34,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-18 23:00 local"
+    "observed": "2026-12-19 11:00 local"
    },
    {
     "area": "End of Chain of Craters Road",
@@ -29,10 +29,10 @@
     "lat": 19.2944,
     "lon": -155.0868,
     "pollutant": "PM2.5",
-    "aqi": 44,
-    "category": "Good",
-    "level": 1,
-    "observed": "2026-12-18 23:00 local"
+    "aqi": 51,
+    "category": "Moderate",
+    "level": 2,
+    "observed": "2026-12-19 11:00 local"
    },
    {
     "area": "Mauna Loa Road",
@@ -43,11 +43,11 @@
     "source": "open-meteo",
     "lat": 19.4934,
     "lon": -155.3843,
-    "pollutant": "O3",
-    "aqi": 31,
+    "pollutant": "PM2.5",
+    "aqi": 34,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-18 23:00 local"
+    "observed": "2026-12-19 11:00 local"
    },
    {
     "area": "Kahuku",
@@ -59,10 +59,10 @@
     "lat": 19.13,
     "lon": -155.68,
     "pollutant": "PM2.5",
-    "aqi": 33,
+    "aqi": 38,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-18 23:00 local"
+    "observed": "2026-12-19 11:00 local"
    }
   ],
   "forecasts": [
@@ -73,8 +73,8 @@
     "side": "forest",
     "region": "havo",
     "source": "open-meteo",
-    "date": "2026-12-18",
-    "pollutant": "O3",
+    "date": "2026-12-19",
+    "pollutant": "PM2.5",
     "aqi": 35,
     "category": "Good",
     "level": 1,
@@ -88,24 +88,9 @@
     "side": "forest",
     "region": "havo",
     "source": "open-meteo",
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "pollutant": "O3",
-    "aqi": 36,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "End of Chain of Craters Road",
-    "state": "HI",
-    "near": "havo-coast",
-    "side": "forest",
-    "region": "havo",
-    "source": "open-meteo",
-    "date": "2026-12-18",
-    "pollutant": "PM2.5",
-    "aqi": 44,
+    "aqi": 34,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -127,15 +112,15 @@
     "discussion": ""
    },
    {
-    "area": "Mauna Loa Road",
+    "area": "End of Chain of Craters Road",
     "state": "HI",
-    "near": "havo-mauna-loa-road",
+    "near": "havo-coast",
     "side": "forest",
     "region": "havo",
     "source": "open-meteo",
-    "date": "2026-12-18",
-    "pollutant": "O3",
-    "aqi": 35,
+    "date": "2026-12-20",
+    "pollutant": "PM2.5",
+    "aqi": 47,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -149,23 +134,23 @@
     "region": "havo",
     "source": "open-meteo",
     "date": "2026-12-19",
-    "pollutant": "O3",
-    "aqi": 36,
+    "pollutant": "PM2.5",
+    "aqi": 35,
     "category": "Good",
     "level": 1,
     "actionDay": false,
     "discussion": ""
    },
    {
-    "area": "Kahuku",
+    "area": "Mauna Loa Road",
     "state": "HI",
-    "near": "havo-kahuku",
+    "near": "havo-mauna-loa-road",
     "side": "forest",
     "region": "havo",
     "source": "open-meteo",
-    "date": "2026-12-18",
+    "date": "2026-12-20",
     "pollutant": "O3",
-    "aqi": 36,
+    "aqi": 34,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -180,17 +165,31 @@
     "source": "open-meteo",
     "date": "2026-12-19",
     "pollutant": "PM2.5",
-    "aqi": 40,
+    "aqi": 38,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Kahuku",
+    "state": "HI",
+    "near": "havo-kahuku",
+    "side": "forest",
+    "region": "havo",
+    "source": "open-meteo",
+    "date": "2026-12-20",
+    "pollutant": "O3",
+    "aqi": 36,
     "category": "Good",
     "level": 1,
     "actionDay": false,
     "discussion": ""
    }
-  ],
-  "staleSince": "2026-12-19T17:11:00Z"
+  ]
  },
  "birds": {
-  "status": "ok",
+  "status": "stale",
   "list": [
    {
     "code": "perfal",
@@ -504,6 +503,7 @@
     "notable": false,
     "near": "Kīlauea Visitor Center"
    }
-  ]
+  ],
+  "staleSince": "2026-12-19T21:28:29Z"
  }
 }
