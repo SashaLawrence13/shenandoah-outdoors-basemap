@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-20T05:17:16Z",
+ "fetchedAt": "2026-12-20T19:24:24Z",
  "region": "indu",
  "air": {
   "status": "ok",
@@ -14,10 +14,10 @@
     "lat": 41.6475,
     "lon": -87.0519,
     "pollutant": "PM2.5",
-    "aqi": 55,
+    "aqi": 54,
     "category": "Moderate",
     "level": 2,
-    "observed": "2026-12-19 23:00 local"
+    "observed": "2026-12-20 13:00 local"
    },
    {
     "area": "West Beach",
@@ -29,10 +29,10 @@
     "lat": 41.62,
     "lon": -87.21,
     "pollutant": "PM2.5",
-    "aqi": 55,
+    "aqi": 54,
     "category": "Moderate",
     "level": 2,
-    "observed": "2026-12-19 23:00 local"
+    "observed": "2026-12-20 13:00 local"
    },
    {
     "area": "Mount Baldy",
@@ -47,7 +47,7 @@
     "aqi": 53,
     "category": "Moderate",
     "level": 2,
-    "observed": "2026-12-19 23:00 local"
+    "observed": "2026-12-20 13:00 local"
    }
   ],
   "forecasts": [
@@ -58,9 +58,9 @@
     "side": "forest",
     "region": "indu",
     "source": "open-meteo",
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "pollutant": "PM2.5",
-    "aqi": 55,
+    "aqi": 56,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -73,9 +73,9 @@
     "side": "forest",
     "region": "indu",
     "source": "open-meteo",
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "pollutant": "PM2.5",
-    "aqi": 58,
+    "aqi": 68,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -88,7 +88,37 @@
     "side": "forest",
     "region": "indu",
     "source": "open-meteo",
-    "date": "2026-12-19",
+    "date": "2026-12-20",
+    "pollutant": "PM2.5",
+    "aqi": 56,
+    "category": "Moderate",
+    "level": 2,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "West Beach",
+    "state": "IN",
+    "near": "indu-west-beach",
+    "side": "forest",
+    "region": "indu",
+    "source": "open-meteo",
+    "date": "2026-12-21",
+    "pollutant": "PM2.5",
+    "aqi": 68,
+    "category": "Moderate",
+    "level": 2,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Mount Baldy",
+    "state": "IN",
+    "near": "indu-mount-baldy",
+    "side": "forest",
+    "region": "indu",
+    "source": "open-meteo",
+    "date": "2026-12-20",
     "pollutant": "PM2.5",
     "aqi": 55,
     "category": "Moderate",
@@ -97,45 +127,15 @@
     "discussion": ""
    },
    {
-    "area": "West Beach",
-    "state": "IN",
-    "near": "indu-west-beach",
-    "side": "forest",
-    "region": "indu",
-    "source": "open-meteo",
-    "date": "2026-12-20",
-    "pollutant": "PM2.5",
-    "aqi": 58,
-    "category": "Moderate",
-    "level": 2,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
     "area": "Mount Baldy",
     "state": "IN",
     "near": "indu-mount-baldy",
     "side": "forest",
     "region": "indu",
     "source": "open-meteo",
-    "date": "2026-12-19",
+    "date": "2026-12-21",
     "pollutant": "PM2.5",
-    "aqi": 53,
-    "category": "Moderate",
-    "level": 2,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Mount Baldy",
-    "state": "IN",
-    "near": "indu-mount-baldy",
-    "side": "forest",
-    "region": "indu",
-    "source": "open-meteo",
-    "date": "2026-12-20",
-    "pollutant": "PM2.5",
-    "aqi": 57,
+    "aqi": 63,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -144,7 +144,7 @@
   ]
  },
  "birds": {
-  "status": "stale",
+  "status": "ok",
   "list": [
    {
     "code": "ruckin",
@@ -162,13 +162,13 @@
     "code": "ambduc",
     "name": "American Black Duck",
     "sci": "Anas rubripes",
-    "count": 1,
-    "seen": "2026-12-13 14:20",
-    "place": "Highland Rookery (Cline Ave. Marsh)",
-    "lat": 41.563,
-    "lon": -87.438,
+    "count": 4,
+    "seen": "2026-12-20 06:46",
+    "place": "Indiana Dunes NP--Cowles Bog",
+    "lat": 41.641,
+    "lon": -87.092,
     "notable": false,
-    "near": "West Beach"
+    "near": "Dunes Visitor Center and Kemil Beach"
    },
    {
     "code": "y00475",
@@ -183,14 +183,26 @@
     "near": "Dunes Visitor Center and Kemil Beach"
    },
    {
+    "code": "amecro",
+    "name": "American Crow",
+    "sci": "Corvus brachyrhynchos",
+    "count": 4,
+    "seen": "2026-12-20 10:41",
+    "place": "New Buffalo beach and marina",
+    "lat": 41.801,
+    "lon": -86.749,
+    "notable": false,
+    "near": "Mount Baldy"
+   },
+   {
     "code": "amhgul1",
     "name": "American Herring Gull",
     "sci": "Larus smithsonianus",
-    "count": 10,
-    "seen": "2026-12-19 10:40",
-    "place": "Beverly Shores--Lakefront",
-    "lat": 41.687,
-    "lon": -86.995,
+    "count": 12,
+    "seen": "2026-12-19 14:17",
+    "place": "Port of Indiana",
+    "lat": 41.644,
+    "lon": -87.152,
     "notable": false,
     "near": "Dunes Visitor Center and Kemil Beach"
    },
@@ -198,11 +210,35 @@
     "code": "amekes",
     "name": "American Kestrel",
     "sci": "Falco sparverius",
-    "count": 1,
-    "seen": "2026-12-19 08:27",
-    "place": "Indiana Dunes NP--Great Marsh Trail",
-    "lat": 41.678,
-    "lon": -86.986,
+    "count": 2,
+    "seen": "2026-12-19 12:52",
+    "place": "Reynold's Creek Gamebird Habitat Area",
+    "lat": 41.647,
+    "lon": -86.949,
+    "notable": false,
+    "near": "Dunes Visitor Center and Kemil Beach"
+   },
+   {
+    "code": "amerob",
+    "name": "American Robin",
+    "sci": "Turdus migratorius",
+    "count": 6,
+    "seen": "2026-12-20 06:46",
+    "place": "Indiana Dunes NP--Cowles Bog",
+    "lat": 41.641,
+    "lon": -87.092,
+    "notable": false,
+    "near": "Dunes Visitor Center and Kemil Beach"
+   },
+   {
+    "code": "amtspa",
+    "name": "American Tree Sparrow",
+    "sci": "Spizelloides arborea",
+    "count": 9,
+    "seen": "2026-12-20 06:46",
+    "place": "Indiana Dunes NP--Cowles Bog",
+    "lat": 41.641,
+    "lon": -87.092,
     "notable": false,
     "near": "Dunes Visitor Center and Kemil Beach"
    },
@@ -210,13 +246,13 @@
     "code": "amewig",
     "name": "American Wigeon",
     "sci": "Mareca americana",
-    "count": 2,
-    "seen": "2026-12-13 14:20",
-    "place": "Highland Rookery (Cline Ave. Marsh)",
-    "lat": 41.563,
-    "lon": -87.438,
+    "count": 6,
+    "seen": "2026-12-19 06:30",
+    "place": "Michigan City Harbor",
+    "lat": 41.727,
+    "lon": -86.905,
     "notable": false,
-    "near": "West Beach"
+    "near": "Dunes Visitor Center and Kemil Beach"
    },
    {
     "code": "baleag",
@@ -231,40 +267,28 @@
     "near": "Dunes Visitor Center and Kemil Beach"
    },
    {
-    "code": "belkin1",
-    "name": "Belted Kingfisher",
-    "sci": "Megaceryle alcyon",
-    "count": 1,
-    "seen": "2026-12-13 14:20",
-    "place": "Highland Rookery (Cline Ave. Marsh)",
-    "lat": 41.563,
-    "lon": -87.438,
-    "notable": false,
-    "near": "West Beach"
-   },
-   {
     "code": "blksco2",
     "name": "Black Scoter",
     "sci": "Melanitta americana",
     "count": 2,
-    "seen": "2026-12-13 14:04",
-    "place": "BP Warm Water Outlet",
-    "lat": 41.675,
-    "lon": -87.475,
+    "seen": "2026-12-19 06:30",
+    "place": "Michigan City Harbor",
+    "lat": 41.727,
+    "lon": -86.905,
     "notable": false,
-    "near": "West Beach"
+    "near": "Dunes Visitor Center and Kemil Beach"
    },
    {
     "code": "buffle",
     "name": "Bufflehead",
     "sci": "Bucephala albeola",
-    "count": 3,
-    "seen": "2026-12-16 08:10",
-    "place": "Whiting Park",
-    "lat": 41.682,
-    "lon": -87.487,
+    "count": 7,
+    "seen": "2026-12-19 06:30",
+    "place": "Michigan City Harbor",
+    "lat": 41.727,
+    "lon": -86.905,
     "notable": false,
-    "near": "West Beach"
+    "near": "Dunes Visitor Center and Kemil Beach"
    },
    {
     "code": "cacgoo1",
@@ -282,23 +306,23 @@
     "code": "cangoo",
     "name": "Canada Goose",
     "sci": "Branta canadensis",
-    "count": 950,
-    "seen": "2026-12-19 07:00",
-    "place": "Hitchcock Pond",
-    "lat": 41.675,
-    "lon": -86.918,
+    "count": 10,
+    "seen": "2026-12-20 10:41",
+    "place": "New Buffalo beach and marina",
+    "lat": 41.801,
+    "lon": -86.749,
     "notable": false,
-    "near": "Dunes Visitor Center and Kemil Beach"
+    "near": "Mount Baldy"
    },
    {
     "code": "cedwax",
     "name": "Cedar Waxwing",
     "sci": "Bombycilla cedrorum",
-    "count": 18,
-    "seen": "2026-12-17 06:48",
-    "place": "Indiana Dunes NP--Cowles Bog",
-    "lat": 41.641,
-    "lon": -87.092,
+    "count": 6,
+    "seen": "2026-12-19 14:55",
+    "place": "Indiana Dunes NP--Furnessville, Glenwood Dunes Trail",
+    "lat": 41.651,
+    "lon": -87.027,
     "notable": false,
     "near": "Dunes Visitor Center and Kemil Beach"
    },
@@ -331,12 +355,24 @@
     "name": "Cooper's Hawk",
     "sci": "Astur cooperii",
     "count": 1,
-    "seen": "2026-12-13 06:33",
+    "seen": "2026-12-20 06:46",
     "place": "Indiana Dunes NP--Cowles Bog",
     "lat": 41.641,
     "lon": -87.092,
     "notable": false,
     "near": "Dunes Visitor Center and Kemil Beach"
+   },
+   {
+    "code": "doccor",
+    "name": "Double-crested Cormorant",
+    "sci": "Nannopterum auritum",
+    "count": 1,
+    "seen": "2026-12-19 13:49",
+    "place": "New Buffalo beach and marina",
+    "lat": 41.801,
+    "lon": -86.749,
+    "notable": false,
+    "near": "Mount Baldy"
    },
    {
     "code": "easowl1",
@@ -375,30 +411,6 @@
     "near": "Dunes Visitor Center and Kemil Beach"
    },
    {
-    "code": "grbher3",
-    "name": "Great Blue Heron",
-    "sci": "Ardea herodias",
-    "count": 1,
-    "seen": "2026-12-18 10:52",
-    "place": "Roxana Marsh and Neighborhood",
-    "lat": 41.616,
-    "lon": -87.49,
-    "notable": false,
-    "near": "West Beach"
-   },
-   {
-    "code": "gresca",
-    "name": "Greater Scaup",
-    "sci": "Aythya marila",
-    "count": 14,
-    "seen": "2026-12-13 14:25",
-    "place": "Whihala Beach Co. Park",
-    "lat": 41.684,
-    "lon": -87.492,
-    "notable": false,
-    "near": "West Beach"
-   },
-   {
     "code": "gnwtea",
     "name": "Green-winged Teal",
     "sci": "Anas crecca",
@@ -411,16 +423,28 @@
     "near": "West Beach"
    },
    {
+    "code": "haiwoo",
+    "name": "Hairy Woodpecker",
+    "sci": "Leuconotopicus villosus",
+    "count": 2,
+    "seen": "2026-12-20 06:46",
+    "place": "Indiana Dunes NP--Cowles Bog",
+    "lat": 41.641,
+    "lon": -87.092,
+    "notable": false,
+    "near": "Dunes Visitor Center and Kemil Beach"
+   },
+   {
     "code": "hoomer",
     "name": "Hooded Merganser",
     "sci": "Lophodytes cucullatus",
-    "count": 12,
-    "seen": "2026-12-18 11:29",
-    "place": "George Lake, Hammond",
-    "lat": 41.668,
-    "lon": -87.499,
+    "count": 3,
+    "seen": "2026-12-19 06:30",
+    "place": "Michigan City Harbor",
+    "lat": 41.727,
+    "lon": -86.905,
     "notable": false,
-    "near": "West Beach"
+    "near": "Dunes Visitor Center and Kemil Beach"
    },
    {
     "code": "horgre",
@@ -435,6 +459,18 @@
     "near": "Dunes Visitor Center and Kemil Beach"
    },
    {
+    "code": "houspa",
+    "name": "House Sparrow",
+    "sci": "Passer domesticus",
+    "count": 1,
+    "seen": "2026-12-19 11:50",
+    "place": "Brincka-Cross Gardens",
+    "lat": 41.659,
+    "lon": -86.985,
+    "notable": false,
+    "near": "Mount Baldy"
+   },
+   {
     "code": "y00478",
     "name": "Iceland Gull",
     "sci": "Larus glaucoides",
@@ -447,40 +483,40 @@
     "near": "Dunes Visitor Center and Kemil Beach"
    },
    {
-    "code": "killde",
-    "name": "Killdeer",
-    "sci": "Charadrius vociferus",
-    "count": 1,
-    "seen": "2026-12-16 11:30",
-    "place": "Grant St. Marsh",
-    "lat": 41.564,
-    "lon": -87.366,
+    "code": "laplon",
+    "name": "Lapland Longspur",
+    "sci": "Calcarius lapponicus",
+    "count": 2,
+    "seen": "2026-12-19 06:30",
+    "place": "Michigan City Harbor",
+    "lat": 41.727,
+    "lon": -86.905,
     "notable": false,
-    "near": "West Beach"
+    "near": "Dunes Visitor Center and Kemil Beach"
    },
    {
     "code": "lbbgul",
     "name": "Lesser Black-backed Gull",
     "sci": "Larus fuscus",
-    "count": 1,
-    "seen": "2026-12-13 07:50",
-    "place": "New Buffalo beach and marina",
-    "lat": 41.801,
-    "lon": -86.749,
+    "count": 2,
+    "seen": "2026-12-19 06:30",
+    "place": "Michigan City Harbor",
+    "lat": 41.727,
+    "lon": -86.905,
     "notable": false,
-    "near": "Mount Baldy"
+    "near": "Dunes Visitor Center and Kemil Beach"
    },
    {
     "code": "mallar3",
     "name": "Mallard",
     "sci": "Anas platyrhynchos",
-    "count": 10,
-    "seen": "2026-12-19 10:40",
-    "place": "Beverly Shores--Lakefront",
-    "lat": 41.687,
-    "lon": -86.995,
+    "count": 2,
+    "seen": "2026-12-20 10:41",
+    "place": "New Buffalo beach and marina",
+    "lat": 41.801,
+    "lon": -86.749,
     "notable": false,
-    "near": "Dunes Visitor Center and Kemil Beach"
+    "near": "Mount Baldy"
    },
    {
     "code": "merlin",
@@ -507,14 +543,50 @@
     "near": "Dunes Visitor Center and Kemil Beach"
    },
    {
+    "code": "norcar",
+    "name": "Northern Cardinal",
+    "sci": "Cardinalis cardinalis",
+    "count": 1,
+    "seen": "2026-12-19 15:00",
+    "place": "Hoosier Prairie State Nature Preserve",
+    "lat": 41.522,
+    "lon": -87.458,
+    "notable": false,
+    "near": "West Beach"
+   },
+   {
     "code": "norfli",
     "name": "Northern Flicker",
     "sci": "Colaptes auratus",
-    "count": 3,
-    "seen": "2026-12-19 08:27",
-    "place": "Indiana Dunes NP--Great Marsh Trail",
-    "lat": 41.678,
-    "lon": -86.986,
+    "count": 1,
+    "seen": "2026-12-19 12:17",
+    "place": "Lake Shore Co. Rd.--Pines to Beverly Shores",
+    "lat": 41.686,
+    "lon": -86.97,
+    "notable": false,
+    "near": "Dunes Visitor Center and Kemil Beach"
+   },
+   {
+    "code": "norhar2",
+    "name": "Northern Harrier",
+    "sci": "Circus hudsonius",
+    "count": 1,
+    "seen": "2026-12-19 12:52",
+    "place": "Reynold's Creek Gamebird Habitat Area",
+    "lat": 41.647,
+    "lon": -86.949,
+    "notable": false,
+    "near": "Dunes Visitor Center and Kemil Beach"
+   },
+   {
+    "code": "normoc",
+    "name": "Northern Mockingbird",
+    "sci": "Mimus polyglottos",
+    "count": 1,
+    "seen": "2026-12-19 14:17",
+    "place": "Port of Indiana",
+    "lat": 41.644,
+    "lon": -87.152,
     "notable": false,
     "near": "Dunes Visitor Center and Kemil Beach"
    },
@@ -522,25 +594,13 @@
     "code": "norpin",
     "name": "Northern Pintail",
     "sci": "Anas acuta",
-    "count": 1,
-    "seen": "2026-12-13 14:20",
-    "place": "Highland Rookery (Cline Ave. Marsh)",
-    "lat": 41.563,
-    "lon": -87.438,
+    "count": 19,
+    "seen": "2026-12-19 06:30",
+    "place": "Michigan City Harbor",
+    "lat": 41.727,
+    "lon": -86.905,
     "notable": false,
-    "near": "West Beach"
-   },
-   {
-    "code": "norsho",
-    "name": "Northern Shoveler",
-    "sci": "Spatula clypeata",
-    "count": 2,
-    "seen": "2026-12-13 14:20",
-    "place": "Highland Rookery (Cline Ave. Marsh)",
-    "lat": 41.563,
-    "lon": -87.438,
-    "notable": false,
-    "near": "West Beach"
+    "near": "Dunes Visitor Center and Kemil Beach"
    },
    {
     "code": "norshr4",
@@ -555,16 +615,28 @@
     "near": "Dunes Visitor Center and Kemil Beach"
    },
    {
+    "code": "perfal",
+    "name": "Peregrine Falcon",
+    "sci": "Falco peregrinus",
+    "count": 2,
+    "seen": "2026-12-19 06:30",
+    "place": "Michigan City Harbor",
+    "lat": 41.727,
+    "lon": -86.905,
+    "notable": false,
+    "near": "Dunes Visitor Center and Kemil Beach"
+   },
+   {
     "code": "pibgre",
     "name": "Pied-billed Grebe",
     "sci": "Podilymbus podiceps",
     "count": 1,
-    "seen": "2026-12-13 15:05",
-    "place": "George Lake, Hammond",
-    "lat": 41.668,
-    "lon": -87.499,
+    "seen": "2026-12-19 06:30",
+    "place": "Michigan City Harbor",
+    "lat": 41.727,
+    "lon": -86.905,
     "notable": false,
-    "near": "West Beach"
+    "near": "Dunes Visitor Center and Kemil Beach"
    },
    {
     "code": "pilwoo",
@@ -579,14 +651,62 @@
     "near": "Dunes Visitor Center and Kemil Beach"
    },
    {
+    "code": "rebmer",
+    "name": "Red-breasted Merganser",
+    "sci": "Mergus serrator",
+    "count": 17,
+    "seen": "2026-12-20 10:41",
+    "place": "New Buffalo beach and marina",
+    "lat": 41.801,
+    "lon": -86.749,
+    "notable": false,
+    "near": "Mount Baldy"
+   },
+   {
+    "code": "rebnut",
+    "name": "Red-breasted Nuthatch",
+    "sci": "Sitta canadensis",
+    "count": 1,
+    "seen": "2026-12-19 11:50",
+    "place": "Brincka-Cross Gardens",
+    "lat": 41.659,
+    "lon": -86.985,
+    "notable": false,
+    "near": "Dunes Visitor Center and Kemil Beach"
+   },
+   {
     "code": "rehwoo",
     "name": "Red-headed Woodpecker",
     "sci": "Melanerpes erythrocephalus",
+    "count": 3,
+    "seen": "2026-12-20 06:46",
+    "place": "Indiana Dunes NP--Cowles Bog",
+    "lat": 41.641,
+    "lon": -87.092,
+    "notable": false,
+    "near": "Dunes Visitor Center and Kemil Beach"
+   },
+   {
+    "code": "reshaw",
+    "name": "Red-shouldered Hawk",
+    "sci": "Buteo lineatus",
+    "count": 2,
+    "seen": "2026-12-20 10:29",
+    "place": "Barker Woods Nature Preserve (SHLT)",
+    "lat": 41.688,
+    "lon": -86.884,
+    "notable": false,
+    "near": "Dunes Visitor Center and Kemil Beach"
+   },
+   {
+    "code": "rethaw",
+    "name": "Red-tailed Hawk",
+    "sci": "Buteo jamaicensis",
     "count": 1,
-    "seen": "2026-12-19 10:57",
-    "place": "Indiana Dunes NP--Central Ave. Beach",
-    "lat": 41.703,
-    "lon": -86.951,
+    "seen": "2026-12-20 06:46",
+    "place": "Indiana Dunes NP--Cowles Bog",
+    "lat": 41.641,
+    "lon": -87.092,
     "notable": false,
     "near": "Dunes Visitor Center and Kemil Beach"
    },
@@ -603,38 +723,62 @@
     "near": "Dunes Visitor Center and Kemil Beach"
    },
    {
+    "code": "redhea",
+    "name": "Redhead",
+    "sci": "Aythya americana",
+    "count": 31,
+    "seen": "2026-12-19 06:30",
+    "place": "Michigan City Harbor",
+    "lat": 41.727,
+    "lon": -86.905,
+    "notable": false,
+    "near": "Dunes Visitor Center and Kemil Beach"
+   },
+   {
     "code": "ribgul",
     "name": "Ring-billed Gull",
     "sci": "Larus delawarensis",
-    "count": 55,
-    "seen": "2026-12-19 10:40",
-    "place": "Beverly Shores--Lakefront",
-    "lat": 41.687,
-    "lon": -86.995,
+    "count": 31,
+    "seen": "2026-12-20 10:41",
+    "place": "New Buffalo beach and marina",
+    "lat": 41.801,
+    "lon": -86.749,
     "notable": false,
-    "near": "Dunes Visitor Center and Kemil Beach"
+    "near": "Mount Baldy"
    },
    {
     "code": "rinduc",
     "name": "Ring-necked Duck",
     "sci": "Aythya collaris",
-    "count": 12,
-    "seen": "2026-12-13 15:05",
-    "place": "George Lake, Hammond",
-    "lat": 41.668,
-    "lon": -87.499,
+    "count": 3,
+    "seen": "2026-12-19 06:30",
+    "place": "Michigan City Harbor",
+    "lat": 41.727,
+    "lon": -86.905,
     "notable": false,
-    "near": "West Beach"
+    "near": "Dunes Visitor Center and Kemil Beach"
    },
    {
     "code": "rocpig",
     "name": "Rock Pigeon",
     "sci": "Columba livia",
-    "count": 10,
-    "seen": "2026-12-19 08:54",
-    "place": "Optimist Lake, Indiana Welcome Center",
-    "lat": 41.57,
-    "lon": -87.464,
+    "count": 30,
+    "seen": "2026-12-19 14:17",
+    "place": "Port of Indiana",
+    "lat": 41.644,
+    "lon": -87.152,
+    "notable": false,
+    "near": "Mount Baldy"
+   },
+   {
+    "code": "rolhaw",
+    "name": "Rough-legged Hawk",
+    "sci": "Buteo lagopus",
+    "count": 1,
+    "seen": "2026-12-19 12:52",
+    "place": "Reynold's Creek Gamebird Habitat Area",
+    "lat": 41.647,
+    "lon": -86.949,
     "notable": false,
     "near": "West Beach"
    },
@@ -651,16 +795,28 @@
     "near": "West Beach"
    },
    {
+    "code": "sancra",
+    "name": "Sandhill Crane",
+    "sci": "Antigone canadensis",
+    "count": 2,
+    "seen": "2026-12-20 06:46",
+    "place": "Indiana Dunes NP--Cowles Bog",
+    "lat": 41.641,
+    "lon": -87.092,
+    "notable": false,
+    "near": "Dunes Visitor Center and Kemil Beach"
+   },
+   {
     "code": "snobun",
     "name": "Snow Bunting",
     "sci": "Plectrophenax nivalis",
-    "count": 4,
-    "seen": "2026-12-14 08:26",
-    "place": "New Buffalo beach and marina",
-    "lat": 41.801,
-    "lon": -86.749,
+    "count": 1,
+    "seen": "2026-12-19 10:07",
+    "place": "Indiana Dunes SP--Picnic Area",
+    "lat": 41.657,
+    "lon": -87.061,
     "notable": false,
-    "near": "Mount Baldy"
+    "near": "Dunes Visitor Center and Kemil Beach"
    },
    {
     "code": "snogoo",
@@ -679,10 +835,10 @@
     "name": "Song Sparrow",
     "sci": "Melospiza melodia",
     "count": 1,
-    "seen": "2026-12-19 08:44",
-    "place": "Westchester Migratory Bird Sanctuary, Chesterton",
-    "lat": 41.6,
-    "lon": -87.068,
+    "seen": "2026-12-20 06:46",
+    "place": "Indiana Dunes NP--Cowles Bog",
+    "lat": 41.641,
+    "lon": -87.092,
     "notable": false,
     "near": "Dunes Visitor Center and Kemil Beach"
    },
@@ -711,6 +867,18 @@
     "near": "West Beach"
    },
    {
+    "code": "tuftit",
+    "name": "Tufted Titmouse",
+    "sci": "Baeolophus bicolor",
+    "count": 1,
+    "seen": "2026-12-19 11:53",
+    "place": "Beverly Shores",
+    "lat": 41.686,
+    "lon": -86.987,
+    "notable": false,
+    "near": "Dunes Visitor Center and Kemil Beach"
+   },
+   {
     "code": "tunswa",
     "name": "Tundra Swan",
     "sci": "Cygnus columbianus",
@@ -735,23 +903,11 @@
     "near": "Dunes Visitor Center and Kemil Beach"
    },
    {
-    "code": "wiltur",
-    "name": "Wild Turkey",
-    "sci": "Meleagris gallopavo",
-    "count": 10,
-    "seen": "2026-12-19 10:09",
-    "place": "Beverly Shores--Beverly Drive Central, Broadway to Lake Shore Co. Rd.",
-    "lat": 41.683,
-    "lon": -86.983,
-    "notable": false,
-    "near": "Dunes Visitor Center and Kemil Beach"
-   },
-   {
-    "code": "wilsni1",
-    "name": "Wilson's Snipe",
-    "sci": "Gallinago delicata",
-    "count": 1,
-    "seen": "2026-12-13 06:33",
+    "code": "whbnut",
+    "name": "White-breasted Nuthatch",
+    "sci": "Sitta carolinensis",
+    "count": 3,
+    "seen": "2026-12-20 06:46",
     "place": "Indiana Dunes NP--Cowles Bog",
     "lat": 41.641,
     "lon": -87.092,
@@ -759,14 +915,50 @@
     "near": "Dunes Visitor Center and Kemil Beach"
    },
    {
+    "code": "whtspa",
+    "name": "White-throated Sparrow",
+    "sci": "Zonotrichia albicollis",
+    "count": 1,
+    "seen": "2026-12-20 06:46",
+    "place": "Indiana Dunes NP--Cowles Bog",
+    "lat": 41.641,
+    "lon": -87.092,
+    "notable": false,
+    "near": "Dunes Visitor Center and Kemil Beach"
+   },
+   {
+    "code": "whwsco2",
+    "name": "White-winged Scoter",
+    "sci": "Melanitta deglandi",
+    "count": 2,
+    "seen": "2026-12-19 06:30",
+    "place": "Michigan City Harbor",
+    "lat": 41.727,
+    "lon": -86.905,
+    "notable": false,
+    "near": "Dunes Visitor Center and Kemil Beach"
+   },
+   {
+    "code": "wiltur",
+    "name": "Wild Turkey",
+    "sci": "Meleagris gallopavo",
+    "count": 15,
+    "seen": "2026-12-19 11:42",
+    "place": "Lake Shore Co. Rd.--Pines to Beverly Shores",
+    "lat": 41.686,
+    "lon": -86.97,
+    "notable": false,
+    "near": "Mount Baldy"
+   },
+   {
     "code": "winwre3",
     "name": "Winter Wren",
     "sci": "Nannus hiemalis",
     "count": 1,
-    "seen": "2026-12-18 08:54",
-    "place": "Indiana Dunes NP--Visitor Center",
-    "lat": 41.634,
-    "lon": -87.054,
+    "seen": "2026-12-19 07:45",
+    "place": "Indiana Dunes NP--Cowles Bog",
+    "lat": 41.641,
+    "lon": -87.092,
     "notable": false,
     "near": "Dunes Visitor Center and Kemil Beach"
    },
@@ -782,7 +974,6 @@
     "notable": false,
     "near": "West Beach"
    }
-  ],
-  "staleSince": "2026-12-20T05:17:16Z"
+  ]
  }
 }
