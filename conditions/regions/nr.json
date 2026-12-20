@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-19T21:28:29Z",
+ "fetchedAt": "2026-12-20T05:17:16Z",
  "region": "nr",
  "air": {
   "status": "ok",
@@ -14,10 +14,10 @@
     "lat": 38.12,
     "lon": -81,
     "pollutant": "O3",
-    "aqi": 28,
+    "aqi": 27,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-19 16:00 local"
+    "observed": "2026-12-20 0:00 local"
    },
    {
     "area": "New River Gorge middle",
@@ -29,10 +29,10 @@
     "lat": 37.9,
     "lon": -80.95,
     "pollutant": "O3",
-    "aqi": 28,
+    "aqi": 27,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-19 16:00 local"
+    "observed": "2026-12-20 0:00 local"
    },
    {
     "area": "New River Gorge south",
@@ -44,10 +44,10 @@
     "lat": 37.62,
     "lon": -81,
     "pollutant": "O3",
-    "aqi": 28,
+    "aqi": 26,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-19 16:00 local"
+    "observed": "2026-12-20 0:00 local"
    }
   ],
   "forecasts": [
@@ -58,9 +58,9 @@
     "side": "forest",
     "region": "nr",
     "source": "open-meteo",
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "pollutant": "O3",
-    "aqi": 29,
+    "aqi": 37,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -73,26 +73,11 @@
     "side": "forest",
     "region": "nr",
     "source": "open-meteo",
-    "date": "2026-12-20",
-    "pollutant": "O3",
-    "aqi": 37,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "New River Gorge middle",
-    "state": "WV",
-    "near": "nr-middle",
-    "side": "forest",
-    "region": "nr",
-    "source": "open-meteo",
-    "date": "2026-12-19",
-    "pollutant": "O3",
-    "aqi": 29,
-    "category": "Good",
-    "level": 1,
+    "date": "2026-12-21",
+    "pollutant": "PM2.5",
+    "aqi": 52,
+    "category": "Moderate",
+    "level": 2,
     "actionDay": false,
     "discussion": ""
    },
@@ -112,17 +97,17 @@
     "discussion": ""
    },
    {
-    "area": "New River Gorge south",
+    "area": "New River Gorge middle",
     "state": "WV",
-    "near": "nr-south",
+    "near": "nr-middle",
     "side": "forest",
     "region": "nr",
     "source": "open-meteo",
-    "date": "2026-12-19",
-    "pollutant": "O3",
-    "aqi": 29,
-    "category": "Good",
-    "level": 1,
+    "date": "2026-12-21",
+    "pollutant": "PM2.5",
+    "aqi": 52,
+    "category": "Moderate",
+    "level": 2,
     "actionDay": false,
     "discussion": ""
    },
@@ -135,9 +120,24 @@
     "source": "open-meteo",
     "date": "2026-12-20",
     "pollutant": "O3",
-    "aqi": 37,
+    "aqi": 36,
     "category": "Good",
     "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "New River Gorge south",
+    "state": "WV",
+    "near": "nr-south",
+    "side": "forest",
+    "region": "nr",
+    "source": "open-meteo",
+    "date": "2026-12-21",
+    "pollutant": "PM2.5",
+    "aqi": 52,
+    "category": "Moderate",
+    "level": 2,
     "actionDay": false,
     "discussion": ""
    }
@@ -219,18 +219,6 @@
     "near": "New River Gorge middle"
    },
    {
-    "code": "carwre",
-    "name": "Carolina Wren",
-    "sci": "Thryothorus ludovicianus",
-    "count": 1,
-    "seen": "2026-12-19 09:44",
-    "place": "Adventures on the Gorge",
-    "lat": 38.086,
-    "lon": -81.08,
-    "notable": false,
-    "near": "New River Gorge north"
-   },
-   {
     "code": "cedwax",
     "name": "Cedar Waxwing",
     "sci": "Bombycilla cedrorum",
@@ -255,14 +243,38 @@
     "near": "New River Gorge middle"
    },
    {
+    "code": "comrav",
+    "name": "Common Raven",
+    "sci": "Corvus corax",
+    "count": 1,
+    "seen": "2026-12-19 15:11",
+    "place": "New River Gorge NP--Bridge Trail",
+    "lat": 38.07,
+    "lon": -81.096,
+    "notable": false,
+    "near": "New River Gorge north"
+   },
+   {
+    "code": "dowwoo",
+    "name": "Downy Woodpecker",
+    "sci": "Dryobates pubescens",
+    "count": 1,
+    "seen": "2026-12-19 13:09",
+    "place": "Thurmond",
+    "lat": 37.957,
+    "lon": -81.079,
+    "notable": false,
+    "near": "New River Gorge north"
+   },
+   {
     "code": "easblu",
     "name": "Eastern Bluebird",
     "sci": "Sialia sialis",
-    "count": 1,
-    "seen": "2026-12-19 12:04",
-    "place": "New River Gorge NP--Burnwood Trail & Campground",
-    "lat": 38.074,
-    "lon": -81.077,
+    "count": 3,
+    "seen": "2026-12-19 13:09",
+    "place": "Thurmond",
+    "lat": 37.957,
+    "lon": -81.079,
     "notable": false,
     "near": "New River Gorge north"
    },
@@ -275,6 +287,18 @@
     "place": "SBR Justice Ridge",
     "lat": 37.926,
     "lon": -81.127,
+    "notable": false,
+    "near": "New River Gorge north"
+   },
+   {
+    "code": "easpho",
+    "name": "Eastern Phoebe",
+    "sci": "Sayornis phoebe",
+    "count": 1,
+    "seen": "2026-12-19 13:09",
+    "place": "Thurmond",
+    "lat": 37.957,
+    "lon": -81.079,
     "notable": false,
     "near": "New River Gorge north"
    },
@@ -306,11 +330,11 @@
     "code": "gockin",
     "name": "Golden-crowned Kinglet",
     "sci": "Regulus satrapa",
-    "count": 1,
-    "seen": "2026-12-19 11:28",
-    "place": "New River Gorge NP--Laing Family Cemetery & Field",
-    "lat": 38.078,
-    "lon": -81.071,
+    "count": 5,
+    "seen": "2026-12-19 15:11",
+    "place": "New River Gorge NP--Bridge Trail",
+    "lat": 38.07,
+    "lon": -81.096,
     "notable": false,
     "near": "New River Gorge north"
    },
@@ -325,6 +349,18 @@
     "lon": -81.195,
     "notable": false,
     "near": "New River Gorge south"
+   },
+   {
+    "code": "haiwoo",
+    "name": "Hairy Woodpecker",
+    "sci": "Leuconotopicus villosus",
+    "count": 1,
+    "seen": "2026-12-19 15:11",
+    "place": "New River Gorge NP--Bridge Trail",
+    "lat": 38.07,
+    "lon": -81.096,
+    "notable": false,
+    "near": "New River Gorge north"
    },
    {
     "code": "herthr",
@@ -421,6 +457,30 @@
     "lon": -81.126,
     "notable": false,
     "near": "New River Gorge middle"
+   },
+   {
+    "code": "tuftit",
+    "name": "Tufted Titmouse",
+    "sci": "Baeolophus bicolor",
+    "count": 2,
+    "seen": "2026-12-19 15:11",
+    "place": "New River Gorge NP--Bridge Trail",
+    "lat": 38.07,
+    "lon": -81.096,
+    "notable": false,
+    "near": "New River Gorge north"
+   },
+   {
+    "code": "whbnut",
+    "name": "White-breasted Nuthatch",
+    "sci": "Sitta carolinensis",
+    "count": 3,
+    "seen": "2026-12-19 15:11",
+    "place": "New River Gorge NP--Bridge Trail",
+    "lat": 38.07,
+    "lon": -81.096,
+    "notable": false,
+    "near": "New River Gorge north"
    },
    {
     "code": "winwre3",
