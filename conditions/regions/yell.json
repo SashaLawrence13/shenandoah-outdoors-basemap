@@ -1,8 +1,8 @@
 {
- "fetchedAt": "2026-12-21T21:09:28Z",
+ "fetchedAt": "2026-12-22T02:44:47Z",
  "region": "yell",
  "air": {
-  "status": "stale",
+  "status": "ok",
   "observations": [
    {
     "area": "Old Faithful",
@@ -13,11 +13,11 @@
     "source": "open-meteo",
     "lat": 44.4605,
     "lon": -110.8281,
-    "pollutant": "PM2.5",
-    "aqi": 50,
+    "pollutant": "O3",
+    "aqi": 40,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-21 3:00 local"
+    "observed": "2026-12-21 19:00 local"
    },
    {
     "area": "Canyon Village",
@@ -28,11 +28,11 @@
     "source": "open-meteo",
     "lat": 44.728,
     "lon": -110.496,
-    "pollutant": "PM2.5",
-    "aqi": 45,
+    "pollutant": "O3",
+    "aqi": 42,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-21 3:00 local"
+    "observed": "2026-12-21 19:00 local"
    },
    {
     "area": "Mammoth Hot Springs",
@@ -43,11 +43,11 @@
     "source": "open-meteo",
     "lat": 44.9769,
     "lon": -110.696,
-    "pollutant": "PM2.5",
-    "aqi": 49,
+    "pollutant": "O3",
+    "aqi": 43,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-21 3:00 local"
+    "observed": "2026-12-21 19:00 local"
    },
    {
     "area": "Lamar Valley",
@@ -58,11 +58,11 @@
     "source": "open-meteo",
     "lat": 44.897,
     "lon": -110.219,
-    "pollutant": "PM2.5",
-    "aqi": 45,
+    "pollutant": "O3",
+    "aqi": 42,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-21 3:00 local"
+    "observed": "2026-12-21 19:00 local"
    },
    {
     "area": "Yellowstone Lake",
@@ -74,10 +74,10 @@
     "lat": 44.56,
     "lon": -110.4,
     "pollutant": "O3",
-    "aqi": 46,
+    "aqi": 40,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-21 3:00 local"
+    "observed": "2026-12-21 19:00 local"
    }
   ],
   "forecasts": [
@@ -105,7 +105,7 @@
     "source": "open-meteo",
     "date": "2026-12-22",
     "pollutant": "O3",
-    "aqi": 40,
+    "aqi": 41,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -120,7 +120,7 @@
     "source": "open-meteo",
     "date": "2026-12-21",
     "pollutant": "PM2.5",
-    "aqi": 50,
+    "aqi": 49,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -135,7 +135,7 @@
     "source": "open-meteo",
     "date": "2026-12-22",
     "pollutant": "O3",
-    "aqi": 43,
+    "aqi": 44,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -145,36 +145,6 @@
     "area": "Mammoth Hot Springs",
     "state": "WY",
     "near": "yell-mammoth",
-    "side": "forest",
-    "region": "yell",
-    "source": "open-meteo",
-    "date": "2026-12-21",
-    "pollutant": "PM2.5",
-    "aqi": 51,
-    "category": "Moderate",
-    "level": 2,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Mammoth Hot Springs",
-    "state": "WY",
-    "near": "yell-mammoth",
-    "side": "forest",
-    "region": "yell",
-    "source": "open-meteo",
-    "date": "2026-12-22",
-    "pollutant": "O3",
-    "aqi": 43,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Lamar Valley",
-    "state": "WY",
-    "near": "yell-lamar",
     "side": "forest",
     "region": "yell",
     "source": "open-meteo",
@@ -187,6 +157,36 @@
     "discussion": ""
    },
    {
+    "area": "Mammoth Hot Springs",
+    "state": "WY",
+    "near": "yell-mammoth",
+    "side": "forest",
+    "region": "yell",
+    "source": "open-meteo",
+    "date": "2026-12-22",
+    "pollutant": "O3",
+    "aqi": 44,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Lamar Valley",
+    "state": "WY",
+    "near": "yell-lamar",
+    "side": "forest",
+    "region": "yell",
+    "source": "open-meteo",
+    "date": "2026-12-21",
+    "pollutant": "PM2.5",
+    "aqi": 49,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
     "area": "Lamar Valley",
     "state": "WY",
     "near": "yell-lamar",
@@ -195,7 +195,7 @@
     "source": "open-meteo",
     "date": "2026-12-22",
     "pollutant": "O3",
-    "aqi": 43,
+    "aqi": 44,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -231,8 +231,7 @@
     "actionDay": false,
     "discussion": ""
    }
-  ],
-  "staleSince": "2026-12-21T21:09:28Z"
+  ]
  },
  "birds": {
   "status": "ok",

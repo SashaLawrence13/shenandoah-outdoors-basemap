@@ -1,8 +1,8 @@
 {
- "fetchedAt": "2026-12-21T21:09:28Z",
+ "fetchedAt": "2026-12-22T02:44:47Z",
  "region": "acad",
  "air": {
-  "status": "stale",
+  "status": "ok",
   "observations": [
    {
     "area": "Bar Harbor",
@@ -17,7 +17,7 @@
     "aqi": 29,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-21 5:00 local"
+    "observed": "2026-12-21 21:00 local"
    },
    {
     "area": "Cadillac Mountain summit",
@@ -32,7 +32,7 @@
     "aqi": 29,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-21 5:00 local"
+    "observed": "2026-12-21 21:00 local"
    },
    {
     "area": "Seawall and Southwest Harbor (west side)",
@@ -47,7 +47,7 @@
     "aqi": 29,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-21 5:00 local"
+    "observed": "2026-12-21 21:00 local"
    },
    {
     "area": "Schoodic Point",
@@ -59,10 +59,10 @@
     "lat": 44.3339,
     "lon": -68.0603,
     "pollutant": "O3",
-    "aqi": 32,
+    "aqi": 31,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-21 5:00 local"
+    "observed": "2026-12-21 21:00 local"
    },
    {
     "area": "Duck Harbor, Isle au Haut",
@@ -73,11 +73,11 @@
     "source": "open-meteo",
     "lat": 44.0431,
     "lon": -68.6464,
-    "pollutant": "O3",
-    "aqi": 31,
+    "pollutant": "PM2.5",
+    "aqi": 36,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-21 5:00 local"
+    "observed": "2026-12-21 21:00 local"
    }
   ],
   "forecasts": [
@@ -104,8 +104,8 @@
     "region": "acad",
     "source": "open-meteo",
     "date": "2026-12-22",
-    "pollutant": "O3",
-    "aqi": 30,
+    "pollutant": "PM2.5",
+    "aqi": 34,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -134,8 +134,8 @@
     "region": "acad",
     "source": "open-meteo",
     "date": "2026-12-22",
-    "pollutant": "O3",
-    "aqi": 30,
+    "pollutant": "PM2.5",
+    "aqi": 34,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -164,8 +164,8 @@
     "region": "acad",
     "source": "open-meteo",
     "date": "2026-12-22",
-    "pollutant": "O3",
-    "aqi": 30,
+    "pollutant": "PM2.5",
+    "aqi": 34,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -209,8 +209,8 @@
     "region": "acad",
     "source": "open-meteo",
     "date": "2026-12-21",
-    "pollutant": "O3",
-    "aqi": 32,
+    "pollutant": "PM2.5",
+    "aqi": 38,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -224,15 +224,14 @@
     "region": "acad",
     "source": "open-meteo",
     "date": "2026-12-22",
-    "pollutant": "O3",
-    "aqi": 33,
+    "pollutant": "PM2.5",
+    "aqi": 38,
     "category": "Good",
     "level": 1,
     "actionDay": false,
     "discussion": ""
    }
-  ],
-  "staleSince": "2026-12-21T21:09:28Z"
+  ]
  },
  "birds": {
   "status": "ok",
@@ -313,37 +312,25 @@
     "code": "amecro",
     "name": "American Crow",
     "sci": "Corvus brachyrhynchos",
-    "count": 4,
-    "seen": "2026-12-21 08:30",
+    "count": 85,
+    "seen": "2026-12-21 15:44",
     "place": "Bar Harbor--Shore Path",
     "lat": 44.39,
     "lon": -68.201,
     "notable": false,
-    "near": "Schoodic Point"
+    "near": "Bar Harbor"
    },
    {
     "code": "amhgul1",
     "name": "American Herring Gull",
     "sci": "Larus smithsonianus",
-    "count": 5,
-    "seen": "2026-12-21 08:30",
+    "count": 2,
+    "seen": "2026-12-21 15:44",
     "place": "Bar Harbor--Shore Path",
     "lat": 44.39,
     "lon": -68.201,
     "notable": false,
-    "near": "Schoodic Point"
-   },
-   {
-    "code": "amtspa",
-    "name": "American Tree Sparrow",
-    "sci": "Spizelloides arborea",
-    "count": 1,
-    "seen": "2026-12-20 11:03",
-    "place": "South Blue Hill Wharf",
-    "lat": 44.354,
-    "lon": -68.546,
-    "notable": false,
-    "near": "Seawall and Southwest Harbor (west side)"
+    "near": "Bar Harbor"
    },
    {
     "code": "baleag",
@@ -418,38 +405,14 @@
     "near": "Bar Harbor"
    },
    {
-    "code": "bkcchi",
-    "name": "Black-capped Chickadee",
-    "sci": "Poecile atricapillus",
-    "count": 6,
-    "seen": "2026-12-21 08:30",
-    "place": "Bar Harbor--Shore Path",
-    "lat": 44.39,
-    "lon": -68.201,
-    "notable": false,
-    "near": "Bar Harbor"
-   },
-   {
-    "code": "blujay",
-    "name": "Blue Jay",
-    "sci": "Cyanocitta cristata",
-    "count": 3,
-    "seen": "2026-12-21 08:30",
-    "place": "Bar Harbor--Shore Path",
-    "lat": 44.39,
-    "lon": -68.201,
-    "notable": false,
-    "near": "Schoodic Point"
-   },
-   {
     "code": "cangoo",
     "name": "Canada Goose",
     "sci": "Branta canadensis",
-    "count": 37,
-    "seen": "2026-12-20 15:21",
-    "place": "Jordan River Preserve (FBC)",
-    "lat": 44.489,
-    "lon": -68.365,
+    "count": 2,
+    "seen": "2026-12-21 15:18",
+    "place": "Mill Pond, Somesville",
+    "lat": 44.362,
+    "lon": -68.334,
     "notable": false,
     "near": "Bar Harbor"
    },
@@ -494,12 +457,12 @@
     "name": "Common Raven",
     "sci": "Corvus corax",
     "count": 1,
-    "seen": "2026-12-20 14:20",
-    "place": "Connery Point Preserve",
-    "lat": 44.189,
-    "lon": -68.573,
+    "seen": "2026-12-21 09:32",
+    "place": "Acadia NP--Cadillac Mountain",
+    "lat": 44.353,
+    "lon": -68.226,
     "notable": false,
-    "near": "Seawall and Southwest Harbor (west side)"
+    "near": "Bar Harbor"
    },
    {
     "code": "doccor",
@@ -541,13 +504,13 @@
     "code": "gockin",
     "name": "Golden-crowned Kinglet",
     "sci": "Regulus satrapa",
-    "count": 1,
-    "seen": "2026-12-20 14:20",
-    "place": "Connery Point Preserve",
-    "lat": 44.189,
-    "lon": -68.573,
+    "count": 3,
+    "seen": "2026-12-21 09:32",
+    "place": "Acadia NP--Cadillac Mountain",
+    "lat": 44.353,
+    "lon": -68.226,
     "notable": false,
-    "near": "Seawall and Southwest Harbor (west side)"
+    "near": "Bar Harbor"
    },
    {
     "code": "gbbgul",
@@ -685,35 +648,11 @@
     "code": "mallar3",
     "name": "Mallard",
     "sci": "Anas platyrhynchos",
-    "count": 20,
-    "seen": "2026-12-20 11:54",
-    "place": "Acadia NP--Sand Beach",
-    "lat": 44.329,
-    "lon": -68.182,
-    "notable": false,
-    "near": "Schoodic Point"
-   },
-   {
-    "code": "x00004",
-    "name": "Mallard x American Black Duck (hybrid)",
-    "sci": "Anas platyrhynchos x rubripes",
-    "count": 1,
-    "seen": "2026-12-19 10:41",
-    "place": "Acadia NP--Wonderland Trail",
-    "lat": 44.234,
-    "lon": -68.32,
-    "notable": false,
-    "near": "Bar Harbor"
-   },
-   {
-    "code": "norcar",
-    "name": "Northern Cardinal",
-    "sci": "Cardinalis cardinalis",
-    "count": 3,
-    "seen": "2026-12-21 08:30",
-    "place": "Bar Harbor--Shore Path",
-    "lat": 44.39,
-    "lon": -68.201,
+    "count": 15,
+    "seen": "2026-12-21 15:18",
+    "place": "Mill Pond, Somesville",
+    "lat": 44.362,
+    "lon": -68.334,
     "notable": false,
     "near": "Bar Harbor"
    },
@@ -754,18 +693,6 @@
     "near": "Bar Harbor"
    },
    {
-    "code": "norpin",
-    "name": "Northern Pintail",
-    "sci": "Anas acuta",
-    "count": 1,
-    "seen": "2026-12-14 19:16",
-    "place": "Birdsacre Sanctuary, Ellsworth",
-    "lat": 44.528,
-    "lon": -68.404,
-    "notable": false,
-    "near": "Bar Harbor"
-   },
-   {
     "code": "pilwoo",
     "name": "Pileated Woodpecker",
     "sci": "Dryocopus pileatus",
@@ -802,6 +729,18 @@
     "near": "Schoodic Point"
    },
    {
+    "code": "rebnut",
+    "name": "Red-breasted Nuthatch",
+    "sci": "Sitta canadensis",
+    "count": 2,
+    "seen": "2026-12-21 09:32",
+    "place": "Acadia NP--Cadillac Mountain",
+    "lat": 44.353,
+    "lon": -68.226,
+    "notable": false,
+    "near": "Bar Harbor"
+   },
+   {
     "code": "rengre",
     "name": "Red-necked Grebe",
     "sci": "Podiceps grisegena",
@@ -817,13 +756,13 @@
     "code": "ribgul",
     "name": "Ring-billed Gull",
     "sci": "Larus delawarensis",
-    "count": 1,
-    "seen": "2026-12-21 08:30",
-    "place": "Bar Harbor--Shore Path",
-    "lat": 44.39,
-    "lon": -68.201,
+    "count": 12,
+    "seen": "2026-12-21 15:18",
+    "place": "Mill Pond, Somesville",
+    "lat": 44.362,
+    "lon": -68.334,
     "notable": false,
-    "near": "Schoodic Point"
+    "near": "Bar Harbor"
    },
    {
     "code": "rocpig",
@@ -854,18 +793,6 @@
     "name": "Tufted Titmouse",
     "sci": "Baeolophus bicolor",
     "count": 6,
-    "seen": "2026-12-21 08:30",
-    "place": "Bar Harbor--Shore Path",
-    "lat": 44.39,
-    "lon": -68.201,
-    "notable": false,
-    "near": "Bar Harbor"
-   },
-   {
-    "code": "whbnut",
-    "name": "White-breasted Nuthatch",
-    "sci": "Sitta carolinensis",
-    "count": 1,
     "seen": "2026-12-21 08:30",
     "place": "Bar Harbor--Shore Path",
     "lat": 44.39,
