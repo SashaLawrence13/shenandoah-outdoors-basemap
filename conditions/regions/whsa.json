@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-22T02:44:47Z",
+ "fetchedAt": "2026-12-22T10:28:44Z",
  "region": "whsa",
  "air": {
   "status": "ok",
@@ -13,11 +13,11 @@
     "source": "open-meteo",
     "lat": 32.7797,
     "lon": -106.1719,
-    "pollutant": "O3",
-    "aqi": 39,
+    "pollutant": "PM2.5",
+    "aqi": 48,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-21 19:00 local"
+    "observed": "2026-12-22 3:00 local"
    },
    {
     "area": "Alkali Flat trailhead",
@@ -28,11 +28,11 @@
     "source": "open-meteo",
     "lat": 32.8205,
     "lon": -106.2731,
-    "pollutant": "O3",
-    "aqi": 35,
+    "pollutant": "PM2.5",
+    "aqi": 45,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-21 19:00 local"
+    "observed": "2026-12-22 3:00 local"
    }
   ],
   "forecasts": [
@@ -43,9 +43,9 @@
     "side": "forest",
     "region": "whsa",
     "source": "open-meteo",
-    "date": "2026-12-21",
-    "pollutant": "O3",
-    "aqi": 39,
+    "date": "2026-12-22",
+    "pollutant": "PM2.5",
+    "aqi": 49,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -58,24 +58,9 @@
     "side": "forest",
     "region": "whsa",
     "source": "open-meteo",
-    "date": "2026-12-22",
-    "pollutant": "PM10",
-    "aqi": 43,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Alkali Flat trailhead",
-    "state": "NM",
-    "near": "whsa-dunes",
-    "side": "forest",
-    "region": "whsa",
-    "source": "open-meteo",
-    "date": "2026-12-21",
+    "date": "2026-12-23",
     "pollutant": "O3",
-    "aqi": 36,
+    "aqi": 38,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -89,8 +74,23 @@
     "region": "whsa",
     "source": "open-meteo",
     "date": "2026-12-22",
+    "pollutant": "PM2.5",
+    "aqi": 45,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Alkali Flat trailhead",
+    "state": "NM",
+    "near": "whsa-dunes",
+    "side": "forest",
+    "region": "whsa",
+    "source": "open-meteo",
+    "date": "2026-12-23",
     "pollutant": "O3",
-    "aqi": 43,
+    "aqi": 39,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -99,7 +99,7 @@
   ]
  },
  "birds": {
-  "status": "ok",
+  "status": "stale",
   "list": [
    {
     "code": "chirav",
@@ -173,6 +173,7 @@
     "notable": false,
     "near": "White Sands Visitor Center"
    }
-  ]
+  ],
+  "staleSince": "2026-12-22T10:28:44Z"
  }
 }
