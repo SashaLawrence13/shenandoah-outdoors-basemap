@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-24T01:33:27Z",
+ "fetchedAt": "2026-12-24T10:39:43Z",
  "region": "bisc",
  "air": {
   "status": "ok",
@@ -14,10 +14,10 @@
     "lat": 25.4646,
     "lon": -80.3349,
     "pollutant": "PM2.5",
-    "aqi": 37,
+    "aqi": 33,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-23 20:00 local"
+    "observed": "2026-12-24 5:00 local"
    },
    {
     "area": "Elliott Key",
@@ -29,10 +29,10 @@
     "lat": 25.4532,
     "lon": -80.1966,
     "pollutant": "PM2.5",
-    "aqi": 43,
+    "aqi": 40,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-23 20:00 local"
+    "observed": "2026-12-24 5:00 local"
    }
   ],
   "forecasts": [
@@ -43,11 +43,11 @@
     "side": "forest",
     "region": "bisc",
     "source": "open-meteo",
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "pollutant": "PM2.5",
-    "aqi": 52,
-    "category": "Moderate",
-    "level": 2,
+    "aqi": 39,
+    "category": "Good",
+    "level": 1,
     "actionDay": false,
     "discussion": ""
    },
@@ -58,26 +58,11 @@
     "side": "forest",
     "region": "bisc",
     "source": "open-meteo",
-    "date": "2026-12-24",
-    "pollutant": "PM2.5",
+    "date": "2026-12-25",
+    "pollutant": "O3",
     "aqi": 40,
     "category": "Good",
     "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Elliott Key",
-    "state": "FL",
-    "near": "bisc-elliott",
-    "side": "forest",
-    "region": "bisc",
-    "source": "open-meteo",
-    "date": "2026-12-23",
-    "pollutant": "PM2.5",
-    "aqi": 53,
-    "category": "Moderate",
-    "level": 2,
     "actionDay": false,
     "discussion": ""
    },
@@ -95,11 +80,26 @@
     "level": 2,
     "actionDay": false,
     "discussion": ""
+   },
+   {
+    "area": "Elliott Key",
+    "state": "FL",
+    "near": "bisc-elliott",
+    "side": "forest",
+    "region": "bisc",
+    "source": "open-meteo",
+    "date": "2026-12-25",
+    "pollutant": "PM2.5",
+    "aqi": 51,
+    "category": "Moderate",
+    "level": 2,
+    "actionDay": false,
+    "discussion": ""
    }
   ]
  },
  "birds": {
-  "status": "ok",
+  "status": "stale",
   "list": [
    {
     "code": "chispa",
@@ -2261,6 +2261,7 @@
     "notable": false,
     "near": "Convoy Point"
    }
-  ]
+  ],
+  "staleSince": "2026-12-24T10:39:43Z"
  }
 }

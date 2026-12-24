@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-24T01:33:27Z",
+ "fetchedAt": "2026-12-24T10:39:43Z",
  "region": "cong",
  "air": {
   "status": "ok",
@@ -14,28 +14,13 @@
     "lat": 33.8295,
     "lon": -80.8232,
     "pollutant": "O3",
-    "aqi": 36,
+    "aqi": 34,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-23 20:00 local"
+    "observed": "2026-12-24 5:00 local"
    }
   ],
   "forecasts": [
-   {
-    "area": "Harry Hampton Visitor Center",
-    "state": "SC",
-    "near": "cong-visitor-center",
-    "side": "forest",
-    "region": "cong",
-    "source": "open-meteo",
-    "date": "2026-12-23",
-    "pollutant": "PM2.5",
-    "aqi": 52,
-    "category": "Moderate",
-    "level": 2,
-    "actionDay": false,
-    "discussion": ""
-   },
    {
     "area": "Harry Hampton Visitor Center",
     "state": "SC",
@@ -50,11 +35,26 @@
     "level": 1,
     "actionDay": false,
     "discussion": ""
+   },
+   {
+    "area": "Harry Hampton Visitor Center",
+    "state": "SC",
+    "near": "cong-visitor-center",
+    "side": "forest",
+    "region": "cong",
+    "source": "open-meteo",
+    "date": "2026-12-25",
+    "pollutant": "O3",
+    "aqi": 34,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
    }
   ]
  },
  "birds": {
-  "status": "ok",
+  "status": "stale",
   "list": [
    {
     "code": "paibun",
@@ -752,6 +752,7 @@
     "notable": false,
     "near": "Harry Hampton Visitor Center"
    }
-  ]
+  ],
+  "staleSince": "2026-12-24T10:39:43Z"
  }
 }

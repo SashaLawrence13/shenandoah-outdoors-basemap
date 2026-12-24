@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-24T01:33:27Z",
+ "fetchedAt": "2026-12-24T10:39:43Z",
  "region": "jeff",
  "air": {
   "status": "ok",
@@ -14,28 +14,13 @@
     "lat": 38.6247,
     "lon": -90.1849,
     "pollutant": "O3",
-    "aqi": 23,
+    "aqi": 27,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-23 19:00 local"
+    "observed": "2026-12-24 4:00 local"
    }
   ],
   "forecasts": [
-   {
-    "area": "Gateway Arch",
-    "state": "MO",
-    "near": "jeff-arch",
-    "side": "forest",
-    "region": "jeff",
-    "source": "open-meteo",
-    "date": "2026-12-23",
-    "pollutant": "O3",
-    "aqi": 33,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
    {
     "area": "Gateway Arch",
     "state": "MO",
@@ -50,11 +35,26 @@
     "level": 1,
     "actionDay": false,
     "discussion": ""
+   },
+   {
+    "area": "Gateway Arch",
+    "state": "MO",
+    "near": "jeff-arch",
+    "side": "forest",
+    "region": "jeff",
+    "source": "open-meteo",
+    "date": "2026-12-25",
+    "pollutant": "PM2.5",
+    "aqi": 47,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
    }
   ]
  },
  "birds": {
-  "status": "ok",
+  "status": "stale",
   "list": [
    {
     "code": "buwtea",
@@ -932,6 +932,7 @@
     "notable": false,
     "near": "Gateway Arch"
    }
-  ]
+  ],
+  "staleSince": "2026-12-24T10:39:43Z"
  }
 }

@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-24T01:33:27Z",
+ "fetchedAt": "2026-12-24T10:39:43Z",
  "region": "drto",
  "air": {
   "status": "ok",
@@ -13,29 +13,14 @@
     "source": "open-meteo",
     "lat": 24.6285,
     "lon": -82.8732,
-    "pollutant": "O3",
+    "pollutant": "PM2.5",
     "aqi": 44,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-23 20:00 local"
+    "observed": "2026-12-24 5:00 local"
    }
   ],
   "forecasts": [
-   {
-    "area": "Garden Key",
-    "state": "FL",
-    "near": "drto-garden-key",
-    "side": "forest",
-    "region": "drto",
-    "source": "open-meteo",
-    "date": "2026-12-23",
-    "pollutant": "PM2.5",
-    "aqi": 52,
-    "category": "Moderate",
-    "level": 2,
-    "actionDay": false,
-    "discussion": ""
-   },
    {
     "area": "Garden Key",
     "state": "FL",
@@ -50,11 +35,26 @@
     "level": 2,
     "actionDay": false,
     "discussion": ""
+   },
+   {
+    "area": "Garden Key",
+    "state": "FL",
+    "near": "drto-garden-key",
+    "side": "forest",
+    "region": "drto",
+    "source": "open-meteo",
+    "date": "2026-12-25",
+    "pollutant": "PM2.5",
+    "aqi": 52,
+    "category": "Moderate",
+    "level": 2,
+    "actionDay": false,
+    "discussion": ""
    }
   ]
  },
  "birds": {
-  "status": "ok",
+  "status": "stale",
   "list": [
    {
     "code": "bongul",
@@ -380,6 +380,7 @@
     "notable": false,
     "near": "Garden Key"
    }
-  ]
+  ],
+  "staleSince": "2026-12-24T10:39:43Z"
  }
 }
