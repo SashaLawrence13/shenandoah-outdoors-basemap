@@ -1,8 +1,8 @@
 {
- "fetchedAt": "2026-12-24T18:55:56Z",
+ "fetchedAt": "2026-12-25T01:26:13Z",
  "region": "hale",
  "air": {
-  "status": "stale",
+  "status": "ok",
   "observations": [
    {
     "area": "Haleakalā Visitor Center",
@@ -13,11 +13,11 @@
     "source": "open-meteo",
     "lat": 20.7147,
     "lon": -156.2502,
-    "pollutant": "PM2.5",
-    "aqi": 31,
+    "pollutant": "O3",
+    "aqi": 32,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-24 0:00 local"
+    "observed": "2026-12-24 15:00 local"
    },
    {
     "area": "Hosmer Grove",
@@ -28,11 +28,11 @@
     "source": "open-meteo",
     "lat": 20.769,
     "lon": -156.235,
-    "pollutant": "PM2.5",
-    "aqi": 31,
+    "pollutant": "O3",
+    "aqi": 32,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-24 0:00 local"
+    "observed": "2026-12-24 15:00 local"
    },
    {
     "area": "Kīpahulu Visitor Center",
@@ -44,10 +44,10 @@
     "lat": 20.6617,
     "lon": -156.0447,
     "pollutant": "PM2.5",
-    "aqi": 41,
+    "aqi": 40,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-24 0:00 local"
+    "observed": "2026-12-24 15:00 local"
    }
   ],
   "forecasts": [
@@ -120,7 +120,7 @@
     "source": "open-meteo",
     "date": "2026-12-24",
     "pollutant": "PM2.5",
-    "aqi": 43,
+    "aqi": 42,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -141,11 +141,10 @@
     "actionDay": false,
     "discussion": ""
    }
-  ],
-  "staleSince": "2026-12-24T18:55:56Z"
+  ]
  },
  "birds": {
-  "status": "stale",
+  "status": "ok",
   "list": [
    {
     "code": "rebmer",
@@ -175,11 +174,35 @@
     "code": "afrsil1",
     "name": "African Silverbill",
     "sci": "Euodice cantans",
-    "count": 8,
-    "seen": "2026-12-20 15:00",
-    "place": "HI: Haleakala NP - Visitors' Center (lower)",
-    "lat": 20.759,
-    "lon": -156.247,
+    "count": 1,
+    "seen": "2026-12-24 10:18",
+    "place": "Kamaʻole Beach Park III",
+    "lat": 20.713,
+    "lon": -156.446,
+    "notable": false,
+    "near": "Haleakalā Visitor Center"
+   },
+   {
+    "code": "apapan",
+    "name": "Apapane",
+    "sci": "Himatione sanguinea",
+    "count": 10,
+    "seen": "2026-12-24 12:45",
+    "place": "Haleakala NP--Halemau'u Trail",
+    "lat": 20.755,
+    "lon": -156.223,
+    "notable": false,
+    "near": "Haleakalā Visitor Center"
+   },
+   {
+    "code": "blkfra",
+    "name": "Black Francolin",
+    "sci": "Francolinus francolinus",
+    "count": 1,
+    "seen": "2026-12-24 07:49",
+    "place": "Waihou Spring Trail",
+    "lat": 20.803,
+    "lon": -156.282,
     "notable": false,
     "near": "Haleakalā Visitor Center"
    },
@@ -212,12 +235,24 @@
     "name": "Chinese Hwamei",
     "sci": "Garrulax canorus",
     "count": 2,
-    "seen": "2026-12-21 08:00",
-    "place": "Haleakala NP--Hosmer Grove",
-    "lat": 20.768,
-    "lon": -156.237,
+    "seen": "2026-12-24 07:49",
+    "place": "Waihou Spring Trail",
+    "lat": 20.803,
+    "lon": -156.282,
     "notable": false,
-    "near": "Kīpahulu Visitor Center"
+    "near": "Haleakalā Visitor Center"
+   },
+   {
+    "code": "chukar",
+    "name": "Chukar",
+    "sci": "Alectoris chukar",
+    "count": 1,
+    "seen": "2026-12-23 17:37",
+    "place": "Haleakala NP--Kalahaku Overlook",
+    "lat": 20.736,
+    "lon": -156.235,
+    "notable": false,
+    "near": "Haleakalā Visitor Center"
    },
    {
     "code": "commyn",
@@ -230,6 +265,30 @@
     "lon": -156.144,
     "notable": false,
     "near": "Kīpahulu Visitor Center"
+   },
+   {
+    "code": "skylar",
+    "name": "Eurasian Skylark",
+    "sci": "Alauda arvensis",
+    "count": 1,
+    "seen": "2026-12-24 09:23",
+    "place": "HI: Haleakala NP - Visitors' Center (lower)",
+    "lat": 20.759,
+    "lon": -156.247,
+    "notable": false,
+    "near": "Haleakalā Visitor Center"
+   },
+   {
+    "code": "hawama",
+    "name": "Hawaii Amakihi",
+    "sci": "Chlorodrepanis virens",
+    "count": 1,
+    "seen": "2026-12-24 12:45",
+    "place": "Haleakala NP--Halemau'u Trail",
+    "lat": 20.755,
+    "lon": -156.223,
+    "notable": false,
+    "near": "Haleakalā Visitor Center"
    },
    {
     "code": "hawcoo",
@@ -259,35 +318,47 @@
     "code": "hawgoo",
     "name": "Hawaiian Goose",
     "sci": "Branta sandvicensis",
-    "count": 5,
-    "seen": "2026-12-21 08:00",
-    "place": "Haleakala NP--Hosmer Grove",
-    "lat": 20.768,
-    "lon": -156.237,
+    "count": 1,
+    "seen": "2026-12-24 12:45",
+    "place": "Haleakala NP--Halemau'u Trail",
+    "lat": 20.755,
+    "lon": -156.223,
     "notable": false,
-    "near": "Kīpahulu Visitor Center"
+    "near": "Haleakalā Visitor Center"
    },
    {
     "code": "houfin",
     "name": "House Finch",
     "sci": "Haemorhous mexicanus",
-    "count": 3,
-    "seen": "2026-12-21 08:00",
+    "count": 2,
+    "seen": "2026-12-24 08:36",
     "place": "Haleakala NP--Hosmer Grove",
     "lat": 20.768,
     "lon": -156.237,
     "notable": false,
-    "near": "Kīpahulu Visitor Center"
+    "near": "Haleakalā Visitor Center"
    },
    {
     "code": "houspa",
     "name": "House Sparrow",
     "sci": "Passer domesticus",
-    "count": 2,
-    "seen": "2026-12-23 08:30",
-    "place": "Keālia Pond NWR--Kanuimanu Aquaculture Ponds",
-    "lat": 20.794,
-    "lon": -156.472,
+    "count": 14,
+    "seen": "2026-12-24 10:18",
+    "place": "Kamaʻole Beach Park III",
+    "lat": 20.713,
+    "lon": -156.446,
+    "notable": false,
+    "near": "Haleakalā Visitor Center"
+   },
+   {
+    "code": "iiwi",
+    "name": "Iiwi",
+    "sci": "Drepanis coccinea",
+    "count": 8,
+    "seen": "2026-12-24 09:00",
+    "place": "Haleakala NP--Hosmer Grove",
+    "lat": 20.768,
+    "lon": -156.237,
     "notable": false,
     "near": "Haleakalā Visitor Center"
    },
@@ -343,8 +414,8 @@
     "code": "mauala",
     "name": "Maui Alauahio",
     "sci": "Paroreomyza montana",
-    "count": 1,
-    "seen": "2026-12-21 07:24",
+    "count": 3,
+    "seen": "2026-12-23 11:29",
     "place": "Haleakala NP--Hosmer Grove",
     "lat": 20.768,
     "lon": -156.237,
@@ -356,12 +427,12 @@
     "name": "Northern Cardinal",
     "sci": "Cardinalis cardinalis",
     "count": 1,
-    "seen": "2026-12-20 15:00",
-    "place": "HI: Haleakala NP - Visitors' Center (lower)",
-    "lat": 20.759,
-    "lon": -156.247,
+    "seen": "2026-12-24 08:36",
+    "place": "Haleakala NP--Hosmer Grove",
+    "lat": 20.768,
+    "lon": -156.237,
     "notable": false,
-    "near": "Kīpahulu Visitor Center"
+    "near": "Haleakalā Visitor Center"
    },
    {
     "code": "normoc",
@@ -400,26 +471,38 @@
     "near": "Haleakalā Visitor Center"
    },
    {
+    "code": "orcwax",
+    "name": "Orange-cheeked Waxbill",
+    "sci": "Estrilda melpoda",
+    "count": 6,
+    "seen": "2026-12-24 10:18",
+    "place": "Kamaʻole Beach Park III",
+    "lat": 20.713,
+    "lon": -156.446,
+    "notable": false,
+    "near": "Haleakalā Visitor Center"
+   },
+   {
     "code": "pagplo",
     "name": "Pacific Golden-Plover",
     "sci": "Pluvialis fulva",
-    "count": 15,
-    "seen": "2026-12-23 08:30",
-    "place": "Keālia Pond NWR--Kanuimanu Aquaculture Ponds",
-    "lat": 20.794,
-    "lon": -156.472,
+    "count": 1,
+    "seen": "2026-12-23 11:29",
+    "place": "Haleakala NP--Hosmer Grove",
+    "lat": 20.768,
+    "lon": -156.237,
     "notable": false,
-    "near": "Haleakalā Visitor Center"
+    "near": "Kīpahulu Visitor Center"
    },
    {
     "code": "redjun",
     "name": "Red Junglefowl",
     "sci": "Gallus gallus",
-    "count": 2,
-    "seen": "2026-12-23 08:30",
-    "place": "Keālia Pond NWR--Kanuimanu Aquaculture Ponds",
-    "lat": 20.794,
-    "lon": -156.472,
+    "count": 7,
+    "seen": "2026-12-24 10:18",
+    "place": "Kamaʻole Beach Park III",
+    "lat": 20.713,
+    "lon": -156.446,
     "notable": false,
     "near": "Haleakalā Visitor Center"
    },
@@ -427,11 +510,11 @@
     "code": "reblei",
     "name": "Red-billed Leiothrix",
     "sci": "Leiothrix lutea",
-    "count": 3,
-    "seen": "2026-12-21 07:24",
-    "place": "Haleakala NP--Hosmer Grove",
-    "lat": 20.768,
-    "lon": -156.237,
+    "count": 1,
+    "seen": "2026-12-22 12:49",
+    "place": "Haleakala NP--Oheo Gulch ( 7 Sacred Pools) and Coastal Kipahulu Area",
+    "lat": 20.663,
+    "lon": -156.043,
     "notable": false,
     "near": "Haleakalā Visitor Center"
    },
@@ -439,11 +522,11 @@
     "code": "reccar",
     "name": "Red-crested Cardinal",
     "sci": "Paroaria coronata",
-    "count": 1,
-    "seen": "2026-12-22 09:51",
-    "place": "Ke'anae Peninsula",
-    "lat": 20.863,
-    "lon": -156.144,
+    "count": 2,
+    "seen": "2026-12-24 10:18",
+    "place": "Kamaʻole Beach Park III",
+    "lat": 20.713,
+    "lon": -156.446,
     "notable": false,
     "near": "Haleakalā Visitor Center"
    },
@@ -460,18 +543,6 @@
     "near": "Haleakalā Visitor Center"
    },
    {
-    "code": "peflov",
-    "name": "Rosy-faced Lovebird",
-    "sci": "Agapornis roseicollis",
-    "count": 1,
-    "seen": "2026-12-23 07:26",
-    "place": "Kamaʻole Beach Park III",
-    "lat": 20.713,
-    "lon": -156.446,
-    "notable": false,
-    "near": "Haleakalā Visitor Center"
-   },
-   {
     "code": "rudtur",
     "name": "Ruddy Turnstone",
     "sci": "Arenaria interpres",
@@ -480,18 +551,6 @@
     "place": "Keālia Pond NWR--Kanuimanu Aquaculture Ponds",
     "lat": 20.794,
     "lon": -156.472,
-    "notable": false,
-    "near": "Haleakalā Visitor Center"
-   },
-   {
-    "code": "saffin",
-    "name": "Saffron Finch",
-    "sci": "Sicalis flaveola",
-    "count": 2,
-    "seen": "2026-12-17 13:09",
-    "place": "Kamaʻole Beach Park III",
-    "lat": 20.713,
-    "lon": -156.446,
     "notable": false,
     "near": "Haleakalā Visitor Center"
    },
@@ -506,6 +565,18 @@
     "lon": -156.472,
     "notable": false,
     "near": "Haleakalā Visitor Center"
+   },
+   {
+    "code": "nutman",
+    "name": "Scaly-breasted Munia",
+    "sci": "Lonchura punctulata",
+    "count": 7,
+    "seen": "2026-12-24 07:44",
+    "place": "Hosmer Grove Campground",
+    "lat": 20.768,
+    "lon": -156.238,
+    "notable": false,
+    "near": "Kīpahulu Visitor Center"
    },
    {
     "code": "sheowl",
@@ -523,13 +594,13 @@
     "code": "spodov",
     "name": "Spotted Dove",
     "sci": "Spilopelia chinensis",
-    "count": 10,
-    "seen": "2026-12-23 08:30",
-    "place": "Keālia Pond NWR--Kanuimanu Aquaculture Ponds",
-    "lat": 20.794,
-    "lon": -156.472,
+    "count": 1,
+    "seen": "2026-12-22 12:49",
+    "place": "Haleakala NP--Oheo Gulch ( 7 Sacred Pools) and Coastal Kipahulu Area",
+    "lat": 20.663,
+    "lon": -156.043,
     "notable": false,
-    "near": "Haleakalā Visitor Center"
+    "near": "Kīpahulu Visitor Center"
    },
    {
     "code": "wantat1",
@@ -547,8 +618,8 @@
     "code": "warwhe1",
     "name": "Warbling White-eye",
     "sci": "Zosterops japonicus",
-    "count": 10,
-    "seen": "2026-12-21 08:00",
+    "count": 2,
+    "seen": "2026-12-24 09:00",
     "place": "Haleakala NP--Hosmer Grove",
     "lat": 20.768,
     "lon": -156.237,
@@ -567,7 +638,6 @@
     "notable": false,
     "near": "Kīpahulu Visitor Center"
    }
-  ],
-  "staleSince": "2026-12-24T18:55:56Z"
+  ]
  }
 }
