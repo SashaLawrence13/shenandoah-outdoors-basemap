@@ -1,8 +1,8 @@
 {
- "fetchedAt": "2026-12-25T18:49:27Z",
+ "fetchedAt": "2026-12-26T01:19:03Z",
  "region": "havo",
  "air": {
-  "status": "stale",
+  "status": "ok",
   "observations": [
    {
     "area": "Kīlauea Visitor Center",
@@ -14,10 +14,10 @@
     "lat": 19.4295,
     "lon": -155.2575,
     "pollutant": "O3",
-    "aqi": 30,
+    "aqi": 32,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-24 15:00 local"
+    "observed": "2026-12-25 15:00 local"
    },
    {
     "area": "End of Chain of Craters Road",
@@ -28,11 +28,11 @@
     "source": "open-meteo",
     "lat": 19.2944,
     "lon": -155.0868,
-    "pollutant": "PM2.5",
-    "aqi": 36,
+    "pollutant": "O3",
+    "aqi": 35,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-24 15:00 local"
+    "observed": "2026-12-25 15:00 local"
    },
    {
     "area": "Mauna Loa Road",
@@ -44,10 +44,10 @@
     "lat": 19.4934,
     "lon": -155.3843,
     "pollutant": "O3",
-    "aqi": 30,
+    "aqi": 32,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-24 15:00 local"
+    "observed": "2026-12-25 15:00 local"
    },
    {
     "area": "Kahuku",
@@ -59,10 +59,10 @@
     "lat": 19.13,
     "lon": -155.68,
     "pollutant": "O3",
-    "aqi": 35,
+    "aqi": 32,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-24 15:00 local"
+    "observed": "2026-12-25 15:00 local"
    }
   ],
   "forecasts": [
@@ -73,9 +73,9 @@
     "side": "forest",
     "region": "havo",
     "source": "open-meteo",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "pollutant": "O3",
-    "aqi": 32,
+    "aqi": 36,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -88,6 +88,21 @@
     "side": "forest",
     "region": "havo",
     "source": "open-meteo",
+    "date": "2026-12-26",
+    "pollutant": "O3",
+    "aqi": 37,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "End of Chain of Craters Road",
+    "state": "HI",
+    "near": "havo-coast",
+    "side": "forest",
+    "region": "havo",
+    "source": "open-meteo",
     "date": "2026-12-25",
     "pollutant": "O3",
     "aqi": 36,
@@ -103,39 +118,9 @@
     "side": "forest",
     "region": "havo",
     "source": "open-meteo",
-    "date": "2026-12-24",
+    "date": "2026-12-26",
     "pollutant": "PM2.5",
-    "aqi": 36,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "End of Chain of Craters Road",
-    "state": "HI",
-    "near": "havo-coast",
-    "side": "forest",
-    "region": "havo",
-    "source": "open-meteo",
-    "date": "2026-12-25",
-    "pollutant": "PM2.5",
-    "aqi": 46,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Mauna Loa Road",
-    "state": "HI",
-    "near": "havo-mauna-loa-road",
-    "side": "forest",
-    "region": "havo",
-    "source": "open-meteo",
-    "date": "2026-12-24",
-    "pollutant": "O3",
-    "aqi": 32,
+    "aqi": 50,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -157,15 +142,15 @@
     "discussion": ""
    },
    {
-    "area": "Kahuku",
+    "area": "Mauna Loa Road",
     "state": "HI",
-    "near": "havo-kahuku",
+    "near": "havo-mauna-loa-road",
     "side": "forest",
     "region": "havo",
     "source": "open-meteo",
-    "date": "2026-12-24",
+    "date": "2026-12-26",
     "pollutant": "O3",
-    "aqi": 35,
+    "aqi": 37,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -181,13 +166,27 @@
     "date": "2026-12-25",
     "pollutant": "O3",
     "aqi": 36,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Kahuku",
+    "state": "HI",
+    "near": "havo-kahuku",
+    "side": "forest",
+    "region": "havo",
+    "source": "open-meteo",
+    "date": "2026-12-26",
+    "pollutant": "O3",
+    "aqi": 41,
     "category": "Good",
     "level": 1,
     "actionDay": false,
     "discussion": ""
    }
-  ],
-  "staleSince": "2026-12-25T18:49:27Z"
+  ]
  },
  "birds": {
   "status": "ok",
@@ -208,13 +207,13 @@
     "code": "apapan",
     "name": "Apapane",
     "sci": "Himatione sanguinea",
-    "count": 6,
-    "seen": "2026-12-24 13:51",
-    "place": "Kaulana Manu Nature Trail (\"Kīpuka 21\")",
-    "lat": 19.671,
-    "lon": -155.368,
+    "count": 5,
+    "seen": "2026-12-25 12:20",
+    "place": "Hawaiʻi Volcanoes NP--Kīlauea Iki and Thurston Lava Tube",
+    "lat": 19.414,
+    "lon": -155.239,
     "notable": false,
-    "near": "Mauna Loa Road"
+    "near": "Kīlauea Visitor Center"
    },
    {
     "code": "bcnher",
@@ -256,13 +255,13 @@
     "code": "commyn",
     "name": "Common Myna",
     "sci": "Acridotheres tristis",
-    "count": 2,
-    "seen": "2026-12-22 08:17",
-    "place": "Honuʻapo (Whittington Beach Park)",
-    "lat": 19.086,
-    "lon": -155.55,
+    "count": 5,
+    "seen": "2026-12-24 14:59",
+    "place": "Hawai'i Volcanoes NP--'Ola'a Small Tract",
+    "lat": 19.459,
+    "lon": -155.247,
     "notable": false,
-    "near": "Kahuku"
+    "near": "Kīlauea Visitor Center"
    },
    {
     "code": "comwax",
@@ -304,32 +303,20 @@
     "code": "hawama",
     "name": "Hawaii Amakihi",
     "sci": "Chlorodrepanis virens",
-    "count": 1,
-    "seen": "2026-12-24 13:45",
-    "place": "Kaulana Manu Nature Trail (\"Kīpuka 21\")",
-    "lat": 19.671,
-    "lon": -155.368,
+    "count": 14,
+    "seen": "2026-12-23 09:47",
+    "place": "Manuka State Park (wayside and loop trail only)",
+    "lat": 19.11,
+    "lon": -155.826,
     "notable": false,
-    "near": "Mauna Loa Road"
+    "near": "Kahuku"
    },
    {
     "code": "elepai",
     "name": "Hawaii Elepaio",
     "sci": "Chasiempis sandwichensis",
     "count": 1,
-    "seen": "2026-12-24 09:45",
-    "place": "Pu'u O'o Trail, Kipuka Ainahou section (first 2 miles)",
-    "lat": 19.671,
-    "lon": -155.385,
-    "notable": false,
-    "near": "Mauna Loa Road"
-   },
-   {
-    "code": "hawgoo",
-    "name": "Hawaiian Goose",
-    "sci": "Branta sandvicensis",
-    "count": 2,
-    "seen": "2026-12-24 06:55",
+    "seen": "2026-12-25 11:24",
     "place": "Kaulana Manu Nature Trail (\"Kīpuka 21\")",
     "lat": 19.671,
     "lon": -155.368,
@@ -361,38 +348,14 @@
     "near": "Mauna Loa Road"
    },
    {
-    "code": "houspa",
-    "name": "House Sparrow",
-    "sci": "Passer domesticus",
-    "count": 1,
-    "seen": "2026-12-22 08:17",
-    "place": "Honuʻapo (Whittington Beach Park)",
-    "lat": 19.086,
-    "lon": -155.55,
-    "notable": false,
-    "near": "Kahuku"
-   },
-   {
     "code": "iiwi",
     "name": "Iiwi",
     "sci": "Drepanis coccinea",
     "count": 2,
-    "seen": "2026-12-24 13:45",
+    "seen": "2026-12-25 11:24",
     "place": "Kaulana Manu Nature Trail (\"Kīpuka 21\")",
     "lat": 19.671,
     "lon": -155.368,
-    "notable": false,
-    "near": "Mauna Loa Road"
-   },
-   {
-    "code": "kalphe",
-    "name": "Kalij Pheasant",
-    "sci": "Lophura leucomelanos",
-    "count": 2,
-    "seen": "2026-12-24 09:45",
-    "place": "Pu'u O'o Trail, Kipuka Ainahou section (first 2 miles)",
-    "lat": 19.671,
-    "lon": -155.385,
     "notable": false,
     "near": "Mauna Loa Road"
    },
@@ -448,8 +411,8 @@
     "code": "omao",
     "name": "Omao",
     "sci": "Myadestes obscurus",
-    "count": 1,
-    "seen": "2026-12-24 13:51",
+    "count": 3,
+    "seen": "2026-12-25 11:24",
     "place": "Kaulana Manu Nature Trail (\"Kīpuka 21\")",
     "lat": 19.671,
     "lon": -155.368,
@@ -485,24 +448,24 @@
     "name": "Saffron Finch",
     "sci": "Sicalis flaveola",
     "count": 2,
-    "seen": "2026-12-22 08:17",
-    "place": "Honuʻapo (Whittington Beach Park)",
-    "lat": 19.086,
-    "lon": -155.55,
+    "seen": "2026-12-24 14:59",
+    "place": "Hawai'i Volcanoes NP--'Ola'a Small Tract",
+    "lat": 19.459,
+    "lon": -155.247,
     "notable": false,
-    "near": "Kahuku"
+    "near": "Kīlauea Visitor Center"
    },
    {
     "code": "spodov",
     "name": "Spotted Dove",
     "sci": "Spilopelia chinensis",
-    "count": 3,
-    "seen": "2026-12-23 09:47",
-    "place": "Manuka State Park (wayside and loop trail only)",
-    "lat": 19.11,
-    "lon": -155.826,
+    "count": 2,
+    "seen": "2026-12-24 14:59",
+    "place": "Hawai'i Volcanoes NP--'Ola'a Small Tract",
+    "lat": 19.459,
+    "lon": -155.247,
     "notable": false,
-    "near": "Kahuku"
+    "near": "Kīlauea Visitor Center"
    },
    {
     "code": "wantat1",
@@ -520,13 +483,13 @@
     "code": "warwhe1",
     "name": "Warbling White-eye",
     "sci": "Zosterops japonicus",
-    "count": 3,
-    "seen": "2026-12-24 09:55",
-    "place": "Hawai'i Volcanoes NP--Waldron Ledge and 'Earthquake Trail'",
-    "lat": 19.422,
-    "lon": -155.256,
+    "count": 2,
+    "seen": "2026-12-25 12:20",
+    "place": "Hawaiʻi Volcanoes NP--Kīlauea Iki and Thurston Lava Tube",
+    "lat": 19.414,
+    "lon": -155.239,
     "notable": false,
-    "near": "End of Chain of Craters Road"
+    "near": "Kīlauea Visitor Center"
    },
    {
     "code": "whttro",
@@ -557,24 +520,24 @@
     "name": "Yellow-fronted Canary",
     "sci": "Crithagra mozambica",
     "count": 1,
-    "seen": "2026-12-23 10:57",
-    "place": "Pu'u Huluhulu Sanctuary (on Saddle Road)",
-    "lat": 19.687,
-    "lon": -155.466,
+    "seen": "2026-12-25 12:02",
+    "place": "Hawai'i Volcanoes NP--Visitor Center and Volcano House",
+    "lat": 19.43,
+    "lon": -155.258,
     "notable": false,
-    "near": "Mauna Loa Road"
+    "near": "Kīlauea Visitor Center"
    },
    {
     "code": "zebdov",
     "name": "Zebra Dove",
     "sci": "Geopelia striata",
     "count": 2,
-    "seen": "2026-12-23 09:47",
-    "place": "Manuka State Park (wayside and loop trail only)",
-    "lat": 19.11,
-    "lon": -155.826,
+    "seen": "2026-12-25 12:02",
+    "place": "Hawai'i Volcanoes NP--Visitor Center and Volcano House",
+    "lat": 19.43,
+    "lon": -155.258,
     "notable": false,
-    "near": "Kahuku"
+    "near": "Kīlauea Visitor Center"
    }
   ]
  }
