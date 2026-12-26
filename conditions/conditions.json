@@ -1,14 +1,324 @@
 {
- "fetchedAt": "2026-12-26T17:44:22Z",
+ "fetchedAt": "2026-12-26T22:01:42Z",
  "fires": {
   "status": "ok",
   "sources": {
    "VIIRS_SNPP_NRT": "ok (0 rows); ok (0 rows); ok (0 rows); ok (0 rows); ok (0 rows); ok (0 rows)",
-   "VIIRS_NOAA20_NRT": "ok (0 rows); ok (37 rows); ok (149 rows); ok (0 rows); ok (196 rows); ok (38 rows)",
-   "VIIRS_NOAA21_NRT": "ok (0 rows); ok (48 rows); ok (153 rows); ok (0 rows); ok (196 rows); ok (58 rows)",
-   "MODIS_NRT": "ok (0 rows); ok (3 rows); ok (6 rows); ok (0 rows); ok (0 rows); ok (13 rows)"
+   "VIIRS_NOAA20_NRT": "ok (0 rows); ok (37 rows); ok (174 rows); ok (0 rows); ok (244 rows); ok (76 rows)",
+   "VIIRS_NOAA21_NRT": "ok (0 rows); ok (48 rows); ok (174 rows); ok (0 rows); ok (229 rows); ok (92 rows)",
+   "MODIS_NRT": "ok (0 rows); ok (3 rows); ok (6 rows); ok (0 rows); ok (3 rows); ok (16 rows)"
   },
   "detections": [
+   {
+    "lat": 48.2139,
+    "lon": -93.8042,
+    "detected": "2026-12-26T21:17:00Z",
+    "source": "MODIS",
+    "confidence": "95",
+    "frp": 22.92,
+    "day": true,
+    "region": "voya"
+   },
+   {
+    "lat": 48.2167,
+    "lon": -93.7892,
+    "detected": "2026-12-26T21:17:00Z",
+    "source": "MODIS",
+    "confidence": "95",
+    "frp": 19.1,
+    "day": true,
+    "region": "voya"
+   },
+   {
+    "lat": 35.5581,
+    "lon": -115.4705,
+    "detected": "2026-12-26T21:16:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 3.41,
+    "day": true,
+    "region": "deva"
+   },
+   {
+    "lat": 32.8733,
+    "lon": -115.6345,
+    "detected": "2026-12-26T21:15:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 14.43,
+    "day": true,
+    "region": "jotr"
+   },
+   {
+    "lat": 32.8778,
+    "lon": -115.635,
+    "detected": "2026-12-26T21:15:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 14.43,
+    "day": true,
+    "region": "jotr"
+   },
+   {
+    "lat": 38.9197,
+    "lon": -108.8413,
+    "detected": "2026-12-26T20:34:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 3.07,
+    "day": true,
+    "region": "arch"
+   },
+   {
+    "lat": 35.5727,
+    "lon": -115.4843,
+    "detected": "2026-12-26T20:33:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 2.11,
+    "day": true,
+    "region": "deva"
+   },
+   {
+    "lat": 32.8717,
+    "lon": -115.6445,
+    "detected": "2026-12-26T20:32:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 14.61,
+    "day": true,
+    "region": "jotr"
+   },
+   {
+    "lat": 32.8754,
+    "lon": -115.6455,
+    "detected": "2026-12-26T20:32:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 7.89,
+    "day": true,
+    "region": "jotr"
+   },
+   {
+    "lat": 33.4158,
+    "lon": -110.863,
+    "detected": "2026-12-26T20:32:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 2.54,
+    "day": true,
+    "region": "sagu"
+   },
+   {
+    "lat": 47.4619,
+    "lon": -94.7543,
+    "detected": "2026-12-26T19:38:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 22.33,
+    "day": true,
+    "region": "voya"
+   },
+   {
+    "lat": 35.5733,
+    "lon": -115.4854,
+    "detected": "2026-12-26T19:36:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 8.12,
+    "day": true,
+    "region": "deva"
+   },
+   {
+    "lat": 38.5322,
+    "lon": -104.6911,
+    "detected": "2026-12-26T19:36:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 7.72,
+    "day": true,
+    "region": "grsa"
+   },
+   {
+    "lat": 38.5326,
+    "lon": -104.6953,
+    "detected": "2026-12-26T19:36:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 24.31,
+    "day": true,
+    "region": "grsa"
+   },
+   {
+    "lat": 38.5358,
+    "lon": -104.6921,
+    "detected": "2026-12-26T19:36:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 3.91,
+    "day": true,
+    "region": "grsa"
+   },
+   {
+    "lat": 32.0799,
+    "lon": -104.0215,
+    "detected": "2026-12-26T19:34:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 3.06,
+    "day": true,
+    "region": "cave"
+   },
+   {
+    "lat": 47.4649,
+    "lon": -94.757,
+    "detected": "2026-12-26T18:55:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 5.48,
+    "day": true,
+    "region": "voya"
+   },
+   {
+    "lat": 47.5077,
+    "lon": -94.7827,
+    "detected": "2026-12-26T18:55:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 3.17,
+    "day": true,
+    "region": "voya"
+   },
+   {
+    "lat": 47.643,
+    "lon": -101.7181,
+    "detected": "2026-12-26T18:55:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 8.07,
+    "day": true,
+    "region": "thro"
+   },
+   {
+    "lat": 34.1704,
+    "lon": -83.252,
+    "detected": "2026-12-26T18:51:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 3.31,
+    "day": true,
+    "region": "pn"
+   },
+   {
+    "lat": 34.4177,
+    "lon": -85.0601,
+    "detected": "2026-12-26T18:51:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 5.09,
+    "day": true,
+    "region": "pn"
+   },
+   {
+    "lat": 34.5993,
+    "lon": -80.7354,
+    "detected": "2026-12-26T18:51:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 14.19,
+    "day": true,
+    "region": "pn"
+   },
+   {
+    "lat": 37.7421,
+    "lon": -86.0335,
+    "detected": "2026-12-26T18:51:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 2.87,
+    "day": true,
+    "region": "maca"
+   },
+   {
+    "lat": 37.7454,
+    "lon": -86.0342,
+    "detected": "2026-12-26T18:51:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 4.66,
+    "day": true,
+    "region": "maca"
+   },
+   {
+    "lat": 38.1324,
+    "lon": -90.3489,
+    "detected": "2026-12-26T18:51:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 4.0,
+    "day": true,
+    "region": "jeff"
+   },
+   {
+    "lat": 38.7542,
+    "lon": -89.4045,
+    "detected": "2026-12-26T18:51:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 3.42,
+    "day": true,
+    "region": "jeff"
+   },
+   {
+    "lat": 38.9668,
+    "lon": -90.7786,
+    "detected": "2026-12-26T18:51:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 2.33,
+    "day": true,
+    "region": "jeff"
+   },
+   {
+    "lat": 40.4802,
+    "lon": -82.4993,
+    "detected": "2026-12-26T18:51:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 2.61,
+    "day": true,
+    "region": "wvwma"
+   },
+   {
+    "lat": 33.0134,
+    "lon": -79.8816,
+    "detected": "2026-12-26T18:49:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 2.86,
+    "day": true,
+    "region": "cong"
+   },
+   {
+    "lat": 38.5868,
+    "lon": -83.8889,
+    "detected": "2026-12-26T17:56:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 6.46,
+    "day": true,
+    "region": "vsp"
+   },
+   {
+    "lat": 32.849,
+    "lon": -81.9148,
+    "detected": "2026-12-26T17:53:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 34.18,
+    "day": true,
+    "region": "cong"
+   },
    {
     "lat": 19.4036,
     "lon": -155.2793,
@@ -100,6 +410,16 @@
     "region": "wrst"
    },
    {
+    "lat": 33.7138,
+    "lon": -117.7097,
+    "detected": "2026-12-26T09:58:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 1.03,
+    "day": false,
+    "region": "jotr"
+   },
+   {
     "lat": 33.614,
     "lon": -117.8227,
     "detected": "2026-12-26T09:58:00Z",
@@ -140,14 +460,24 @@
     "region": "chis"
    },
    {
-    "lat": 33.7138,
-    "lon": -117.7097,
-    "detected": "2026-12-26T09:58:00Z",
+    "lat": 33.7932,
+    "lon": -117.4726,
+    "detected": "2026-12-26T09:56:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
-    "frp": 1.03,
+    "frp": 1.72,
     "day": false,
     "region": "jotr"
+   },
+   {
+    "lat": 33.4144,
+    "lon": -110.8619,
+    "detected": "2026-12-26T09:56:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 9.37,
+    "day": false,
+    "region": "sagu"
    },
    {
     "lat": 34.1526,
@@ -168,26 +498,6 @@
     "frp": 2.37,
     "day": false,
     "region": "chis"
-   },
-   {
-    "lat": 33.7932,
-    "lon": -117.4726,
-    "detected": "2026-12-26T09:56:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 1.72,
-    "day": false,
-    "region": "jotr"
-   },
-   {
-    "lat": 33.4144,
-    "lon": -110.8619,
-    "detected": "2026-12-26T09:56:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 9.37,
-    "day": false,
-    "region": "sagu"
    },
    {
     "lat": 35.5177,
@@ -218,76 +528,6 @@
     "frp": 0.94,
     "day": false,
     "region": "thro"
-   },
-   {
-    "lat": 33.8208,
-    "lon": -118.2465,
-    "detected": "2026-12-26T09:13:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 2.15,
-    "day": false,
-    "region": "chis"
-   },
-   {
-    "lat": 33.8526,
-    "lon": -118.3355,
-    "detected": "2026-12-26T09:13:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.88,
-    "day": false,
-    "region": "chis"
-   },
-   {
-    "lat": 33.8527,
-    "lon": -118.3344,
-    "detected": "2026-12-26T09:13:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.75,
-    "day": false,
-    "region": "chis"
-   },
-   {
-    "lat": 34.1549,
-    "lon": -118.197,
-    "detected": "2026-12-26T09:13:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.03,
-    "day": false,
-    "region": "chis"
-   },
-   {
-    "lat": 34.1554,
-    "lon": -118.1968,
-    "detected": "2026-12-26T09:13:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.51,
-    "day": false,
-    "region": "chis"
-   },
-   {
-    "lat": 34.3362,
-    "lon": -118.5221,
-    "detected": "2026-12-26T09:13:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.28,
-    "day": false,
-    "region": "chis"
-   },
-   {
-    "lat": 34.4322,
-    "lon": -118.6454,
-    "detected": "2026-12-26T09:13:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.27,
-    "day": false,
-    "region": "chis"
    },
    {
     "lat": 32.5999,
@@ -378,16 +618,6 @@
     "frp": 2.39,
     "day": false,
     "region": "sagu"
-   },
-   {
-    "lat": 35.519,
-    "lon": -113.3126,
-    "detected": "2026-12-26T09:13:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.78,
-    "day": false,
-    "region": "grca"
    },
    {
     "lat": 31.2685,
@@ -490,6 +720,86 @@
     "region": "cave"
    },
    {
+    "lat": 33.8208,
+    "lon": -118.2465,
+    "detected": "2026-12-26T09:13:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 2.15,
+    "day": false,
+    "region": "chis"
+   },
+   {
+    "lat": 33.8526,
+    "lon": -118.3355,
+    "detected": "2026-12-26T09:13:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.88,
+    "day": false,
+    "region": "chis"
+   },
+   {
+    "lat": 33.8527,
+    "lon": -118.3344,
+    "detected": "2026-12-26T09:13:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.75,
+    "day": false,
+    "region": "chis"
+   },
+   {
+    "lat": 34.1549,
+    "lon": -118.197,
+    "detected": "2026-12-26T09:13:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.03,
+    "day": false,
+    "region": "chis"
+   },
+   {
+    "lat": 34.1554,
+    "lon": -118.1968,
+    "detected": "2026-12-26T09:13:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.51,
+    "day": false,
+    "region": "chis"
+   },
+   {
+    "lat": 34.3362,
+    "lon": -118.5221,
+    "detected": "2026-12-26T09:13:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.28,
+    "day": false,
+    "region": "chis"
+   },
+   {
+    "lat": 34.4322,
+    "lon": -118.6454,
+    "detected": "2026-12-26T09:13:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.27,
+    "day": false,
+    "region": "chis"
+   },
+   {
+    "lat": 35.519,
+    "lon": -113.3126,
+    "detected": "2026-12-26T09:13:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.78,
+    "day": false,
+    "region": "grca"
+   },
+   {
     "lat": 47.4599,
     "lon": -103.1728,
     "detected": "2026-12-26T09:11:00Z",
@@ -568,16 +878,6 @@
     "frp": 0.72,
     "day": false,
     "region": "thro"
-   },
-   {
-    "lat": 33.4182,
-    "lon": -110.863,
-    "detected": "2026-12-26T08:15:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 1.93,
-    "day": false,
-    "region": "sagu"
    },
    {
     "lat": 31.0848,
@@ -680,46 +980,6 @@
     "region": "ever"
    },
    {
-    "lat": 33.0126,
-    "lon": -79.8864,
-    "detected": "2026-12-26T07:33:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.01,
-    "day": false,
-    "region": "cong"
-   },
-   {
-    "lat": 33.0162,
-    "lon": -79.8854,
-    "detected": "2026-12-26T07:33:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 3.2,
-    "day": false,
-    "region": "cong"
-   },
-   {
-    "lat": 34.8399,
-    "lon": -79.7408,
-    "detected": "2026-12-26T07:33:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 2.65,
-    "day": false,
-    "region": "cong"
-   },
-   {
-    "lat": 33.6239,
-    "lon": -93.6565,
-    "detected": "2026-12-26T07:33:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.52,
-    "day": false,
-    "region": "hosp"
-   },
-   {
     "lat": 34.132,
     "lon": -84.0348,
     "detected": "2026-12-26T07:33:00Z",
@@ -780,16 +1040,6 @@
     "region": "pn"
    },
    {
-    "lat": 36.3312,
-    "lon": -79.8285,
-    "detected": "2026-12-26T07:33:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.35,
-    "day": false,
-    "region": "blri"
-   },
-   {
     "lat": 36.8444,
     "lon": -85.7353,
     "detected": "2026-12-26T07:33:00Z",
@@ -830,6 +1080,76 @@
     "region": "maca"
    },
    {
+    "lat": 38.837,
+    "lon": -90.0632,
+    "detected": "2026-12-26T07:33:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 2.34,
+    "day": false,
+    "region": "jeff"
+   },
+   {
+    "lat": 33.0126,
+    "lon": -79.8864,
+    "detected": "2026-12-26T07:33:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.01,
+    "day": false,
+    "region": "cong"
+   },
+   {
+    "lat": 33.0162,
+    "lon": -79.8854,
+    "detected": "2026-12-26T07:33:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 3.2,
+    "day": false,
+    "region": "cong"
+   },
+   {
+    "lat": 34.8399,
+    "lon": -79.7408,
+    "detected": "2026-12-26T07:33:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 2.65,
+    "day": false,
+    "region": "cong"
+   },
+   {
+    "lat": 38.836,
+    "lon": -84.2392,
+    "detected": "2026-12-26T07:33:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 2.29,
+    "day": false,
+    "region": "vsp"
+   },
+   {
+    "lat": 33.6239,
+    "lon": -93.6565,
+    "detected": "2026-12-26T07:33:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.52,
+    "day": false,
+    "region": "hosp"
+   },
+   {
+    "lat": 36.3312,
+    "lon": -79.8285,
+    "detected": "2026-12-26T07:33:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.35,
+    "day": false,
+    "region": "blri"
+   },
+   {
     "lat": 37.2335,
     "lon": -82.0394,
     "detected": "2026-12-26T07:33:00Z",
@@ -860,64 +1180,54 @@
     "region": "gwnf"
    },
    {
-    "lat": 38.836,
-    "lon": -84.2392,
-    "detected": "2026-12-26T07:33:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 2.29,
-    "day": false,
-    "region": "vsp"
-   },
-   {
-    "lat": 38.837,
-    "lon": -90.0632,
-    "detected": "2026-12-26T07:33:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 2.34,
-    "day": false,
-    "region": "jeff"
-   },
-   {
-    "lat": 41.4538,
-    "lon": -81.6765,
+    "lat": 40.3055,
+    "lon": -79.8796,
     "detected": "2026-12-26T07:30:00Z",
     "source": "VIIRS_NOAA20",
     "confidence": "n",
-    "frp": 3.45,
+    "frp": 1.97,
     "day": false,
-    "region": "cuva"
+    "region": "wvwma"
    },
    {
-    "lat": 41.4643,
-    "lon": -81.6783,
+    "lat": 40.3929,
+    "lon": -79.8506,
     "detected": "2026-12-26T07:30:00Z",
     "source": "VIIRS_NOAA20",
     "confidence": "n",
-    "frp": 3.2,
+    "frp": 7.76,
     "day": false,
-    "region": "cuva"
+    "region": "wvwma"
    },
    {
-    "lat": 41.751,
-    "lon": -81.2869,
+    "lat": 40.3937,
+    "lon": -79.8553,
     "detected": "2026-12-26T07:30:00Z",
     "source": "VIIRS_NOAA20",
     "confidence": "n",
-    "frp": 0.54,
+    "frp": 7.76,
     "day": false,
-    "region": "cuva"
+    "region": "wvwma"
    },
    {
-    "lat": 38.7782,
-    "lon": -79.396,
+    "lat": 40.3978,
+    "lon": -79.859,
     "detected": "2026-12-26T07:30:00Z",
     "source": "VIIRS_NOAA20",
     "confidence": "n",
-    "frp": 1.01,
+    "frp": 2.72,
     "day": false,
-    "region": "gwnf"
+    "region": "wvwma"
+   },
+   {
+    "lat": 40.8909,
+    "lon": -77.7103,
+    "detected": "2026-12-26T07:30:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.81,
+    "day": false,
+    "region": "wvwma"
    },
    {
     "lat": 39.4688,
@@ -980,6 +1290,46 @@
     "region": "vsp"
    },
    {
+    "lat": 41.4538,
+    "lon": -81.6765,
+    "detected": "2026-12-26T07:30:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 3.45,
+    "day": false,
+    "region": "cuva"
+   },
+   {
+    "lat": 41.4643,
+    "lon": -81.6783,
+    "detected": "2026-12-26T07:30:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 3.2,
+    "day": false,
+    "region": "cuva"
+   },
+   {
+    "lat": 41.751,
+    "lon": -81.2869,
+    "detected": "2026-12-26T07:30:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 0.54,
+    "day": false,
+    "region": "cuva"
+   },
+   {
+    "lat": 38.7782,
+    "lon": -79.396,
+    "detected": "2026-12-26T07:30:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.01,
+    "day": false,
+    "region": "gwnf"
+   },
+   {
     "lat": 39.3346,
     "lon": -81.3627,
     "detected": "2026-12-26T07:30:00Z",
@@ -1008,66 +1358,6 @@
     "frp": 1.19,
     "day": false,
     "region": "pot"
-   },
-   {
-    "lat": 40.3055,
-    "lon": -79.8796,
-    "detected": "2026-12-26T07:30:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.97,
-    "day": false,
-    "region": "wvwma"
-   },
-   {
-    "lat": 40.3929,
-    "lon": -79.8506,
-    "detected": "2026-12-26T07:30:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 7.76,
-    "day": false,
-    "region": "wvwma"
-   },
-   {
-    "lat": 40.3937,
-    "lon": -79.8553,
-    "detected": "2026-12-26T07:30:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 7.76,
-    "day": false,
-    "region": "wvwma"
-   },
-   {
-    "lat": 40.3978,
-    "lon": -79.859,
-    "detected": "2026-12-26T07:30:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 2.72,
-    "day": false,
-    "region": "wvwma"
-   },
-   {
-    "lat": 40.8909,
-    "lon": -77.7103,
-    "detected": "2026-12-26T07:30:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.81,
-    "day": false,
-    "region": "wvwma"
-   },
-   {
-    "lat": 33.0136,
-    "lon": -79.8835,
-    "detected": "2026-12-26T06:33:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 11.1,
-    "day": false,
-    "region": "cong"
    },
    {
     "lat": 35.5055,
@@ -1150,6 +1440,16 @@
     "region": "pot"
    },
    {
+    "lat": 33.7918,
+    "lon": -117.4742,
+    "detected": "2026-12-25T20:53:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.46,
+    "day": true,
+    "region": "jotr"
+   },
+   {
     "lat": 34.1542,
     "lon": -118.1915,
     "detected": "2026-12-25T20:53:00Z",
@@ -1168,36 +1468,6 @@
     "frp": 2.58,
     "day": true,
     "region": "chis"
-   },
-   {
-    "lat": 33.7918,
-    "lon": -117.4742,
-    "detected": "2026-12-25T20:53:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.46,
-    "day": true,
-    "region": "jotr"
-   },
-   {
-    "lat": 33.7467,
-    "lon": -91.9956,
-    "detected": "2026-12-25T19:55:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 3.97,
-    "day": true,
-    "region": "hosp"
-   },
-   {
-    "lat": 32.9539,
-    "lon": -105.3265,
-    "detected": "2026-12-25T19:55:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 3.46,
-    "day": true,
-    "region": "whsa"
    },
    {
     "lat": 35.5341,
@@ -1240,6 +1510,26 @@
     "region": "deva"
    },
    {
+    "lat": 33.7467,
+    "lon": -91.9956,
+    "detected": "2026-12-25T19:55:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 3.97,
+    "day": true,
+    "region": "hosp"
+   },
+   {
+    "lat": 32.9539,
+    "lon": -105.3265,
+    "detected": "2026-12-25T19:55:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 3.46,
+    "day": true,
+    "region": "whsa"
+   },
+   {
     "lat": 32.5966,
     "lon": -111.6811,
     "detected": "2026-12-25T19:53:00Z",
@@ -1248,26 +1538,6 @@
     "frp": 5.47,
     "day": true,
     "region": "sagu"
-   },
-   {
-    "lat": 40.7502,
-    "lon": -81.438,
-    "detected": "2026-12-25T19:12:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 2.07,
-    "day": true,
-    "region": "cuva"
-   },
-   {
-    "lat": 41.4493,
-    "lon": -81.6757,
-    "detected": "2026-12-25T19:12:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 3.08,
-    "day": true,
-    "region": "cuva"
    },
    {
     "lat": 38.0003,
@@ -1310,6 +1580,26 @@
     "region": "wvwma"
    },
    {
+    "lat": 40.7502,
+    "lon": -81.438,
+    "detected": "2026-12-25T19:12:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 2.07,
+    "day": true,
+    "region": "cuva"
+   },
+   {
+    "lat": 41.4493,
+    "lon": -81.6757,
+    "detected": "2026-12-25T19:12:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 3.08,
+    "day": true,
+    "region": "cuva"
+   },
+   {
     "lat": 33.7472,
     "lon": -91.9913,
     "detected": "2026-12-25T19:10:00Z",
@@ -1340,14 +1630,14 @@
     "region": "hosp"
    },
    {
-    "lat": 35.094,
-    "lon": -92.1905,
+    "lat": 40.3938,
+    "lon": -79.8578,
     "detected": "2026-12-25T18:13:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
-    "frp": 5.8,
+    "frp": 7.33,
     "day": true,
-    "region": "hosp"
+    "region": "wvwma"
    },
    {
     "lat": 39.4849,
@@ -1360,14 +1650,14 @@
     "region": "vsp"
    },
    {
-    "lat": 40.3938,
-    "lon": -79.8578,
+    "lat": 35.094,
+    "lon": -92.1905,
     "detected": "2026-12-25T18:13:00Z",
     "source": "VIIRS_NOAA21",
     "confidence": "n",
-    "frp": 7.33,
+    "frp": 5.8,
     "day": true,
-    "region": "wvwma"
+    "region": "hosp"
    },
    {
     "lat": 41.6146,
@@ -1480,6 +1770,26 @@
     "region": "havo"
    },
    {
+    "lat": 33.7143,
+    "lon": -117.7117,
+    "detected": "2026-12-25T10:17:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 1.31,
+    "day": false,
+    "region": "jotr"
+   },
+   {
+    "lat": 34.6205,
+    "lon": -117.098,
+    "detected": "2026-12-25T10:17:00Z",
+    "source": "VIIRS_NOAA21",
+    "confidence": "n",
+    "frp": 1.39,
+    "day": false,
+    "region": "jotr"
+   },
+   {
     "lat": 33.819,
     "lon": -118.2442,
     "detected": "2026-12-25T10:17:00Z",
@@ -1518,26 +1828,6 @@
     "frp": 0.89,
     "day": false,
     "region": "chis"
-   },
-   {
-    "lat": 33.7143,
-    "lon": -117.7117,
-    "detected": "2026-12-25T10:17:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 1.31,
-    "day": false,
-    "region": "jotr"
-   },
-   {
-    "lat": 34.6205,
-    "lon": -117.098,
-    "detected": "2026-12-25T10:17:00Z",
-    "source": "VIIRS_NOAA21",
-    "confidence": "n",
-    "frp": 1.39,
-    "day": false,
-    "region": "jotr"
    },
    {
     "lat": 46.976,
@@ -1598,46 +1888,6 @@
     "frp": 0.43,
     "day": false,
     "region": "jotr"
-   },
-   {
-    "lat": 34.0353,
-    "lon": -118.1063,
-    "detected": "2026-12-25T09:32:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 0.6,
-    "day": false,
-    "region": "chis"
-   },
-   {
-    "lat": 34.1544,
-    "lon": -118.1965,
-    "detected": "2026-12-25T09:32:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.93,
-    "day": false,
-    "region": "chis"
-   },
-   {
-    "lat": 34.3357,
-    "lon": -118.5213,
-    "detected": "2026-12-25T09:32:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 2.11,
-    "day": false,
-    "region": "chis"
-   },
-   {
-    "lat": 34.432,
-    "lon": -118.6474,
-    "detected": "2026-12-25T09:32:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.29,
-    "day": false,
-    "region": "chis"
    },
    {
     "lat": 34.6076,
@@ -1778,6 +2028,46 @@
     "frp": 0.48,
     "day": false,
     "region": "cave"
+   },
+   {
+    "lat": 34.0353,
+    "lon": -118.1063,
+    "detected": "2026-12-25T09:32:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 0.6,
+    "day": false,
+    "region": "chis"
+   },
+   {
+    "lat": 34.1544,
+    "lon": -118.1965,
+    "detected": "2026-12-25T09:32:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.93,
+    "day": false,
+    "region": "chis"
+   },
+   {
+    "lat": 34.3357,
+    "lon": -118.5213,
+    "detected": "2026-12-25T09:32:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 2.11,
+    "day": false,
+    "region": "chis"
+   },
+   {
+    "lat": 34.432,
+    "lon": -118.6474,
+    "detected": "2026-12-25T09:32:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.29,
+    "day": false,
+    "region": "chis"
    },
    {
     "lat": 42.6855,
@@ -1980,26 +2270,6 @@
     "region": "hosp"
    },
    {
-    "lat": 33.769,
-    "lon": -81.7635,
-    "detected": "2026-12-25T07:50:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.73,
-    "day": false,
-    "region": "cong"
-   },
-   {
-    "lat": 33.9644,
-    "lon": -81.0541,
-    "detected": "2026-12-25T07:50:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.45,
-    "day": false,
-    "region": "cong"
-   },
-   {
     "lat": 35.5022,
     "lon": -80.3311,
     "detected": "2026-12-25T07:50:00Z",
@@ -2038,16 +2308,6 @@
     "frp": 0.84,
     "day": false,
     "region": "maca"
-   },
-   {
-    "lat": 38.836,
-    "lon": -84.2379,
-    "detected": "2026-12-25T07:50:00Z",
-    "source": "VIIRS_NOAA20",
-    "confidence": "n",
-    "frp": 1.73,
-    "day": false,
-    "region": "vsp"
    },
    {
     "lat": 37.9675,
@@ -2148,6 +2408,36 @@
     "frp": 1.01,
     "day": false,
     "region": "jeff"
+   },
+   {
+    "lat": 33.769,
+    "lon": -81.7635,
+    "detected": "2026-12-25T07:50:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.73,
+    "day": false,
+    "region": "cong"
+   },
+   {
+    "lat": 33.9644,
+    "lon": -81.0541,
+    "detected": "2026-12-25T07:50:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.45,
+    "day": false,
+    "region": "cong"
+   },
+   {
+    "lat": 38.836,
+    "lon": -84.2379,
+    "detected": "2026-12-25T07:50:00Z",
+    "source": "VIIRS_NOAA20",
+    "confidence": "n",
+    "frp": 1.73,
+    "day": false,
+    "region": "vsp"
    },
    {
     "lat": 40.926,
@@ -2794,7 +3084,7 @@
  "air": {
   "status": "ok",
   "sources": {
-   "airnow": "key refused (HTTP 410), stopped (0 readings; 185 of 340 centers due this run)",
+   "airnow": "key refused (HTTP 410), stopped (0 readings; 81 of 340 centers due this run)",
    "open-meteo": "ok (340 of 340 centers)"
   },
   "observations": [
@@ -2808,10 +3098,10 @@
     "lat": 38.8,
     "lon": -78.28,
     "pollutant": "O3",
-    "aqi": 26,
+    "aqi": 31,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Shenandoah NP central",
@@ -2822,11 +3112,11 @@
     "source": "open-meteo",
     "lat": 38.53,
     "lon": -78.44,
-    "pollutant": "PM2.5",
-    "aqi": 24,
+    "pollutant": "O3",
+    "aqi": 28,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Shenandoah NP south",
@@ -2837,11 +3127,11 @@
     "source": "open-meteo",
     "lat": 38.2,
     "lon": -78.75,
-    "pollutant": "PM2.5",
-    "aqi": 27,
+    "pollutant": "O3",
+    "aqi": 29,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Lee district",
@@ -2853,10 +3143,10 @@
     "lat": 38.88,
     "lon": -78.5,
     "pollutant": "O3",
-    "aqi": 26,
+    "aqi": 31,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "North River district",
@@ -2868,10 +3158,10 @@
     "lat": 38.4,
     "lon": -79.12,
     "pollutant": "O3",
-    "aqi": 29,
+    "aqi": 34,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Glenwood-Pedlar district",
@@ -2882,11 +3172,11 @@
     "source": "open-meteo",
     "lat": 37.75,
     "lon": -79.25,
-    "pollutant": "PM2.5",
-    "aqi": 26,
+    "pollutant": "O3",
+    "aqi": 30,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Eastern Divide (Roanoke and Blacksburg)",
@@ -2897,11 +3187,11 @@
     "source": "open-meteo",
     "lat": 37.27,
     "lon": -80.05,
-    "pollutant": "PM2.5",
-    "aqi": 26,
+    "pollutant": "O3",
+    "aqi": 30,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Warm Springs district",
@@ -2913,10 +3203,10 @@
     "lat": 38.05,
     "lon": -79.83,
     "pollutant": "O3",
-    "aqi": 31,
+    "aqi": 36,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "James River district",
@@ -2927,11 +3217,11 @@
     "source": "open-meteo",
     "lat": 37.78,
     "lon": -79.95,
-    "pollutant": "PM2.5",
-    "aqi": 27,
+    "pollutant": "O3",
+    "aqi": 32,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Mount Rogers and Grayson Highlands",
@@ -2943,10 +3233,10 @@
     "lat": 36.66,
     "lon": -81.5,
     "pollutant": "O3",
-    "aqi": 31,
+    "aqi": 37,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Blue Ridge Parkway, Rocky Knob",
@@ -2958,10 +3248,10 @@
     "lat": 36.8,
     "lon": -80.3,
     "pollutant": "O3",
-    "aqi": 27,
+    "aqi": 33,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Blue Ridge Parkway, Fancy Gap and Cumberland Knob",
@@ -2973,10 +3263,10 @@
     "lat": 36.62,
     "lon": -80.8,
     "pollutant": "O3",
-    "aqi": 26,
+    "aqi": 32,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Great Falls and Washington",
@@ -2988,10 +3278,10 @@
     "lat": 38.998,
     "lon": -77.249,
     "pollutant": "PM2.5",
-    "aqi": 44,
+    "aqi": 48,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Harpers Ferry",
@@ -3003,10 +3293,10 @@
     "lat": 39.325,
     "lon": -77.739,
     "pollutant": "PM2.5",
-    "aqi": 28,
+    "aqi": 30,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Catoctin Mountain",
@@ -3021,7 +3311,7 @@
     "aqi": 29,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Prince William Forest",
@@ -3033,10 +3323,10 @@
     "lat": 38.576,
     "lon": -77.343,
     "pollutant": "O3",
-    "aqi": 23,
+    "aqi": 28,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "C&O Canal at Hancock",
@@ -3051,7 +3341,7 @@
     "aqi": 29,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "C&O Canal at Cumberland",
@@ -3063,10 +3353,10 @@
     "lat": 39.65,
     "lon": -78.76,
     "pollutant": "O3",
-    "aqi": 30,
+    "aqi": 33,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Dolly Sods and Canaan",
@@ -3078,10 +3368,10 @@
     "lat": 39.07,
     "lon": -79.38,
     "pollutant": "O3",
-    "aqi": 33,
+    "aqi": 36,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Spruce Knob",
@@ -3093,10 +3383,10 @@
     "lat": 38.7,
     "lon": -79.53,
     "pollutant": "O3",
-    "aqi": 36,
+    "aqi": 39,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Cranberry and Greenbrier",
@@ -3108,10 +3398,10 @@
     "lat": 38.22,
     "lon": -80.26,
     "pollutant": "O3",
-    "aqi": 34,
+    "aqi": 38,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Southern Monongahela",
@@ -3123,10 +3413,10 @@
     "lat": 37.95,
     "lon": -80.25,
     "pollutant": "O3",
-    "aqi": 33,
+    "aqi": 37,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Sugarlands and Newfound Gap",
@@ -3138,10 +3428,10 @@
     "lat": 35.69,
     "lon": -83.45,
     "pollutant": "O3",
-    "aqi": 27,
+    "aqi": 37,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Deep Creek and Fontana",
@@ -3153,10 +3443,10 @@
     "lat": 35.46,
     "lon": -83.44,
     "pollutant": "O3",
-    "aqi": 27,
+    "aqi": 37,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Cades Cove",
@@ -3167,11 +3457,11 @@
     "source": "open-meteo",
     "lat": 35.6,
     "lon": -83.81,
-    "pollutant": "PM2.5",
-    "aqi": 26,
+    "pollutant": "O3",
+    "aqi": 34,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Cataloochee and Big Creek",
@@ -3183,10 +3473,10 @@
     "lat": 35.68,
     "lon": -83.1,
     "pollutant": "O3",
-    "aqi": 30,
+    "aqi": 39,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "New River Gorge north",
@@ -3198,10 +3488,10 @@
     "lat": 38.12,
     "lon": -81,
     "pollutant": "O3",
-    "aqi": 32,
+    "aqi": 37,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "New River Gorge middle",
@@ -3213,10 +3503,10 @@
     "lat": 37.9,
     "lon": -80.95,
     "pollutant": "O3",
-    "aqi": 32,
+    "aqi": 37,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "New River Gorge south",
@@ -3228,10 +3518,10 @@
     "lat": 37.62,
     "lon": -81,
     "pollutant": "O3",
-    "aqi": 31,
+    "aqi": 36,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Pisgah district near Brevard",
@@ -3242,11 +3532,11 @@
     "source": "open-meteo",
     "lat": 35.28,
     "lon": -82.75,
-    "pollutant": "PM2.5",
-    "aqi": 28,
+    "pollutant": "O3",
+    "aqi": 36,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Black Balsam and Shining Rock",
@@ -3257,11 +3547,11 @@
     "source": "open-meteo",
     "lat": 35.325,
     "lon": -82.875,
-    "pollutant": "PM2.5",
-    "aqi": 28,
+    "pollutant": "O3",
+    "aqi": 36,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Parkway near Asheville",
@@ -3273,10 +3563,10 @@
     "lat": 35.62,
     "lon": -82.5,
     "pollutant": "PM2.5",
-    "aqi": 51,
-    "category": "Moderate",
-    "level": 2,
-    "observed": "2026-12-26 12:00 local"
+    "aqi": 49,
+    "category": "Good",
+    "level": 1,
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Craggy Gardens",
@@ -3288,10 +3578,10 @@
     "lat": 35.7,
     "lon": -82.38,
     "pollutant": "PM2.5",
-    "aqi": 51,
-    "category": "Moderate",
-    "level": 2,
-    "observed": "2026-12-26 12:00 local"
+    "aqi": 49,
+    "category": "Good",
+    "level": 1,
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Mount Mitchell and the Black Mountains",
@@ -3303,10 +3593,10 @@
     "lat": 35.765,
     "lon": -82.265,
     "pollutant": "PM2.5",
-    "aqi": 51,
-    "category": "Moderate",
-    "level": 2,
-    "observed": "2026-12-26 12:00 local"
+    "aqi": 49,
+    "category": "Good",
+    "level": 1,
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Roan Highlands at Carvers Gap",
@@ -3318,10 +3608,10 @@
     "lat": 36.106,
     "lon": -82.109,
     "pollutant": "O3",
-    "aqi": 32,
+    "aqi": 38,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Linville Gorge and Grandfather",
@@ -3333,10 +3623,10 @@
     "lat": 35.9,
     "lon": -81.9,
     "pollutant": "O3",
-    "aqi": 32,
+    "aqi": 38,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Hot Springs and Max Patch",
@@ -3348,10 +3638,10 @@
     "lat": 35.89,
     "lon": -82.82,
     "pollutant": "PM2.5",
-    "aqi": 40,
+    "aqi": 37,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Panthertown and Highlands",
@@ -3362,11 +3652,11 @@
     "source": "open-meteo",
     "lat": 35.19,
     "lon": -83,
-    "pollutant": "PM2.5",
-    "aqi": 28,
+    "pollutant": "O3",
+    "aqi": 36,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Wayah Bald and Standing Indian",
@@ -3378,10 +3668,10 @@
     "lat": 35.15,
     "lon": -83.55,
     "pollutant": "O3",
-    "aqi": 30,
+    "aqi": 38,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    },
    {
     "area": "Joyce Kilmer and the Cheoah district",
@@ -3393,10 +3683,10 @@
     "lat": 35.37,
     "lon": -83.95,
     "pollutant": "O3",
-    "aqi": 28,
+    "aqi": 36,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 12:00 local"
+    "observed": "2026-12-26 17:00 local"
    }
   ],
   "forecasts": [
@@ -3424,7 +3714,7 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 55,
+    "aqi": 54,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -3454,7 +3744,7 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 53,
+    "aqi": 52,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -3484,7 +3774,7 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 59,
+    "aqi": 58,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -3514,7 +3804,7 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 55,
+    "aqi": 54,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -3544,7 +3834,7 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 50,
+    "aqi": 47,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -3559,7 +3849,7 @@
     "source": "open-meteo",
     "date": "2026-12-26",
     "pollutant": "O3",
-    "aqi": 31,
+    "aqi": 30,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -3574,9 +3864,9 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 53,
-    "category": "Moderate",
-    "level": 2,
+    "aqi": 50,
+    "category": "Good",
+    "level": 1,
     "actionDay": false,
     "discussion": ""
    },
@@ -3604,7 +3894,7 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 59,
+    "aqi": 58,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -3634,7 +3924,7 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 49,
+    "aqi": 46,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -3679,7 +3969,7 @@
     "source": "open-meteo",
     "date": "2026-12-26",
     "pollutant": "O3",
-    "aqi": 37,
+    "aqi": 38,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -3694,6 +3984,36 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
+    "aqi": 39,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Blue Ridge Parkway, Rocky Knob",
+    "state": "VA",
+    "near": "blri-rocky-knob",
+    "side": "park",
+    "region": "blri",
+    "source": "open-meteo",
+    "date": "2026-12-26",
+    "pollutant": "O3",
+    "aqi": 33,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Blue Ridge Parkway, Rocky Knob",
+    "state": "VA",
+    "near": "blri-rocky-knob",
+    "side": "park",
+    "region": "blri",
+    "source": "open-meteo",
+    "date": "2026-12-27",
+    "pollutant": "PM2.5",
     "aqi": 43,
     "category": "Good",
     "level": 1,
@@ -3701,36 +4021,6 @@
     "discussion": ""
    },
    {
-    "area": "Blue Ridge Parkway, Rocky Knob",
-    "state": "VA",
-    "near": "blri-rocky-knob",
-    "side": "park",
-    "region": "blri",
-    "source": "open-meteo",
-    "date": "2026-12-26",
-    "pollutant": "O3",
-    "aqi": 33,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Blue Ridge Parkway, Rocky Knob",
-    "state": "VA",
-    "near": "blri-rocky-knob",
-    "side": "park",
-    "region": "blri",
-    "source": "open-meteo",
-    "date": "2026-12-27",
-    "pollutant": "PM2.5",
-    "aqi": 51,
-    "category": "Moderate",
-    "level": 2,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
     "area": "Blue Ridge Parkway, Fancy Gap and Cumberland Knob",
     "state": "VA",
     "near": "blri-fancy-gap",
@@ -3754,9 +4044,9 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 52,
-    "category": "Moderate",
-    "level": 2,
+    "aqi": 50,
+    "category": "Good",
+    "level": 1,
     "actionDay": false,
     "discussion": ""
    },
@@ -3769,9 +4059,9 @@
     "source": "open-meteo",
     "date": "2026-12-26",
     "pollutant": "PM2.5",
-    "aqi": 50,
-    "category": "Good",
-    "level": 1,
+    "aqi": 51,
+    "category": "Moderate",
+    "level": 2,
     "actionDay": false,
     "discussion": ""
    },
@@ -3814,7 +4104,7 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 66,
+    "aqi": 65,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -3844,7 +4134,7 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 70,
+    "aqi": 68,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -3874,7 +4164,7 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 45,
+    "aqi": 42,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -3889,7 +4179,7 @@
     "source": "open-meteo",
     "date": "2026-12-26",
     "pollutant": "PM2.5",
-    "aqi": 38,
+    "aqi": 37,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -3904,7 +4194,7 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 75,
+    "aqi": 74,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -3918,7 +4208,7 @@
     "region": "pot",
     "source": "open-meteo",
     "date": "2026-12-26",
-    "pollutant": "O3",
+    "pollutant": "PM2.5",
     "aqi": 34,
     "category": "Good",
     "level": 1,
@@ -3934,7 +4224,7 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 62,
+    "aqi": 63,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -3964,7 +4254,7 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 53,
+    "aqi": 52,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -4009,7 +4299,7 @@
     "source": "open-meteo",
     "date": "2026-12-26",
     "pollutant": "O3",
-    "aqi": 39,
+    "aqi": 38,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -4024,7 +4314,7 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 47,
+    "aqi": 41,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -4039,7 +4329,7 @@
     "source": "open-meteo",
     "date": "2026-12-26",
     "pollutant": "O3",
-    "aqi": 38,
+    "aqi": 37,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -4054,7 +4344,7 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 48,
+    "aqi": 46,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -4083,8 +4373,8 @@
     "region": "gs",
     "source": "open-meteo",
     "date": "2026-12-27",
-    "pollutant": "PM2.5",
-    "aqi": 43,
+    "pollutant": "O3",
+    "aqi": 35,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -4113,8 +4403,8 @@
     "region": "gs",
     "source": "open-meteo",
     "date": "2026-12-27",
-    "pollutant": "PM2.5",
-    "aqi": 43,
+    "pollutant": "O3",
+    "aqi": 35,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -4144,7 +4434,7 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 46,
+    "aqi": 35,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -4174,7 +4464,7 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 50,
+    "aqi": 41,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -4204,7 +4494,7 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 43,
+    "aqi": 38,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -4234,7 +4524,7 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 43,
+    "aqi": 38,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -4264,9 +4554,9 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 51,
-    "category": "Moderate",
-    "level": 2,
+    "aqi": 45,
+    "category": "Good",
+    "level": 1,
     "actionDay": false,
     "discussion": ""
    },
@@ -4294,9 +4584,9 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 51,
-    "category": "Moderate",
-    "level": 2,
+    "aqi": 49,
+    "category": "Good",
+    "level": 1,
     "actionDay": false,
     "discussion": ""
    },
@@ -4324,6 +4614,21 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
+    "aqi": 49,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Parkway near Asheville",
+    "state": "NC",
+    "near": "asheville",
+    "side": "forest",
+    "region": "pn",
+    "source": "open-meteo",
+    "date": "2026-12-26",
+    "pollutant": "PM2.5",
     "aqi": 51,
     "category": "Moderate",
     "level": 2,
@@ -4337,24 +4642,9 @@
     "side": "forest",
     "region": "pn",
     "source": "open-meteo",
-    "date": "2026-12-26",
-    "pollutant": "PM2.5",
-    "aqi": 52,
-    "category": "Moderate",
-    "level": 2,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Parkway near Asheville",
-    "state": "NC",
-    "near": "asheville",
-    "side": "forest",
-    "region": "pn",
-    "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 58,
+    "aqi": 55,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -4369,7 +4659,7 @@
     "source": "open-meteo",
     "date": "2026-12-26",
     "pollutant": "PM2.5",
-    "aqi": 52,
+    "aqi": 51,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -4384,7 +4674,7 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 58,
+    "aqi": 55,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -4399,7 +4689,7 @@
     "source": "open-meteo",
     "date": "2026-12-26",
     "pollutant": "PM2.5",
-    "aqi": 52,
+    "aqi": 51,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -4414,7 +4704,7 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 58,
+    "aqi": 55,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -4429,7 +4719,7 @@
     "source": "open-meteo",
     "date": "2026-12-26",
     "pollutant": "O3",
-    "aqi": 39,
+    "aqi": 38,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -4444,7 +4734,7 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 46,
+    "aqi": 37,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -4459,7 +4749,7 @@
     "source": "open-meteo",
     "date": "2026-12-26",
     "pollutant": "O3",
-    "aqi": 39,
+    "aqi": 38,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -4474,7 +4764,7 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 46,
+    "aqi": 37,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -4489,7 +4779,7 @@
     "source": "open-meteo",
     "date": "2026-12-26",
     "pollutant": "PM2.5",
-    "aqi": 44,
+    "aqi": 42,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -4504,9 +4794,9 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 54,
-    "category": "Moderate",
-    "level": 2,
+    "aqi": 49,
+    "category": "Good",
+    "level": 1,
     "actionDay": false,
     "discussion": ""
    },
@@ -4534,9 +4824,9 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 51,
-    "category": "Moderate",
-    "level": 2,
+    "aqi": 49,
+    "category": "Good",
+    "level": 1,
     "actionDay": false,
     "discussion": ""
    },
@@ -4564,9 +4854,9 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 52,
-    "category": "Moderate",
-    "level": 2,
+    "aqi": 45,
+    "category": "Good",
+    "level": 1,
     "actionDay": false,
     "discussion": ""
    },
@@ -4594,9 +4884,9 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "PM2.5",
-    "aqi": 51,
-    "category": "Moderate",
-    "level": 2,
+    "aqi": 45,
+    "category": "Good",
+    "level": 1,
     "actionDay": false,
     "discussion": ""
    }
@@ -4606,14 +4896,26 @@
   "status": "ok",
   "park": [
    {
+    "code": "amegfi",
+    "name": "American Goldfinch",
+    "sci": "Spinus tristis",
+    "count": 13,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
+    "notable": false,
+    "near": "Shenandoah NP north"
+   },
+   {
     "code": "amerob",
     "name": "American Robin",
     "sci": "Turdus migratorius",
     "count": 1,
-    "seen": "2026-12-21 10:55",
-    "place": "Shenandoah NP--Front Royal Entrance Station",
-    "lat": 38.905,
-    "lon": -78.193,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
     "near": "Shenandoah NP north"
    },
@@ -4634,48 +4936,48 @@
     "name": "Belted Kingfisher",
     "sci": "Megaceryle alcyon",
     "count": 1,
-    "seen": "2026-12-25 08:00",
-    "place": "Lake Shenandoah",
-    "lat": 38.382,
-    "lon": -78.838,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
-    "near": "Shenandoah NP south"
+    "near": "Shenandoah NP north"
+   },
+   {
+    "code": "blkvul",
+    "name": "Black Vulture",
+    "sci": "Coragyps atratus",
+    "count": 3,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
+    "notable": false,
+    "near": "Shenandoah NP north"
    },
    {
     "code": "brncre",
     "name": "Brown Creeper",
     "sci": "Certhia americana",
-    "count": 3,
-    "seen": "2026-12-21 08:44",
-    "place": "Buzzard's Rock Trail Head",
-    "lat": 38.938,
-    "lon": -78.289,
+    "count": 2,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
     "near": "Shenandoah NP north"
    },
    {
-    "code": "brnthr",
-    "name": "Brown Thrasher",
-    "sci": "Toxostoma rufum",
+    "code": "bnhcow",
+    "name": "Brown-headed Cowbird",
+    "sci": "Molothrus ater",
     "count": 1,
-    "seen": "2026-12-19 13:43",
-    "place": "Boar's Head",
-    "lat": 38.049,
-    "lon": -78.543,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
-    "near": "Shenandoah NP south"
-   },
-   {
-    "code": "cangoo",
-    "name": "Canada Goose",
-    "sci": "Branta canadensis",
-    "count": 4,
-    "seen": "2026-12-25 12:00",
-    "place": "Lickinghole Creek",
-    "lat": 38.06,
-    "lon": -78.668,
-    "notable": false,
-    "near": "Shenandoah NP south"
+    "near": "Shenandoah NP north"
    },
    {
     "code": "comgra",
@@ -4690,14 +4992,26 @@
     "near": "Shenandoah NP south"
    },
    {
+    "code": "commer",
+    "name": "Common Merganser",
+    "sci": "Mergus merganser",
+    "count": 2,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
+    "notable": false,
+    "near": "Shenandoah NP north"
+   },
+   {
     "code": "coohaw",
     "name": "Cooper's Hawk",
     "sci": "Astur cooperii",
-    "count": 2,
-    "seen": "2026-12-21 14:59",
-    "place": "Cedar Creek Battlefield--Morning Attack Trails",
-    "lat": 39.011,
-    "lon": -78.305,
+    "count": 1,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
     "near": "Shenandoah NP north"
    },
@@ -4718,12 +5032,12 @@
     "name": "Eastern Phoebe",
     "sci": "Sayornis phoebe",
     "count": 1,
-    "seen": "2026-12-25 12:00",
-    "place": "Lickinghole Creek",
-    "lat": 38.06,
-    "lon": -78.668,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
-    "near": "Shenandoah NP south"
+    "near": "Shenandoah NP north"
    },
    {
     "code": "fiespa",
@@ -4765,23 +5079,23 @@
     "code": "gockin",
     "name": "Golden-crowned Kinglet",
     "sci": "Regulus satrapa",
-    "count": 1,
-    "seen": "2026-12-25 12:00",
-    "place": "Lickinghole Creek",
-    "lat": 38.06,
-    "lon": -78.668,
+    "count": 4,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
-    "near": "Shenandoah NP south"
+    "near": "Shenandoah NP north"
    },
    {
     "code": "grbher3",
     "name": "Great Blue Heron",
     "sci": "Ardea herodias",
     "count": 2,
-    "seen": "2026-12-20 14:30",
-    "place": "Avtex Fibers Superfund Site Conservancy Park",
-    "lat": 38.914,
-    "lon": -78.21,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
     "near": "Shenandoah NP north"
    },
@@ -4802,24 +5116,12 @@
     "name": "Hermit Thrush",
     "sci": "Catharus guttatus",
     "count": 1,
-    "seen": "2026-12-25 09:19",
-    "place": "Shenandoah NP--Thornton Gap",
-    "lat": 38.66,
-    "lon": -78.32,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
     "near": "Shenandoah NP north"
-   },
-   {
-    "code": "hoomer",
-    "name": "Hooded Merganser",
-    "sci": "Lophodytes cucullatus",
-    "count": 4,
-    "seen": "2026-12-20 14:44",
-    "place": "Verona Hardee's Pond",
-    "lat": 38.192,
-    "lon": -79.001,
-    "notable": false,
-    "near": "Shenandoah NP south"
    },
    {
     "code": "horlar",
@@ -4837,25 +5139,13 @@
     "code": "houfin",
     "name": "House Finch",
     "sci": "Haemorhous mexicanus",
-    "count": 1,
-    "seen": "2026-12-22 08:29",
-    "place": "White House Boat Ramp",
-    "lat": 38.646,
-    "lon": -78.535,
-    "notable": false,
-    "near": "Shenandoah NP central"
-   },
-   {
-    "code": "mallar3",
-    "name": "Mallard",
-    "sci": "Anas platyrhynchos",
     "count": 4,
-    "seen": "2026-12-25 12:00",
-    "place": "Lickinghole Creek",
-    "lat": 38.06,
-    "lon": -78.668,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
-    "near": "Shenandoah NP south"
+    "near": "Shenandoah NP north"
    },
    {
     "code": "merlin",
@@ -4866,6 +5156,18 @@
     "place": "Ralph Dean Recreation Park",
     "lat": 38.651,
     "lon": -78.45,
+    "notable": false,
+    "near": "Shenandoah NP north"
+   },
+   {
+    "code": "moudov",
+    "name": "Mourning Dove",
+    "sci": "Zenaida macroura",
+    "count": 8,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
     "near": "Shenandoah NP north"
    },
@@ -4894,18 +5196,6 @@
     "near": "Shenandoah NP south"
    },
    {
-    "code": "pilwoo",
-    "name": "Pileated Woodpecker",
-    "sci": "Dryocopus pileatus",
-    "count": 1,
-    "seen": "2026-12-25 12:00",
-    "place": "Lickinghole Creek",
-    "lat": 38.06,
-    "lon": -78.668,
-    "notable": false,
-    "near": "Shenandoah NP south"
-   },
-   {
     "code": "rebnut",
     "name": "Red-breasted Nuthatch",
     "sci": "Sitta canadensis",
@@ -4914,6 +5204,18 @@
     "place": "Buzzard's Rock Trail Head",
     "lat": 38.938,
     "lon": -78.289,
+    "notable": false,
+    "near": "Shenandoah NP north"
+   },
+   {
+    "code": "reshaw",
+    "name": "Red-shouldered Hawk",
+    "sci": "Buteo lineatus",
+    "count": 1,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
     "near": "Shenandoah NP north"
    },
@@ -4945,7 +5247,31 @@
     "code": "rocpig",
     "name": "Rock Pigeon",
     "sci": "Columba livia",
-    "count": 3,
+    "count": 10,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
+    "notable": false,
+    "near": "Shenandoah NP north"
+   },
+   {
+    "code": "ruckin",
+    "name": "Ruby-crowned Kinglet",
+    "sci": "Corthylio calendula",
+    "count": 1,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
+    "notable": false,
+    "near": "Shenandoah NP north"
+   },
+   {
+    "code": "swaspa",
+    "name": "Swamp Sparrow",
+    "sci": "Melospiza georgiana",
+    "count": 1,
     "seen": "2026-12-22 08:29",
     "place": "White House Boat Ramp",
     "lat": 38.646,
@@ -4954,28 +5280,16 @@
     "near": "Shenandoah NP central"
    },
    {
-    "code": "sonspa",
-    "name": "Song Sparrow",
-    "sci": "Melospiza melodia",
+    "code": "turvul",
+    "name": "Turkey Vulture",
+    "sci": "Cathartes aura",
     "count": 4,
-    "seen": "2026-12-25 12:00",
-    "place": "Lickinghole Creek",
-    "lat": 38.06,
-    "lon": -78.668,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
-    "near": "Shenandoah NP south"
-   },
-   {
-    "code": "swaspa",
-    "name": "Swamp Sparrow",
-    "sci": "Melospiza georgiana",
-    "count": 2,
-    "seen": "2026-12-25 12:00",
-    "place": "Lickinghole Creek",
-    "lat": 38.06,
-    "lon": -78.668,
-    "notable": false,
-    "near": "Shenandoah NP south"
+    "near": "Shenandoah NP north"
    },
    {
     "code": "whcspa",
@@ -5040,16 +5354,16 @@
   ],
   "forest": [
    {
-    "code": "ambduc",
-    "name": "American Black Duck",
-    "sci": "Anas rubripes",
-    "count": 2,
-    "seen": "2026-12-24 10:02",
-    "place": "Newman Lake",
-    "lat": 38.433,
-    "lon": -78.875,
-    "notable": false,
-    "near": "North River district"
+    "code": "gwfgoo",
+    "name": "Greater White-fronted Goose",
+    "sci": "Anser albifrons",
+    "count": 1,
+    "seen": "2026-12-26 15:39",
+    "place": "Willow Lake",
+    "lat": 37.918,
+    "lon": -79.233,
+    "notable": true,
+    "near": "Glenwood-Pedlar district"
    },
    {
     "code": "y00475",
@@ -5064,16 +5378,40 @@
     "near": "North River district"
    },
    {
+    "code": "amecro",
+    "name": "American Crow",
+    "sci": "Corvus brachyrhynchos",
+    "count": 9,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
+    "notable": false,
+    "near": "Lee district"
+   },
+   {
     "code": "amegfi",
     "name": "American Goldfinch",
     "sci": "Spinus tristis",
-    "count": 1,
-    "seen": "2026-12-25 15:19",
-    "place": "Edith J. Carrier Arboretum",
-    "lat": 38.43,
-    "lon": -78.862,
+    "count": 13,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
-    "near": "North River district"
+    "near": "Lee district"
+   },
+   {
+    "code": "amerob",
+    "name": "American Robin",
+    "sci": "Turdus migratorius",
+    "count": 1,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
+    "notable": false,
+    "near": "Lee district"
    },
    {
     "code": "baleag",
@@ -5092,22 +5430,58 @@
     "name": "Belted Kingfisher",
     "sci": "Megaceryle alcyon",
     "count": 1,
-    "seen": "2026-12-25 08:00",
-    "place": "Lake Shenandoah",
-    "lat": 38.382,
-    "lon": -78.838,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
-    "near": "North River district"
+    "near": "Lee district"
+   },
+   {
+    "code": "blkvul",
+    "name": "Black Vulture",
+    "sci": "Coragyps atratus",
+    "count": 3,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
+    "notable": false,
+    "near": "Lee district"
+   },
+   {
+    "code": "blujay",
+    "name": "Blue Jay",
+    "sci": "Cyanocitta cristata",
+    "count": 4,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
+    "notable": false,
+    "near": "Lee district"
    },
    {
     "code": "brncre",
     "name": "Brown Creeper",
     "sci": "Certhia americana",
-    "count": 3,
-    "seen": "2026-12-21 08:44",
-    "place": "Buzzard's Rock Trail Head",
-    "lat": 38.938,
-    "lon": -78.289,
+    "count": 2,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
+    "notable": false,
+    "near": "Lee district"
+   },
+   {
+    "code": "bnhcow",
+    "name": "Brown-headed Cowbird",
+    "sci": "Molothrus ater",
+    "count": 1,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
     "near": "Lee district"
    },
@@ -5124,28 +5498,28 @@
     "near": "North River district"
    },
    {
-    "code": "cangoo",
-    "name": "Canada Goose",
-    "sci": "Branta canadensis",
-    "count": 20,
-    "seen": "2026-12-25 16:20",
-    "place": "Lake Terrace ",
-    "lat": 38.486,
-    "lon": -78.873,
-    "notable": false,
-    "near": "North River district"
-   },
-   {
     "code": "carchi",
     "name": "Carolina Chickadee",
     "sci": "Poecile carolinensis",
-    "count": 2,
-    "seen": "2026-12-25 15:19",
-    "place": "Edith J. Carrier Arboretum",
-    "lat": 38.43,
-    "lon": -78.862,
+    "count": 8,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
-    "near": "North River district"
+    "near": "Lee district"
+   },
+   {
+    "code": "carwre",
+    "name": "Carolina Wren",
+    "sci": "Thryothorus ludovicianus",
+    "count": 11,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
+    "notable": false,
+    "near": "Lee district"
    },
    {
     "code": "comgra",
@@ -5160,16 +5534,52 @@
     "near": "North River district"
    },
    {
+    "code": "commer",
+    "name": "Common Merganser",
+    "sci": "Mergus merganser",
+    "count": 2,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
+    "notable": false,
+    "near": "Lee district"
+   },
+   {
+    "code": "comrav",
+    "name": "Common Raven",
+    "sci": "Corvus corax",
+    "count": 1,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
+    "notable": false,
+    "near": "Lee district"
+   },
+   {
+    "code": "coohaw",
+    "name": "Cooper's Hawk",
+    "sci": "Astur cooperii",
+    "count": 1,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
+    "notable": false,
+    "near": "Lee district"
+   },
+   {
     "code": "daejun",
     "name": "Dark-eyed Junco",
     "sci": "Junco hyemalis",
-    "count": 2,
-    "seen": "2026-12-25 16:20",
-    "place": "Lake Terrace ",
-    "lat": 38.486,
-    "lon": -78.873,
+    "count": 10,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
-    "near": "North River district"
+    "near": "Lee district"
    },
    {
     "code": "doccor",
@@ -5187,23 +5597,35 @@
     "code": "dowwoo",
     "name": "Downy Woodpecker",
     "sci": "Dryobates pubescens",
-    "count": 2,
-    "seen": "2026-12-25 15:19",
-    "place": "Edith J. Carrier Arboretum",
-    "lat": 38.43,
-    "lon": -78.862,
+    "count": 8,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
-    "near": "North River district"
+    "near": "Lee district"
+   },
+   {
+    "code": "easblu",
+    "name": "Eastern Bluebird",
+    "sci": "Sialia sialis",
+    "count": 14,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
+    "notable": false,
+    "near": "Lee district"
    },
    {
     "code": "easpho",
     "name": "Eastern Phoebe",
     "sci": "Sayornis phoebe",
     "count": 1,
-    "seen": "2026-12-20 08:03",
-    "place": "Luray-Hawksbill Greenway",
-    "lat": 38.671,
-    "lon": -78.457,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
     "near": "Lee district"
    },
@@ -5223,13 +5645,13 @@
     "code": "eursta",
     "name": "European Starling",
     "sci": "Sturnus vulgaris",
-    "count": 3,
-    "seen": "2026-12-25 08:00",
-    "place": "Lake Shenandoah",
-    "lat": 38.382,
-    "lon": -78.838,
+    "count": 40,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
-    "near": "North River district"
+    "near": "Lee district"
    },
    {
     "code": "fiscro",
@@ -5259,11 +5681,11 @@
     "code": "gockin",
     "name": "Golden-crowned Kinglet",
     "sci": "Regulus satrapa",
-    "count": 2,
-    "seen": "2026-12-21 08:44",
-    "place": "Buzzard's Rock Trail Head",
-    "lat": 38.938,
-    "lon": -78.289,
+    "count": 4,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
     "near": "Lee district"
    },
@@ -5271,61 +5693,61 @@
     "code": "grbher3",
     "name": "Great Blue Heron",
     "sci": "Ardea herodias",
-    "count": 1,
-    "seen": "2026-12-22 10:47",
-    "place": "Cooks Creek Arboretum",
-    "lat": 38.387,
-    "lon": -78.951,
+    "count": 2,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
-    "near": "North River district"
+    "near": "Lee district"
    },
    {
-    "code": "gwfgoo",
-    "name": "Greater White-fronted Goose",
-    "sci": "Anser albifrons",
+    "code": "haiwoo",
+    "name": "Hairy Woodpecker",
+    "sci": "Leuconotopicus villosus",
     "count": 1,
-    "seen": "2026-12-24 09:13",
-    "place": "McCormick's Mills",
-    "lat": 37.931,
-    "lon": -79.213,
+    "seen": "2026-12-26 08:00",
+    "place": "Edith J. Carrier Arboretum",
+    "lat": 38.43,
+    "lon": -78.862,
     "notable": false,
-    "near": "Glenwood-Pedlar district"
+    "near": "North River district"
    },
    {
     "code": "herthr",
     "name": "Hermit Thrush",
     "sci": "Catharus guttatus",
     "count": 1,
-    "seen": "2026-12-21 07:47",
-    "place": "Lake Shenandoah",
-    "lat": 38.382,
-    "lon": -78.838,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
-    "near": "North River district"
+    "near": "Lee district"
    },
    {
     "code": "hoomer",
     "name": "Hooded Merganser",
     "sci": "Lophodytes cucullatus",
-    "count": 1,
-    "seen": "2026-12-24 10:02",
-    "place": "Newman Lake",
-    "lat": 38.433,
-    "lon": -78.875,
+    "count": 2,
+    "seen": "2026-12-21 14:59",
+    "place": "Cedar Creek Battlefield--Morning Attack Trails",
+    "lat": 39.011,
+    "lon": -78.305,
     "notable": false,
-    "near": "North River district"
+    "near": "Lee district"
    },
    {
     "code": "houfin",
     "name": "House Finch",
     "sci": "Haemorhous mexicanus",
-    "count": 2,
-    "seen": "2026-12-25 16:20",
-    "place": "Lake Terrace ",
-    "lat": 38.486,
-    "lon": -78.873,
+    "count": 4,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
-    "near": "North River district"
+    "near": "Lee district"
    },
    {
     "code": "houspa",
@@ -5343,37 +5765,61 @@
     "code": "mallar3",
     "name": "Mallard",
     "sci": "Anas platyrhynchos",
-    "count": 10,
-    "seen": "2026-12-25 16:20",
-    "place": "Lake Terrace ",
-    "lat": 38.486,
-    "lon": -78.873,
+    "count": 7,
+    "seen": "2026-12-24 09:13",
+    "place": "McCormick's Mills",
+    "lat": 37.931,
+    "lon": -79.213,
     "notable": false,
-    "near": "North River district"
+    "near": "Glenwood-Pedlar district"
    },
    {
-    "code": "merlin",
-    "name": "Merlin",
-    "sci": "Falco columbarius",
-    "count": 1,
-    "seen": "2026-12-19 13:13",
-    "place": "Lake Shenandoah",
-    "lat": 38.382,
-    "lon": -78.838,
+    "code": "moudov",
+    "name": "Mourning Dove",
+    "sci": "Zenaida macroura",
+    "count": 8,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
-    "near": "North River district"
+    "near": "Lee district"
+   },
+   {
+    "code": "norcar",
+    "name": "Northern Cardinal",
+    "sci": "Cardinalis cardinalis",
+    "count": 19,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
+    "notable": false,
+    "near": "Lee district"
    },
    {
     "code": "norfli",
     "name": "Northern Flicker",
     "sci": "Colaptes auratus",
-    "count": 1,
-    "seen": "2026-12-25 08:00",
-    "place": "Lake Shenandoah",
-    "lat": 38.382,
-    "lon": -78.838,
+    "count": 3,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
-    "near": "North River district"
+    "near": "Lee district"
+   },
+   {
+    "code": "normoc",
+    "name": "Northern Mockingbird",
+    "sci": "Mimus polyglottos",
+    "count": 2,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
+    "notable": false,
+    "near": "Lee district"
    },
    {
     "code": "norsho",
@@ -5391,13 +5837,25 @@
     "code": "pilwoo",
     "name": "Pileated Woodpecker",
     "sci": "Dryocopus pileatus",
-    "count": 1,
-    "seen": "2026-12-25 15:19",
-    "place": "Edith J. Carrier Arboretum",
-    "lat": 38.43,
-    "lon": -78.862,
+    "count": 2,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
-    "near": "North River district"
+    "near": "Lee district"
+   },
+   {
+    "code": "rebwoo",
+    "name": "Red-bellied Woodpecker",
+    "sci": "Melanerpes carolinus",
+    "count": 2,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
+    "notable": false,
+    "near": "Lee district"
    },
    {
     "code": "rebnut",
@@ -5412,6 +5870,18 @@
     "near": "Lee district"
    },
    {
+    "code": "reshaw",
+    "name": "Red-shouldered Hawk",
+    "sci": "Buteo lineatus",
+    "count": 1,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
+    "notable": false,
+    "near": "Lee district"
+   },
+   {
     "code": "rewbla",
     "name": "Red-winged Blackbird",
     "sci": "Agelaius phoeniceus",
@@ -5422,6 +5892,30 @@
     "lon": -78.838,
     "notable": false,
     "near": "North River district"
+   },
+   {
+    "code": "rocpig",
+    "name": "Rock Pigeon",
+    "sci": "Columba livia",
+    "count": 10,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
+    "notable": false,
+    "near": "Lee district"
+   },
+   {
+    "code": "ruckin",
+    "name": "Ruby-crowned Kinglet",
+    "sci": "Corthylio calendula",
+    "count": 1,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
+    "notable": false,
+    "near": "Lee district"
    },
    {
     "code": "rudduc",
@@ -5439,13 +5933,13 @@
     "code": "sonspa",
     "name": "Song Sparrow",
     "sci": "Melospiza melodia",
-    "count": 1,
-    "seen": "2026-12-25 15:19",
-    "place": "Edith J. Carrier Arboretum",
-    "lat": 38.43,
-    "lon": -78.862,
+    "count": 19,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
-    "near": "North River district"
+    "near": "Lee district"
    },
    {
     "code": "swaspa",
@@ -5460,16 +5954,52 @@
     "near": "Glenwood-Pedlar district"
    },
    {
+    "code": "tuftit",
+    "name": "Tufted Titmouse",
+    "sci": "Baeolophus bicolor",
+    "count": 3,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
+    "notable": false,
+    "near": "Lee district"
+   },
+   {
     "code": "turvul",
     "name": "Turkey Vulture",
     "sci": "Cathartes aura",
-    "count": 1,
-    "seen": "2026-12-25 15:19",
-    "place": "Edith J. Carrier Arboretum",
-    "lat": 38.43,
-    "lon": -78.862,
+    "count": 4,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
     "notable": false,
-    "near": "North River district"
+    "near": "Lee district"
+   },
+   {
+    "code": "whbnut",
+    "name": "White-breasted Nuthatch",
+    "sci": "Sitta carolinensis",
+    "count": 7,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
+    "notable": false,
+    "near": "Lee district"
+   },
+   {
+    "code": "whtspa",
+    "name": "White-throated Sparrow",
+    "sci": "Zonotrichia albicollis",
+    "count": 16,
+    "seen": "2026-12-26 08:04",
+    "place": "Strasburg River Walk",
+    "lat": 38.98,
+    "lon": -78.36,
+    "notable": false,
+    "near": "Lee district"
    },
    {
     "code": "winwre3",
@@ -5550,13 +6080,13 @@
      "code": "bkcchi",
      "name": "Black-capped Chickadee",
      "sci": "Poecile atricapillus",
-     "count": 1,
-     "seen": "2026-12-23 14:26",
-     "place": "Gettysburg NMP--United States Ave.",
-     "lat": 39.802,
-     "lon": -77.243,
+     "count": 3,
+     "seen": "2026-12-26 12:14",
+     "place": "Piney Reservoir",
+     "lat": 39.708,
+     "lon": -79.004,
      "notable": true,
-     "near": "Catoctin Mountain"
+     "near": "C&O Canal at Cumberland"
     },
     {
      "code": "bongul",
@@ -5607,6 +6137,18 @@
      "near": "Great Falls and Washington"
     },
     {
+     "code": "forter",
+     "name": "Forster's Tern",
+     "sci": "Sterna forsteri",
+     "count": 3,
+     "seen": "2026-12-26 11:12",
+     "place": "Crow’s Nest Natural Area Preserve--Raven Road Access (woodland trails)",
+     "lat": 38.362,
+     "lon": -77.342,
+     "notable": true,
+     "near": "Prince William Forest"
+    },
+    {
      "code": "gwfgoo",
      "name": "Greater White-fronted Goose",
      "sci": "Anser albifrons",
@@ -5635,7 +6177,7 @@
      "name": "Mute Swan",
      "sci": "Cygnus olor",
      "count": 1,
-     "seen": "2026-12-26 09:41",
+     "seen": "2026-12-26 13:19",
      "place": "Gunners Lake",
      "lat": 39.164,
      "lon": -77.255,
@@ -5659,7 +6201,7 @@
      "name": "Red-flanked Bluetail",
      "sci": "Tarsiger cyanurus",
      "count": 1,
-     "seen": "2026-12-26 10:11",
+     "seen": "2026-12-26 15:33",
      "place": "Great Falls Park",
      "lat": 38.994,
      "lon": -77.255,
@@ -5718,23 +6260,23 @@
      "code": "ambduc",
      "name": "American Black Duck",
      "sci": "Anas rubripes",
-     "count": 2,
-     "seen": "2026-12-25 15:30",
-     "place": "C&O Canal--Fletcher's Cove (Fletcher's Boathouse)",
-     "lat": 38.919,
-     "lon": -77.102,
+     "count": 30,
+     "seen": "2026-12-26 09:18",
+     "place": "Kershner's Pond",
+     "lat": 39.363,
+     "lon": -77.641,
      "notable": false,
-     "near": "Great Falls and Washington"
+     "near": "Harpers Ferry"
     },
     {
      "code": "y00475",
      "name": "American Coot",
      "sci": "Fulica americana",
-     "count": 6,
-     "seen": "2026-12-25 13:30",
-     "place": "Burke Lake Park",
-     "lat": 38.761,
-     "lon": -77.302,
+     "count": 1,
+     "seen": "2026-12-26 07:37",
+     "place": "Mason Neck SP--Visitors Center",
+     "lat": 38.644,
+     "lon": -77.199,
      "notable": false,
      "near": "Prince William Forest"
     },
@@ -5742,11 +6284,11 @@
      "code": "amecro",
      "name": "American Crow",
      "sci": "Corvus brachyrhynchos",
-     "count": 1,
-     "seen": "2026-12-25 16:45",
-     "place": "Wootton's Mill Park",
-     "lat": 39.084,
-     "lon": -77.179,
+     "count": 3,
+     "seen": "2026-12-26 12:34",
+     "place": "Barnard Hill Park",
+     "lat": 38.939,
+     "lon": -76.971,
      "notable": false,
      "near": "Great Falls and Washington"
     },
@@ -5766,13 +6308,13 @@
      "code": "amhgul1",
      "name": "American Herring Gull",
      "sci": "Larus smithsonianus",
-     "count": 1,
-     "seen": "2026-12-25 14:55",
-     "place": "Burke Lake Park",
-     "lat": 38.761,
-     "lon": -77.302,
+     "count": 2,
+     "seen": "2026-12-26 09:58",
+     "place": "East Potomac Park--Hains Pt.",
+     "lat": 38.873,
+     "lon": -77.026,
      "notable": false,
-     "near": "Prince William Forest"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "amekes",
@@ -5802,13 +6344,13 @@
      "code": "amerob",
      "name": "American Robin",
      "sci": "Turdus migratorius",
-     "count": 4,
-     "seen": "2026-12-25 11:03",
-     "place": "Cumberland--Terminus",
-     "lat": 39.646,
-     "lon": -78.764,
+     "count": 1,
+     "seen": "2026-12-26 11:57",
+     "place": "Heritage Resource Park",
+     "lat": 38.904,
+     "lon": -77.23,
      "notable": false,
-     "near": "C&O Canal at Cumberland"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "amtspa",
@@ -5826,25 +6368,25 @@
      "code": "amewig",
      "name": "American Wigeon",
      "sci": "Mareca americana",
-     "count": 2,
-     "seen": "2026-12-25 11:03",
-     "place": "Cumberland--Terminus",
-     "lat": 39.646,
-     "lon": -78.764,
+     "count": 4,
+     "seen": "2026-12-26 10:05",
+     "place": "Lake Fairfax Park",
+     "lat": 38.968,
+     "lon": -77.317,
      "notable": false,
-     "near": "C&O Canal at Cumberland"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "baleag",
      "name": "Bald Eagle",
      "sci": "Haliaeetus leucocephalus",
-     "count": 2,
-     "seen": "2026-12-25 14:52",
-     "place": "Rocky Gap SP",
-     "lat": 39.702,
-     "lon": -78.652,
+     "count": 1,
+     "seen": "2026-12-26 11:33",
+     "place": "Great Falls Park",
+     "lat": 38.994,
+     "lon": -77.255,
      "notable": false,
-     "near": "C&O Canal at Cumberland"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "brdowl",
@@ -5863,24 +6405,24 @@
      "name": "Belted Kingfisher",
      "sci": "Megaceryle alcyon",
      "count": 1,
-     "seen": "2026-12-25 16:22",
-     "place": "New Bristow Village Pond",
-     "lat": 38.722,
-     "lon": -77.551,
+     "seen": "2026-12-26 11:17",
+     "place": "Four Mile Run Wetlands Trail",
+     "lat": 38.842,
+     "lon": -77.059,
      "notable": false,
-     "near": "Prince William Forest"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "blkvul",
      "name": "Black Vulture",
      "sci": "Coragyps atratus",
      "count": 2,
-     "seen": "2026-12-22 12:50",
-     "place": "Hagerstown Reservoir, Smithsburg  (restricted access -- bird from gate only)",
-     "lat": 39.648,
-     "lon": -77.576,
+     "seen": "2026-12-26 07:37",
+     "place": "Mason Neck SP--Visitors Center",
+     "lat": 38.644,
+     "lon": -77.199,
      "notable": false,
-     "near": "Catoctin Mountain"
+     "near": "Prince William Forest"
     },
     {
      "code": "bcnher",
@@ -5898,11 +6440,11 @@
      "code": "blujay",
      "name": "Blue Jay",
      "sci": "Cyanocitta cristata",
-     "count": 5,
-     "seen": "2026-12-25 14:03",
-     "place": "Cavanaugh Dr. - future school site",
-     "lat": 39.082,
-     "lon": -77.213,
+     "count": 4,
+     "seen": "2026-12-26 12:34",
+     "place": "Barnard Hill Park",
+     "lat": 38.939,
+     "lon": -76.971,
      "notable": false,
      "near": "Great Falls and Washington"
     },
@@ -5911,12 +6453,12 @@
      "name": "Brown Creeper",
      "sci": "Certhia americana",
      "count": 1,
-     "seen": "2026-12-25 12:49",
-     "place": "Burke VRE Trail",
-     "lat": 38.797,
-     "lon": -77.298,
+     "seen": "2026-12-26 11:57",
+     "place": "Upper Watts Branch Park",
+     "lat": 39.104,
+     "lon": -77.17,
      "notable": false,
-     "near": "Prince William Forest"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "brnthr",
@@ -5934,23 +6476,23 @@
      "code": "bnhcow",
      "name": "Brown-headed Cowbird",
      "sci": "Molothrus ater",
-     "count": 1,
-     "seen": "2026-12-22 07:30",
-     "place": "Gettysburg NMP--United States Ave.",
-     "lat": 39.802,
-     "lon": -77.243,
+     "count": 2,
+     "seen": "2026-12-26 08:15",
+     "place": "Sully Woodlands",
+     "lat": 38.877,
+     "lon": -77.492,
      "notable": false,
-     "near": "Catoctin Mountain"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "buffle",
      "name": "Bufflehead",
      "sci": "Bucephala albeola",
      "count": 1,
-     "seen": "2026-12-25 14:52",
-     "place": "Rocky Gap SP",
-     "lat": 39.702,
-     "lon": -78.652,
+     "seen": "2026-12-26 12:14",
+     "place": "Piney Reservoir",
+     "lat": 39.708,
+     "lon": -79.004,
      "notable": false,
      "near": "C&O Canal at Cumberland"
     },
@@ -5958,11 +6500,11 @@
      "code": "cangoo",
      "name": "Canada Goose",
      "sci": "Branta canadensis",
-     "count": 29,
-     "seen": "2026-12-25 16:27",
-     "place": "Lake Accotink Park",
-     "lat": 38.794,
-     "lon": -77.216,
+     "count": 200,
+     "seen": "2026-12-26 12:11",
+     "place": "West Potomac Park--Tidal Basin",
+     "lat": 38.884,
+     "lon": -77.045,
      "notable": false,
      "near": "Great Falls and Washington"
     },
@@ -5979,38 +6521,50 @@
      "near": "Prince William Forest"
     },
     {
+     "code": "carchi",
+     "name": "Carolina Chickadee",
+     "sci": "Poecile carolinensis",
+     "count": 3,
+     "seen": "2026-12-26 11:11",
+     "place": "C&O Canal--Antietam Creek",
+     "lat": 39.417,
+     "lon": -77.746,
+     "notable": false,
+     "near": "Harpers Ferry"
+    },
+    {
      "code": "carwre",
      "name": "Carolina Wren",
      "sci": "Thryothorus ludovicianus",
-     "count": 2,
-     "seen": "2026-12-25 11:44",
-     "place": "C&O Canal--North Branch",
-     "lat": 39.585,
-     "lon": -78.746,
+     "count": 1,
+     "seen": "2026-12-26 11:57",
+     "place": "Heritage Resource Park",
+     "lat": 38.904,
+     "lon": -77.23,
      "notable": false,
-     "near": "C&O Canal at Cumberland"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "cedwax",
      "name": "Cedar Waxwing",
      "sci": "Bombycilla cedrorum",
      "count": 1,
-     "seen": "2026-12-25 07:21",
-     "place": "Occoquan Bay NWR",
-     "lat": 38.646,
-     "lon": -77.236,
+     "seen": "2026-12-26 11:46",
+     "place": "Claude Moore Park",
+     "lat": 39.016,
+     "lon": -77.404,
      "notable": false,
-     "near": "Prince William Forest"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "chispa",
      "name": "Chipping Sparrow",
      "sci": "Spizella passerina",
      "count": 1,
-     "seen": "2026-12-25 11:46",
-     "place": "Riverbend Park",
-     "lat": 39.021,
-     "lon": -77.247,
+     "seen": "2026-12-26 08:13",
+     "place": "Redgate Park",
+     "lat": 39.096,
+     "lon": -77.127,
      "notable": false,
      "near": "Great Falls and Washington"
     },
@@ -6043,22 +6597,22 @@
      "name": "Common Grackle",
      "sci": "Quiscalus quiscula",
      "count": 5,
-     "seen": "2026-12-25 14:03",
-     "place": "Cavanaugh Dr. - future school site",
-     "lat": 39.082,
-     "lon": -77.213,
+     "seen": "2026-12-22 09:25",
+     "place": "Jackson Miles Abbott Wetlands Refuge",
+     "lat": 38.727,
+     "lon": -77.132,
      "notable": false,
-     "near": "Great Falls and Washington"
+     "near": "Prince William Forest"
     },
     {
      "code": "comloo",
      "name": "Common Loon",
      "sci": "Gavia immer",
-     "count": 3,
-     "seen": "2026-12-23 10:35",
-     "place": "Edgar Tillett Memorial Park",
-     "lat": 39.02,
-     "lon": -77.535,
+     "count": 2,
+     "seen": "2026-12-26 07:13",
+     "place": "Beaverdam Reservoir--Reservoir Park",
+     "lat": 39.003,
+     "lon": -77.537,
      "notable": false,
      "near": "Great Falls and Washington"
     },
@@ -6066,35 +6620,35 @@
      "code": "commer",
      "name": "Common Merganser",
      "sci": "Mergus merganser",
-     "count": 6,
-     "seen": "2026-12-25 15:48",
-     "place": "Black Hill RP--Little Seneca Lake, Rte.121",
-     "lat": 39.189,
-     "lon": -77.309,
+     "count": 3,
+     "seen": "2026-12-26 09:18",
+     "place": "Kershner's Pond",
+     "lat": 39.363,
+     "lon": -77.641,
      "notable": false,
-     "near": "Great Falls and Washington"
+     "near": "Harpers Ferry"
     },
     {
      "code": "comrav",
      "name": "Common Raven",
      "sci": "Corvus corax",
      "count": 1,
-     "seen": "2026-12-25 08:38",
-     "place": "Waynesboro Reservoir",
-     "lat": 39.82,
-     "lon": -77.454,
+     "seen": "2026-12-26 08:08",
+     "place": "Finzel Swamp (Garrett Co.)",
+     "lat": 39.7,
+     "lon": -78.946,
      "notable": false,
-     "near": "Catoctin Mountain"
+     "near": "C&O Canal at Cumberland"
     },
     {
      "code": "coohaw",
      "name": "Cooper's Hawk",
      "sci": "Astur cooperii",
      "count": 1,
-     "seen": "2026-12-25 14:03",
-     "place": "Cavanaugh Dr. - future school site",
-     "lat": 39.082,
-     "lon": -77.213,
+     "seen": "2026-12-26 10:19",
+     "place": "Little Falls Branch Stream Valley Park",
+     "lat": 38.949,
+     "lon": -77.112,
      "notable": false,
      "near": "Great Falls and Washington"
     },
@@ -6102,37 +6656,49 @@
      "code": "daejun",
      "name": "Dark-eyed Junco",
      "sci": "Junco hyemalis",
-     "count": 30,
-     "seen": "2026-12-25 14:07",
-     "place": "Gettysburg NMP--Virginia Memorial/Spangler Woods",
-     "lat": 39.814,
-     "lon": -77.25,
+     "count": 20,
+     "seen": "2026-12-26 12:34",
+     "place": "Barnard Hill Park",
+     "lat": 38.939,
+     "lon": -76.971,
      "notable": false,
-     "near": "Catoctin Mountain"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "doccor",
      "name": "Double-crested Cormorant",
      "sci": "Nannopterum auritum",
-     "count": 75,
-     "seen": "2026-12-25 14:55",
-     "place": "Burke Lake Park",
-     "lat": 38.761,
-     "lon": -77.302,
+     "count": 1,
+     "seen": "2026-12-26 12:11",
+     "place": "West Potomac Park--Tidal Basin",
+     "lat": 38.884,
+     "lon": -77.045,
      "notable": false,
-     "near": "Prince William Forest"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "dowwoo",
      "name": "Downy Woodpecker",
      "sci": "Dryobates pubescens",
-     "count": 3,
-     "seen": "2026-12-25 11:03",
-     "place": "Cumberland--Terminus",
-     "lat": 39.646,
-     "lon": -78.764,
+     "count": 1,
+     "seen": "2026-12-26 11:57",
+     "place": "Heritage Resource Park",
+     "lat": 38.904,
+     "lon": -77.23,
      "notable": false,
-     "near": "C&O Canal at Cumberland"
+     "near": "Great Falls and Washington"
+    },
+    {
+     "code": "easblu",
+     "name": "Eastern Bluebird",
+     "sci": "Sialia sialis",
+     "count": 12,
+     "seen": "2026-12-26 11:33",
+     "place": "Great Falls Park",
+     "lat": 38.994,
+     "lon": -77.255,
+     "notable": false,
+     "near": "Great Falls and Washington"
     },
     {
      "code": "easmea",
@@ -6151,22 +6717,22 @@
      "name": "Eastern Phoebe",
      "sci": "Sayornis phoebe",
      "count": 1,
-     "seen": "2026-12-23 09:24",
-     "place": "Wootton's Mill Park",
-     "lat": 39.084,
-     "lon": -77.179,
+     "seen": "2026-12-20 15:05",
+     "place": "Harpers Ferry NHP--Bolivar Heights Battlefield",
+     "lat": 39.322,
+     "lon": -77.76,
      "notable": false,
-     "near": "Great Falls and Washington"
+     "near": "Harpers Ferry"
     },
     {
      "code": "eastow",
      "name": "Eastern Towhee",
      "sci": "Pipilo erythrophthalmus",
-     "count": 1,
-     "seen": "2026-12-25 14:03",
-     "place": "Cavanaugh Dr. - future school site",
-     "lat": 39.082,
-     "lon": -77.213,
+     "count": 2,
+     "seen": "2026-12-26 08:15",
+     "place": "Sully Woodlands",
+     "lat": 38.877,
+     "lon": -77.492,
      "notable": false,
      "near": "Great Falls and Washington"
     },
@@ -6174,35 +6740,35 @@
      "code": "eursta",
      "name": "European Starling",
      "sci": "Sturnus vulgaris",
-     "count": 1,
-     "seen": "2026-12-25 16:47",
-     "place": "Discovery Boulevard Pond",
-     "lat": 38.742,
-     "lon": -77.524,
+     "count": 15,
+     "seen": "2026-12-26 12:34",
+     "place": "Barnard Hill Park",
+     "lat": 38.939,
+     "lon": -76.971,
      "notable": false,
-     "near": "Prince William Forest"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "fiespa",
      "name": "Field Sparrow",
      "sci": "Spizella pusilla",
      "count": 2,
-     "seen": "2026-12-25 11:44",
-     "place": "C&O Canal--North Branch",
-     "lat": 39.585,
-     "lon": -78.746,
+     "seen": "2026-12-26 08:29",
+     "place": "Catoctin Creek Park",
+     "lat": 39.393,
+     "lon": -77.564,
      "notable": false,
-     "near": "C&O Canal at Cumberland"
+     "near": "Harpers Ferry"
     },
     {
      "code": "fiscro",
      "name": "Fish Crow",
      "sci": "Corvus ossifragus",
-     "count": 2,
-     "seen": "2026-12-25 16:45",
-     "place": "Wootton's Mill Park",
-     "lat": 39.084,
-     "lon": -77.179,
+     "count": 1,
+     "seen": "2026-12-26 12:59",
+     "place": "National Mall",
+     "lat": 38.889,
+     "lon": -77.03,
      "notable": false,
      "near": "Great Falls and Washington"
     },
@@ -6210,11 +6776,11 @@
      "code": "foxspa",
      "name": "Fox Sparrow",
      "sci": "Passerella iliaca",
-     "count": 5,
-     "seen": "2026-12-25 14:03",
-     "place": "Cavanaugh Dr. - future school site",
-     "lat": 39.082,
-     "lon": -77.213,
+     "count": 2,
+     "seen": "2026-12-26 08:13",
+     "place": "Redgate Park",
+     "lat": 39.096,
+     "lon": -77.127,
      "notable": false,
      "near": "Great Falls and Washington"
     },
@@ -6223,7 +6789,7 @@
      "name": "Gadwall",
      "sci": "Mareca strepera",
      "count": 6,
-     "seen": "2026-12-24 11:55",
+     "seen": "2026-12-26 09:41",
      "place": "Gunners Lake",
      "lat": 39.164,
      "lon": -77.255,
@@ -6234,23 +6800,23 @@
      "code": "gockin",
      "name": "Golden-crowned Kinglet",
      "sci": "Regulus satrapa",
-     "count": 1,
-     "seen": "2026-12-25 11:00",
-     "place": "Elizabeth Hartwell Mason Neck NWR--Great Marsh Trail",
-     "lat": 38.64,
-     "lon": -77.156,
+     "count": 4,
+     "seen": "2026-12-26 11:33",
+     "place": "Great Falls Park",
+     "lat": 38.994,
+     "lon": -77.255,
      "notable": false,
-     "near": "Prince William Forest"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "grycat",
      "name": "Gray Catbird",
      "sci": "Dumetella carolinensis",
-     "count": 2,
-     "seen": "2026-12-25 14:03",
-     "place": "Cavanaugh Dr. - future school site",
-     "lat": 39.082,
-     "lon": -77.213,
+     "count": 1,
+     "seen": "2026-12-26 10:25",
+     "place": "C&O Canal--Chain Bridge",
+     "lat": 38.93,
+     "lon": -77.113,
      "notable": false,
      "near": "Great Falls and Washington"
     },
@@ -6259,10 +6825,10 @@
      "name": "Great Black-backed Gull",
      "sci": "Larus marinus",
      "count": 1,
-     "seen": "2026-12-25 09:20",
-     "place": "LBJ Memorial Grove - Columbia Island Marina",
-     "lat": 38.878,
-     "lon": -77.051,
+     "seen": "2026-12-26 07:45",
+     "place": "East Potomac Park--Hains Pt.",
+     "lat": 38.873,
+     "lon": -77.026,
      "notable": false,
      "near": "Great Falls and Washington"
     },
@@ -6270,13 +6836,13 @@
      "code": "grbher3",
      "name": "Great Blue Heron",
      "sci": "Ardea herodias",
-     "count": 3,
-     "seen": "2026-12-25 16:12",
-     "place": "Algonkian Regional Park--Sanctuary Trail",
-     "lat": 39.061,
-     "lon": -77.366,
+     "count": 2,
+     "seen": "2026-12-26 10:09",
+     "place": "Lake Mercer",
+     "lat": 38.742,
+     "lon": -77.263,
      "notable": false,
-     "near": "Great Falls and Washington"
+     "near": "Prince William Forest"
     },
     {
      "code": "gresca",
@@ -6294,23 +6860,23 @@
      "code": "gnwtea",
      "name": "Green-winged Teal",
      "sci": "Anas crecca",
-     "count": 1,
-     "seen": "2026-12-24 13:29",
-     "place": "C&O Canal--North Branch",
-     "lat": 39.585,
-     "lon": -78.746,
+     "count": 2,
+     "seen": "2026-12-26 07:13",
+     "place": "Beaverdam Reservoir--Reservoir Park",
+     "lat": 39.003,
+     "lon": -77.537,
      "notable": false,
-     "near": "C&O Canal at Cumberland"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "haiwoo",
      "name": "Hairy Woodpecker",
      "sci": "Leuconotopicus villosus",
-     "count": 2,
-     "seen": "2026-12-25 16:45",
-     "place": "Wootton's Mill Park",
-     "lat": 39.084,
-     "lon": -77.179,
+     "count": 1,
+     "seen": "2026-12-26 11:57",
+     "place": "Upper Watts Branch Park",
+     "lat": 39.104,
+     "lon": -77.17,
      "notable": false,
      "near": "Great Falls and Washington"
     },
@@ -6319,22 +6885,22 @@
      "name": "Hermit Thrush",
      "sci": "Catharus guttatus",
      "count": 1,
-     "seen": "2026-12-25 15:48",
-     "place": "Upper Watts Branch Park",
-     "lat": 39.104,
-     "lon": -77.17,
+     "seen": "2026-12-26 10:09",
+     "place": "Lake Mercer",
+     "lat": 38.742,
+     "lon": -77.263,
      "notable": false,
-     "near": "Great Falls and Washington"
+     "near": "Prince William Forest"
     },
     {
      "code": "hoomer",
      "name": "Hooded Merganser",
      "sci": "Lophodytes cucullatus",
-     "count": 2,
-     "seen": "2026-12-25 16:27",
-     "place": "Lake Accotink Park",
-     "lat": 38.794,
-     "lon": -77.216,
+     "count": 4,
+     "seen": "2026-12-26 10:28",
+     "place": "Ben Brenman Park",
+     "lat": 38.809,
+     "lon": -77.115,
      "notable": false,
      "near": "Great Falls and Washington"
     },
@@ -6342,8 +6908,8 @@
      "code": "horgre",
      "name": "Horned Grebe",
      "sci": "Podiceps auritus",
-     "count": 1,
-     "seen": "2026-12-24 07:23",
+     "count": 2,
+     "seen": "2026-12-26 09:10",
      "place": "Beaverdam Reservoir--Reservoir Park",
      "lat": 39.003,
      "lon": -77.537,
@@ -6354,37 +6920,37 @@
      "code": "horlar",
      "name": "Horned Lark",
      "sci": "Eremophila alpestris",
-     "count": 2,
-     "seen": "2026-12-25 08:26",
-     "place": "Piney Reservoir",
-     "lat": 39.708,
-     "lon": -79.004,
+     "count": 1,
+     "seen": "2026-12-26 09:21",
+     "place": "Homestead Farm (restricted access - bird from roadside)",
+     "lat": 39.108,
+     "lon": -77.354,
      "notable": false,
-     "near": "C&O Canal at Cumberland"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "houfin",
      "name": "House Finch",
      "sci": "Haemorhous mexicanus",
-     "count": 1,
-     "seen": "2026-12-25 16:47",
-     "place": "Discovery Boulevard Pond",
-     "lat": 38.742,
-     "lon": -77.524,
+     "count": 6,
+     "seen": "2026-12-26 12:34",
+     "place": "Barnard Hill Park",
+     "lat": 38.939,
+     "lon": -76.971,
      "notable": false,
-     "near": "Prince William Forest"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "houspa",
      "name": "House Sparrow",
      "sci": "Passer domesticus",
-     "count": 2,
-     "seen": "2026-12-25 08:26",
-     "place": "Piney Reservoir",
-     "lat": 39.708,
-     "lon": -79.004,
+     "count": 4,
+     "seen": "2026-12-26 12:42",
+     "place": "National Cathedral--Bishop's Garden & Olmsted Woods",
+     "lat": 38.929,
+     "lon": -77.07,
      "notable": false,
-     "near": "C&O Canal at Cumberland"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "y00478",
@@ -6411,18 +6977,6 @@
      "near": "Catoctin Mountain"
     },
     {
-     "code": "laugul",
-     "name": "Laughing Gull",
-     "sci": "Leucophaeus atricilla",
-     "count": 2,
-     "seen": "2026-12-19 13:00",
-     "place": "Occoquan Bay NWR",
-     "lat": 38.646,
-     "lon": -77.236,
-     "notable": false,
-     "near": "Prince William Forest"
-    },
-    {
      "code": "lbbgul",
      "name": "Lesser Black-backed Gull",
      "sci": "Larus fuscus",
@@ -6438,11 +6992,11 @@
      "code": "lessca",
      "name": "Lesser Scaup",
      "sci": "Aythya affinis",
-     "count": 115,
-     "seen": "2026-12-23 08:02",
-     "place": "East Potomac Park--Hains Pt.",
-     "lat": 38.873,
-     "lon": -77.026,
+     "count": 3,
+     "seen": "2026-12-26 09:41",
+     "place": "Gunners Lake",
+     "lat": 39.164,
+     "lon": -77.255,
      "notable": false,
      "near": "Great Falls and Washington"
     },
@@ -6462,13 +7016,13 @@
      "code": "mallar3",
      "name": "Mallard",
      "sci": "Anas platyrhynchos",
-     "count": 2,
-     "seen": "2026-12-25 16:47",
-     "place": "Discovery Boulevard Pond",
-     "lat": 38.742,
-     "lon": -77.524,
+     "count": 30,
+     "seen": "2026-12-26 09:18",
+     "place": "Kershner's Pond",
+     "lat": 39.363,
+     "lon": -77.641,
      "notable": false,
-     "near": "Prince William Forest"
+     "near": "Harpers Ferry"
     },
     {
      "code": "x00004",
@@ -6487,34 +7041,34 @@
      "name": "Merlin",
      "sci": "Falco columbarius",
      "count": 1,
-     "seen": "2026-12-25 15:49",
-     "place": "Whittier Lake Park",
-     "lat": 39.455,
-     "lon": -77.45,
+     "seen": "2026-12-26 07:29",
+     "place": "East Potomac Park--Hains Pt.",
+     "lat": 38.873,
+     "lon": -77.026,
      "notable": false,
-     "near": "Catoctin Mountain"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "moudov",
      "name": "Mourning Dove",
      "sci": "Zenaida macroura",
-     "count": 21,
-     "seen": "2026-12-25 14:07",
-     "place": "Gettysburg NMP--Virginia Memorial/Spangler Woods",
-     "lat": 39.814,
-     "lon": -77.25,
+     "count": 3,
+     "seen": "2026-12-26 12:34",
+     "place": "Barnard Hill Park",
+     "lat": 38.939,
+     "lon": -76.971,
      "notable": false,
-     "near": "Catoctin Mountain"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "norcar",
      "name": "Northern Cardinal",
      "sci": "Cardinalis cardinalis",
-     "count": 6,
-     "seen": "2026-12-25 16:45",
-     "place": "Wootton's Mill Park",
-     "lat": 39.084,
-     "lon": -77.179,
+     "count": 3,
+     "seen": "2026-12-26 12:34",
+     "place": "Barnard Hill Park",
+     "lat": 38.939,
+     "lon": -76.971,
      "notable": false,
      "near": "Great Falls and Washington"
     },
@@ -6522,19 +7076,7 @@
      "code": "norfli",
      "name": "Northern Flicker",
      "sci": "Colaptes auratus",
-     "count": 1,
-     "seen": "2026-12-25 14:48",
-     "place": "Woodlawn Manor Cultural Park",
-     "lat": 39.129,
-     "lon": -77.026,
-     "notable": false,
-     "near": "Great Falls and Washington"
-    },
-    {
-     "code": "norhar2",
-     "name": "Northern Harrier",
-     "sci": "Circus hudsonius",
-     "count": 1,
+     "count": 2,
      "seen": "2026-12-25 14:07",
      "place": "Gettysburg NMP--Virginia Memorial/Spangler Woods",
      "lat": 39.814,
@@ -6543,14 +7085,26 @@
      "near": "Catoctin Mountain"
     },
     {
+     "code": "norhar2",
+     "name": "Northern Harrier",
+     "sci": "Circus hudsonius",
+     "count": 1,
+     "seen": "2026-12-26 07:51",
+     "place": "Sully Woodlands",
+     "lat": 38.877,
+     "lon": -77.492,
+     "notable": false,
+     "near": "Great Falls and Washington"
+    },
+    {
      "code": "normoc",
      "name": "Northern Mockingbird",
      "sci": "Mimus polyglottos",
-     "count": 1,
-     "seen": "2026-12-25 15:48",
-     "place": "Black Hill RP--Little Seneca Lake, Rte.121",
-     "lat": 39.189,
-     "lon": -77.309,
+     "count": 2,
+     "seen": "2026-12-26 12:34",
+     "place": "Barnard Hill Park",
+     "lat": 38.939,
+     "lon": -76.971,
      "notable": false,
      "near": "Great Falls and Washington"
     },
@@ -6558,11 +7112,11 @@
      "code": "norpin",
      "name": "Northern Pintail",
      "sci": "Anas acuta",
-     "count": 1,
-     "seen": "2026-12-23 09:01",
-     "place": "Elizabeth Hartwell Mason Neck NWR--Woodmarsh Trail Observation Platform",
-     "lat": 38.639,
-     "lon": -77.165,
+     "count": null,
+     "seen": "2026-12-26 07:37",
+     "place": "Mason Neck SP--Visitors Center",
+     "lat": 38.644,
+     "lon": -77.199,
      "notable": false,
      "near": "Prince William Forest"
     },
@@ -6570,13 +7124,13 @@
      "code": "norsho",
      "name": "Northern Shoveler",
      "sci": "Spatula clypeata",
-     "count": 12,
-     "seen": "2026-12-25 16:22",
-     "place": "New Bristow Village Pond",
-     "lat": 38.722,
-     "lon": -77.551,
+     "count": 6,
+     "seen": "2026-12-26 07:50",
+     "place": "Constitution Gardens and Reflecting Pool",
+     "lat": 38.89,
+     "lon": -77.043,
      "notable": false,
-     "near": "Prince William Forest"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "orcwar",
@@ -6594,20 +7148,20 @@
      "code": "perfal",
      "name": "Peregrine Falcon",
      "sci": "Falco peregrinus",
-     "count": 2,
-     "seen": "2026-12-24 11:57",
-     "place": "Fort Reno",
-     "lat": 38.953,
-     "lon": -77.079,
+     "count": 1,
+     "seen": "2026-12-25 11:00",
+     "place": "Accotink Bay Wildlife Refuge",
+     "lat": 38.686,
+     "lon": -77.155,
      "notable": false,
-     "near": "Great Falls and Washington"
+     "near": "Prince William Forest"
     },
     {
      "code": "pibgre",
      "name": "Pied-billed Grebe",
      "sci": "Podilymbus podiceps",
-     "count": 1,
-     "seen": "2026-12-25 12:09",
+     "count": 2,
+     "seen": "2026-12-26 11:17",
      "place": "LBJ Memorial Grove - Columbia Island Marina",
      "lat": 38.878,
      "lon": -77.051,
@@ -6618,13 +7172,13 @@
      "code": "pilwoo",
      "name": "Pileated Woodpecker",
      "sci": "Dryocopus pileatus",
-     "count": 2,
-     "seen": "2026-12-25 16:12",
-     "place": "Algonkian Regional Park--Sanctuary Trail",
-     "lat": 39.061,
-     "lon": -77.366,
+     "count": 1,
+     "seen": "2026-12-25 11:44",
+     "place": "C&O Canal--North Branch",
+     "lat": 39.585,
+     "lon": -78.746,
      "notable": false,
-     "near": "Great Falls and Washington"
+     "near": "C&O Canal at Cumberland"
     },
     {
      "code": "pinsis",
@@ -6643,10 +7197,10 @@
      "name": "Red-bellied Woodpecker",
      "sci": "Melanerpes carolinus",
      "count": 1,
-     "seen": "2026-12-25 16:12",
-     "place": "Algonkian Regional Park--Sanctuary Trail",
-     "lat": 39.061,
-     "lon": -77.366,
+     "seen": "2026-12-26 12:34",
+     "place": "Barnard Hill Park",
+     "lat": 38.939,
+     "lon": -76.971,
      "notable": false,
      "near": "Great Falls and Washington"
     },
@@ -6667,12 +7221,12 @@
      "name": "Red-breasted Nuthatch",
      "sci": "Sitta canadensis",
      "count": 1,
-     "seen": "2026-12-25 10:27",
-     "place": "Sideling Hill Visitor Center",
-     "lat": 39.719,
-     "lon": -78.281,
+     "seen": "2026-12-26 12:11",
+     "place": "West Potomac Park--Tidal Basin",
+     "lat": 38.884,
+     "lon": -77.045,
      "notable": false,
-     "near": "C&O Canal at Hancock"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "rehwoo",
@@ -6690,11 +7244,11 @@
      "code": "reshaw",
      "name": "Red-shouldered Hawk",
      "sci": "Buteo lineatus",
-     "count": 1,
-     "seen": "2026-12-25 14:05",
-     "place": "Redgate Park",
-     "lat": 39.096,
-     "lon": -77.127,
+     "count": 3,
+     "seen": "2026-12-26 10:19",
+     "place": "Little Falls Branch Stream Valley Park",
+     "lat": 38.949,
+     "lon": -77.112,
      "notable": false,
      "near": "Great Falls and Washington"
     },
@@ -6702,23 +7256,23 @@
      "code": "rethaw",
      "name": "Red-tailed Hawk",
      "sci": "Buteo jamaicensis",
-     "count": 2,
-     "seen": "2026-12-25 14:07",
-     "place": "Gettysburg NMP--Virginia Memorial/Spangler Woods",
-     "lat": 39.814,
-     "lon": -77.25,
+     "count": 1,
+     "seen": "2026-12-26 08:29",
+     "place": "Catoctin Creek Park",
+     "lat": 39.393,
+     "lon": -77.564,
      "notable": false,
-     "near": "Catoctin Mountain"
+     "near": "Harpers Ferry"
     },
     {
      "code": "rewbla",
      "name": "Red-winged Blackbird",
      "sci": "Agelaius phoeniceus",
      "count": 1,
-     "seen": "2026-12-25 15:13",
-     "place": "Riverbend Park",
-     "lat": 39.021,
-     "lon": -77.247,
+     "seen": "2026-12-26 11:17",
+     "place": "Four Mile Run Wetlands Trail",
+     "lat": 38.842,
+     "lon": -77.059,
      "notable": false,
      "near": "Great Falls and Washington"
     },
@@ -6727,7 +7281,7 @@
      "name": "Redhead",
      "sci": "Aythya americana",
      "count": 1,
-     "seen": "2026-12-24 11:55",
+     "seen": "2026-12-26 09:41",
      "place": "Gunners Lake",
      "lat": 39.164,
      "lon": -77.255,
@@ -6738,11 +7292,11 @@
      "code": "ribgul",
      "name": "Ring-billed Gull",
      "sci": "Larus delawarensis",
-     "count": 4,
-     "seen": "2026-12-25 16:27",
-     "place": "Lake Accotink Park",
-     "lat": 38.794,
-     "lon": -77.216,
+     "count": 1,
+     "seen": "2026-12-26 12:11",
+     "place": "West Potomac Park--Tidal Basin",
+     "lat": 38.884,
+     "lon": -77.045,
      "notable": false,
      "near": "Great Falls and Washington"
     },
@@ -6750,11 +7304,11 @@
      "code": "rinduc",
      "name": "Ring-necked Duck",
      "sci": "Aythya collaris",
-     "count": 1,
-     "seen": "2026-12-25 15:14",
-     "place": "Bright Pond",
-     "lat": 38.987,
-     "lon": -77.34,
+     "count": 4,
+     "seen": "2026-12-26 10:05",
+     "place": "Lake Fairfax Park",
+     "lat": 38.968,
+     "lon": -77.317,
      "notable": false,
      "near": "Great Falls and Washington"
     },
@@ -6774,23 +7328,23 @@
      "code": "rocpig",
      "name": "Rock Pigeon",
      "sci": "Columba livia",
-     "count": 10,
-     "seen": "2026-12-25 14:52",
-     "place": "Rocky Gap SP",
-     "lat": 39.702,
-     "lon": -78.652,
+     "count": 1,
+     "seen": "2026-12-26 12:34",
+     "place": "Barnard Hill Park",
+     "lat": 38.939,
+     "lon": -76.971,
      "notable": false,
-     "near": "C&O Canal at Cumberland"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "ruckin",
      "name": "Ruby-crowned Kinglet",
      "sci": "Corthylio calendula",
      "count": 1,
-     "seen": "2026-12-25 16:09",
-     "place": "Cabin John Regional Park",
-     "lat": 39.028,
-     "lon": -77.158,
+     "seen": "2026-12-26 11:17",
+     "place": "LBJ Memorial Grove - Columbia Island Marina",
+     "lat": 38.878,
+     "lon": -77.051,
      "notable": false,
      "near": "Great Falls and Washington"
     },
@@ -6822,8 +7376,8 @@
      "code": "savspa",
      "name": "Savannah Sparrow",
      "sci": "Passerculus sandwichensis",
-     "count": 2,
-     "seen": "2026-12-23 08:30",
+     "count": 12,
+     "seen": "2026-12-26 08:15",
      "place": "Sully Woodlands",
      "lat": 38.877,
      "lon": -77.492,
@@ -6858,11 +7412,11 @@
      "code": "sonspa",
      "name": "Song Sparrow",
      "sci": "Melospiza melodia",
-     "count": 1,
-     "seen": "2026-12-25 16:12",
-     "place": "Algonkian Regional Park--Sanctuary Trail",
-     "lat": 39.061,
-     "lon": -77.366,
+     "count": 3,
+     "seen": "2026-12-26 12:34",
+     "place": "Barnard Hill Park",
+     "lat": 38.939,
+     "lon": -76.971,
      "notable": false,
      "near": "Great Falls and Washington"
     },
@@ -6882,11 +7436,11 @@
      "code": "swaspa",
      "name": "Swamp Sparrow",
      "sci": "Melospiza georgiana",
-     "count": 1,
-     "seen": "2026-12-25 16:12",
-     "place": "Algonkian Regional Park--Sanctuary Trail",
-     "lat": 39.061,
-     "lon": -77.366,
+     "count": 14,
+     "seen": "2026-12-26 09:33",
+     "place": "Waples Mill Meadow Park",
+     "lat": 38.874,
+     "lon": -77.339,
      "notable": false,
      "near": "Great Falls and Washington"
     },
@@ -6894,13 +7448,13 @@
      "code": "tuftit",
      "name": "Tufted Titmouse",
      "sci": "Baeolophus bicolor",
-     "count": 7,
-     "seen": "2026-12-25 10:27",
-     "place": "Sideling Hill Visitor Center",
-     "lat": 39.719,
-     "lon": -78.281,
+     "count": 2,
+     "seen": "2026-12-26 12:34",
+     "place": "Barnard Hill Park",
+     "lat": 38.939,
+     "lon": -76.971,
      "notable": false,
-     "near": "C&O Canal at Hancock"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "tunswa",
@@ -6918,23 +7472,23 @@
      "code": "turvul",
      "name": "Turkey Vulture",
      "sci": "Cathartes aura",
-     "count": 2,
-     "seen": "2026-12-25 13:00",
-     "place": "Lake Mercer",
-     "lat": 38.742,
-     "lon": -77.263,
+     "count": 5,
+     "seen": "2026-12-26 11:11",
+     "place": "C&O Canal--Antietam Creek",
+     "lat": 39.417,
+     "lon": -77.746,
      "notable": false,
-     "near": "Prince William Forest"
+     "near": "Harpers Ferry"
     },
     {
      "code": "whbnut",
      "name": "White-breasted Nuthatch",
      "sci": "Sitta carolinensis",
-     "count": 2,
-     "seen": "2026-12-25 16:27",
-     "place": "Lake Accotink Park",
-     "lat": 38.794,
-     "lon": -77.216,
+     "count": 3,
+     "seen": "2026-12-26 12:34",
+     "place": "Barnard Hill Park",
+     "lat": 38.939,
+     "lon": -76.971,
      "notable": false,
      "near": "Great Falls and Washington"
     },
@@ -6942,71 +7496,71 @@
      "code": "whcspa",
      "name": "White-crowned Sparrow",
      "sci": "Zonotrichia leucophrys",
-     "count": 2,
-     "seen": "2026-12-25 15:40",
-     "place": "Brookfield Park",
-     "lat": 38.788,
-     "lon": -77.201,
+     "count": 1,
+     "seen": "2026-12-26 07:23",
+     "place": "Leesylvania State Park",
+     "lat": 38.59,
+     "lon": -77.252,
      "notable": false,
-     "near": "Great Falls and Washington"
+     "near": "Prince William Forest"
     },
     {
      "code": "whtspa",
      "name": "White-throated Sparrow",
      "sci": "Zonotrichia albicollis",
-     "count": 4,
-     "seen": "2026-12-25 14:07",
-     "place": "Gettysburg NMP--Virginia Memorial/Spangler Woods",
-     "lat": 39.814,
-     "lon": -77.25,
+     "count": 10,
+     "seen": "2026-12-26 12:34",
+     "place": "Barnard Hill Park",
+     "lat": 38.939,
+     "lon": -76.971,
      "notable": false,
-     "near": "Catoctin Mountain"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "wiltur",
      "name": "Wild Turkey",
      "sci": "Meleagris gallopavo",
-     "count": 6,
-     "seen": "2026-12-25 15:15",
-     "place": "Seneca Greenway and Magruder Branch Trails--Watkins Rd. - Huntmaster Rd.",
-     "lat": 39.217,
-     "lon": -77.208,
+     "count": 1,
+     "seen": "2026-12-26 07:23",
+     "place": "Leesylvania State Park",
+     "lat": 38.59,
+     "lon": -77.252,
      "notable": false,
-     "near": "Great Falls and Washington"
+     "near": "Prince William Forest"
     },
     {
      "code": "winwre3",
      "name": "Winter Wren",
      "sci": "Nannus hiemalis",
-     "count": 1,
-     "seen": "2026-12-25 15:13",
-     "place": "Riverbend Park",
-     "lat": 39.021,
-     "lon": -77.247,
+     "count": 2,
+     "seen": "2026-12-26 07:23",
+     "place": "Leesylvania State Park",
+     "lat": 38.59,
+     "lon": -77.252,
      "notable": false,
-     "near": "Great Falls and Washington"
+     "near": "Prince William Forest"
     },
     {
      "code": "wooduc",
      "name": "Wood Duck",
      "sci": "Aix sponsa",
      "count": 2,
-     "seen": "2026-12-25 07:21",
-     "place": "Occoquan Bay NWR",
-     "lat": 38.646,
-     "lon": -77.236,
+     "seen": "2026-12-26 08:27",
+     "place": "Theodore Roosevelt Island",
+     "lat": 38.896,
+     "lon": -77.064,
      "notable": false,
-     "near": "Prince William Forest"
+     "near": "Great Falls and Washington"
     },
     {
      "code": "yebsap",
      "name": "Yellow-bellied Sapsucker",
      "sci": "Sphyrapicus varius",
-     "count": 1,
-     "seen": "2026-12-25 16:12",
-     "place": "Algonkian Regional Park--Sanctuary Trail",
-     "lat": 39.061,
-     "lon": -77.366,
+     "count": 2,
+     "seen": "2026-12-26 12:34",
+     "place": "Barnard Hill Park",
+     "lat": 38.939,
+     "lon": -76.971,
      "notable": false,
      "near": "Great Falls and Washington"
     },
@@ -7014,13 +7568,13 @@
      "code": "yerwar",
      "name": "Yellow-rumped Warbler",
      "sci": "Setophaga coronata",
-     "count": 4,
-     "seen": "2026-12-25 11:03",
-     "place": "Cumberland--Terminus",
-     "lat": 39.646,
-     "lon": -78.764,
+     "count": 3,
+     "seen": "2026-12-26 08:10",
+     "place": "The Turquoise Trail",
+     "lat": 38.924,
+     "lon": -77.332,
      "notable": false,
-     "near": "C&O Canal at Cumberland"
+     "near": "Great Falls and Washington"
     }
    ],
    "mon": [
@@ -7088,13 +7642,13 @@
      "code": "bkcchi",
      "name": "Black-capped Chickadee",
      "sci": "Poecile atricapillus",
-     "count": 7,
-     "seen": "2026-12-24 09:22",
-     "place": "Monongahela NF--Lake Sherwood Recreation Area",
-     "lat": 38.007,
-     "lon": -80.01,
+     "count": 6,
+     "seen": "2026-12-26 09:20",
+     "place": "Blackwater Falls SP--Harold S. Walters Nature Center",
+     "lat": 39.116,
+     "lon": -79.495,
      "notable": false,
-     "near": "Southern Monongahela"
+     "near": "Dolly Sods and Canaan"
     },
     {
      "code": "blujay",
@@ -7160,13 +7714,13 @@
      "code": "daejun",
      "name": "Dark-eyed Junco",
      "sci": "Junco hyemalis",
-     "count": 15,
-     "seen": "2026-12-24 09:22",
-     "place": "Monongahela NF--Lake Sherwood Recreation Area",
-     "lat": 38.007,
-     "lon": -80.01,
+     "count": 7,
+     "seen": "2026-12-26 09:20",
+     "place": "Blackwater Falls SP--Harold S. Walters Nature Center",
+     "lat": 39.116,
+     "lon": -79.495,
      "notable": false,
-     "near": "Southern Monongahela"
+     "near": "Dolly Sods and Canaan"
     },
     {
      "code": "dowwoo",
@@ -7253,28 +7807,16 @@
      "near": "Southern Monongahela"
     },
     {
-     "code": "killde",
-     "name": "Killdeer",
-     "sci": "Charadrius vociferus",
-     "count": 1,
-     "seen": "2026-12-19 14:02",
-     "place": "Stillwell Park",
-     "lat": 38.213,
-     "lon": -80.1,
+     "code": "moudov",
+     "name": "Mourning Dove",
+     "sci": "Zenaida macroura",
+     "count": 2,
+     "seen": "2026-12-26 09:20",
+     "place": "Blackwater Falls SP--Harold S. Walters Nature Center",
+     "lat": 39.116,
+     "lon": -79.495,
      "notable": false,
-     "near": "Cranberry and Greenbrier"
-    },
-    {
-     "code": "mallar3",
-     "name": "Mallard",
-     "sci": "Anas platyrhynchos",
-     "count": 4,
-     "seen": "2026-12-19 14:41",
-     "place": "Hardscrabble Road (Route 644)",
-     "lat": 38.526,
-     "lon": -79.57,
-     "notable": false,
-     "near": "Spruce Knob"
+     "near": "Dolly Sods and Canaan"
     },
     {
      "code": "norcar",
@@ -7313,6 +7855,18 @@
      "near": "Spruce Knob"
     },
     {
+     "code": "purfin",
+     "name": "Purple Finch",
+     "sci": "Haemorhous purpureus",
+     "count": 1,
+     "seen": "2026-12-26 09:20",
+     "place": "Blackwater Falls SP--Harold S. Walters Nature Center",
+     "lat": 39.116,
+     "lon": -79.495,
+     "notable": false,
+     "near": "Dolly Sods and Canaan"
+    },
+    {
      "code": "rebwoo",
      "name": "Red-bellied Woodpecker",
      "sci": "Melanerpes carolinus",
@@ -7329,7 +7883,7 @@
      "name": "Red-breasted Nuthatch",
      "sci": "Sitta canadensis",
      "count": 1,
-     "seen": "2026-12-20 12:20",
+     "seen": "2026-12-26 09:20",
      "place": "Blackwater Falls SP--Harold S. Walters Nature Center",
      "lat": 39.116,
      "lon": -79.495,
@@ -7510,8 +8064,8 @@
      "code": "y00475",
      "name": "American Coot",
      "sci": "Fulica americana",
-     "count": 46,
-     "seen": "2026-12-24 10:12",
+     "count": 45,
+     "seen": "2026-12-26 09:33",
      "place": "Lake Junaluska",
      "lat": 35.528,
      "lon": -82.975,
@@ -7522,13 +8076,13 @@
      "code": "amecro",
      "name": "American Crow",
      "sci": "Corvus brachyrhynchos",
-     "count": 3,
-     "seen": "2026-12-25 10:48",
-     "place": "Maryville-Alcoa Greenway--Maryville Section",
-     "lat": 35.758,
-     "lon": -83.967,
+     "count": 6,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
-     "near": "Cades Cove"
+     "near": "Cataloochee and Big Creek"
     },
     {
      "code": "amegfi",
@@ -7606,13 +8160,13 @@
      "code": "belkin1",
      "name": "Belted Kingfisher",
      "sci": "Megaceryle alcyon",
-     "count": 1,
-     "seen": "2026-12-25 13:58",
-     "place": "Riverwalk Greenway",
-     "lat": 35.799,
-     "lon": -83.566,
+     "count": 2,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
-     "near": "Sugarlands and Newfound Gap"
+     "near": "Cataloochee and Big Creek"
     },
     {
      "code": "blkvul",
@@ -7631,19 +8185,7 @@
      "name": "Blue Jay",
      "sci": "Cyanocitta cristata",
      "count": 2,
-     "seen": "2026-12-25 10:48",
-     "place": "Maryville-Alcoa Greenway--Maryville Section",
-     "lat": 35.758,
-     "lon": -83.967,
-     "notable": false,
-     "near": "Cades Cove"
-    },
-    {
-     "code": "bongul",
-     "name": "Bonaparte's Gull",
-     "sci": "Chroicocephalus philadelphia",
-     "count": 1,
-     "seen": "2026-12-19 13:00",
+     "seen": "2026-12-26 09:33",
      "place": "Lake Junaluska",
      "lat": 35.528,
      "lon": -82.975,
@@ -7690,8 +8232,8 @@
      "code": "buffle",
      "name": "Bufflehead",
      "sci": "Bucephala albeola",
-     "count": 1,
-     "seen": "2026-12-24 10:12",
+     "count": 6,
+     "seen": "2026-12-26 09:33",
      "place": "Lake Junaluska",
      "lat": 35.528,
      "lon": -82.975,
@@ -7702,37 +8244,37 @@
      "code": "cangoo",
      "name": "Canada Goose",
      "sci": "Branta canadensis",
-     "count": 22,
-     "seen": "2026-12-25 13:58",
-     "place": "Riverwalk Greenway",
-     "lat": 35.799,
-     "lon": -83.566,
+     "count": 55,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
-     "near": "Sugarlands and Newfound Gap"
+     "near": "Cataloochee and Big Creek"
     },
     {
      "code": "carchi",
      "name": "Carolina Chickadee",
      "sci": "Poecile carolinensis",
      "count": 3,
-     "seen": "2026-12-25 16:29",
-     "place": "Maryville College Woods",
-     "lat": 35.749,
-     "lon": -83.957,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
-     "near": "Cades Cove"
+     "near": "Cataloochee and Big Creek"
     },
     {
      "code": "carwre",
      "name": "Carolina Wren",
      "sci": "Thryothorus ludovicianus",
-     "count": 5,
-     "seen": "2026-12-25 16:29",
-     "place": "Maryville College Woods",
-     "lat": 35.749,
-     "lon": -83.957,
+     "count": 4,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
-     "near": "Cades Cove"
+     "near": "Cataloochee and Big Creek"
     },
     {
      "code": "cedwax",
@@ -7771,6 +8313,18 @@
      "near": "Cades Cove"
     },
     {
+     "code": "commer",
+     "name": "Common Merganser",
+     "sci": "Mergus merganser",
+     "count": 15,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
+     "notable": false,
+     "near": "Cataloochee and Big Creek"
+    },
+    {
      "code": "coohaw",
      "name": "Cooper's Hawk",
      "sci": "Astur cooperii",
@@ -7787,24 +8341,24 @@
      "name": "Downy Woodpecker",
      "sci": "Dryobates pubescens",
      "count": 1,
-     "seen": "2026-12-25 16:29",
-     "place": "Maryville College Woods",
-     "lat": 35.749,
-     "lon": -83.957,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
-     "near": "Cades Cove"
+     "near": "Cataloochee and Big Creek"
     },
     {
      "code": "easblu",
      "name": "Eastern Bluebird",
      "sci": "Sialia sialis",
-     "count": 1,
-     "seen": "2026-12-25 16:29",
-     "place": "Maryville College Woods",
-     "lat": 35.749,
-     "lon": -83.957,
+     "count": 8,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
-     "near": "Cades Cove"
+     "near": "Cataloochee and Big Creek"
     },
     {
      "code": "easmea",
@@ -7823,34 +8377,34 @@
      "name": "Eastern Phoebe",
      "sci": "Sayornis phoebe",
      "count": 1,
-     "seen": "2026-12-25 16:29",
-     "place": "Maryville College Woods",
-     "lat": 35.749,
-     "lon": -83.957,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
-     "near": "Cades Cove"
+     "near": "Cataloochee and Big Creek"
     },
     {
      "code": "eastow",
      "name": "Eastern Towhee",
      "sci": "Pipilo erythrophthalmus",
-     "count": 3,
-     "seen": "2026-12-25 16:29",
-     "place": "Maryville College Woods",
-     "lat": 35.749,
-     "lon": -83.957,
+     "count": 1,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
-     "near": "Cades Cove"
+     "near": "Cataloochee and Big Creek"
     },
     {
      "code": "eursta",
      "name": "European Starling",
      "sci": "Sturnus vulgaris",
-     "count": 8,
-     "seen": "2026-12-24 12:36",
-     "place": "Waynesville Greenway",
-     "lat": 35.5,
-     "lon": -82.981,
+     "count": 4,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
      "near": "Cataloochee and Big Creek"
     },
@@ -7907,12 +8461,12 @@
      "name": "Great Blue Heron",
      "sci": "Ardea herodias",
      "count": 1,
-     "seen": "2026-12-25 13:58",
-     "place": "Riverwalk Greenway",
-     "lat": 35.799,
-     "lon": -83.566,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
-     "near": "Sugarlands and Newfound Gap"
+     "near": "Cataloochee and Big Creek"
     },
     {
      "code": "grhowl",
@@ -7925,18 +8479,6 @@
      "lon": -83.957,
      "notable": false,
      "near": "Cades Cove"
-    },
-    {
-     "code": "gnwtea",
-     "name": "Green-winged Teal",
-     "sci": "Anas crecca",
-     "count": 3,
-     "seen": "2026-12-19 13:00",
-     "place": "Lake Junaluska",
-     "lat": 35.528,
-     "lon": -82.975,
-     "notable": false,
-     "near": "Cataloochee and Big Creek"
     },
     {
      "code": "haiwoo",
@@ -7966,20 +8508,8 @@
      "code": "hoomer",
      "name": "Hooded Merganser",
      "sci": "Lophodytes cucullatus",
-     "count": 4,
-     "seen": "2026-12-24 10:30",
-     "place": "Great Smoky Mountains NP--Cades Cove--Sewage Lagoons",
-     "lat": 35.604,
-     "lon": -83.785,
-     "notable": false,
-     "near": "Cades Cove"
-    },
-    {
-     "code": "horgre",
-     "name": "Horned Grebe",
-     "sci": "Podiceps auritus",
-     "count": 2,
-     "seen": "2026-12-19 13:00",
+     "count": 11,
+     "seen": "2026-12-26 09:33",
      "place": "Lake Junaluska",
      "lat": 35.528,
      "lon": -82.975,
@@ -7990,25 +8520,25 @@
      "code": "houfin",
      "name": "House Finch",
      "sci": "Haemorhous mexicanus",
-     "count": 1,
-     "seen": "2026-12-25 16:29",
-     "place": "Maryville College Woods",
-     "lat": 35.749,
-     "lon": -83.957,
+     "count": 2,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
-     "near": "Cades Cove"
+     "near": "Cataloochee and Big Creek"
     },
     {
      "code": "houspa",
      "name": "House Sparrow",
      "sci": "Passer domesticus",
      "count": 2,
-     "seen": "2026-12-25 13:58",
-     "place": "Riverwalk Greenway",
-     "lat": 35.799,
-     "lon": -83.566,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
-     "near": "Sugarlands and Newfound Gap"
+     "near": "Cataloochee and Big Creek"
     },
     {
      "code": "killde",
@@ -8026,8 +8556,8 @@
      "code": "lessca",
      "name": "Lesser Scaup",
      "sci": "Aythya affinis",
-     "count": 2,
-     "seen": "2026-12-24 10:12",
+     "count": 1,
+     "seen": "2026-12-26 09:33",
      "place": "Lake Junaluska",
      "lat": 35.528,
      "lon": -82.975,
@@ -8038,13 +8568,13 @@
      "code": "mallar3",
      "name": "Mallard",
      "sci": "Anas platyrhynchos",
-     "count": 26,
-     "seen": "2026-12-25 13:58",
-     "place": "Riverwalk Greenway",
-     "lat": 35.799,
-     "lon": -83.566,
+     "count": 12,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
-     "near": "Sugarlands and Newfound Gap"
+     "near": "Cataloochee and Big Creek"
     },
     {
      "code": "moudov",
@@ -8074,8 +8604,8 @@
      "code": "mutswa",
      "name": "Mute Swan",
      "sci": "Cygnus olor",
-     "count": 10,
-     "seen": "2026-12-24 10:12",
+     "count": 5,
+     "seen": "2026-12-26 09:33",
      "place": "Lake Junaluska",
      "lat": 35.528,
      "lon": -82.975,
@@ -8086,20 +8616,20 @@
      "code": "norcar",
      "name": "Northern Cardinal",
      "sci": "Cardinalis cardinalis",
-     "count": 4,
-     "seen": "2026-12-25 16:29",
-     "place": "Maryville College Woods",
-     "lat": 35.749,
-     "lon": -83.957,
+     "count": 1,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
-     "near": "Cades Cove"
+     "near": "Cataloochee and Big Creek"
     },
     {
      "code": "norfli",
      "name": "Northern Flicker",
      "sci": "Colaptes auratus",
      "count": 1,
-     "seen": "2026-12-22 13:28",
+     "seen": "2026-12-26 09:33",
      "place": "Lake Junaluska",
      "lat": 35.528,
      "lon": -82.975,
@@ -8110,13 +8640,13 @@
      "code": "normoc",
      "name": "Northern Mockingbird",
      "sci": "Mimus polyglottos",
-     "count": 1,
-     "seen": "2026-12-25 13:58",
-     "place": "Riverwalk Greenway",
-     "lat": 35.799,
-     "lon": -83.566,
+     "count": 2,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
-     "near": "Sugarlands and Newfound Gap"
+     "near": "Cataloochee and Big Creek"
     },
     {
      "code": "orcwar",
@@ -8146,8 +8676,8 @@
      "code": "pibgre",
      "name": "Pied-billed Grebe",
      "sci": "Podilymbus podiceps",
-     "count": 13,
-     "seen": "2026-12-24 10:12",
+     "count": 8,
+     "seen": "2026-12-26 09:33",
      "place": "Lake Junaluska",
      "lat": 35.528,
      "lon": -82.975,
@@ -8182,13 +8712,13 @@
      "code": "rebwoo",
      "name": "Red-bellied Woodpecker",
      "sci": "Melanerpes carolinus",
-     "count": 4,
-     "seen": "2026-12-25 16:29",
-     "place": "Maryville College Woods",
-     "lat": 35.749,
-     "lon": -83.957,
+     "count": 1,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
-     "near": "Cades Cove"
+     "near": "Cataloochee and Big Creek"
     },
     {
      "code": "rehwoo",
@@ -8207,24 +8737,24 @@
      "name": "Red-shouldered Hawk",
      "sci": "Buteo lineatus",
      "count": 1,
-     "seen": "2026-12-25 10:48",
-     "place": "Maryville-Alcoa Greenway--Maryville Section",
-     "lat": 35.758,
-     "lon": -83.967,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
-     "near": "Cades Cove"
+     "near": "Cataloochee and Big Creek"
     },
     {
      "code": "rethaw",
      "name": "Red-tailed Hawk",
      "sci": "Buteo jamaicensis",
      "count": 1,
-     "seen": "2026-12-25 08:00",
-     "place": "Ober Gatlinburg",
-     "lat": 35.714,
-     "lon": -83.533,
+     "seen": "2026-12-24 09:30",
+     "place": "Maryville-Alcoa Greenway--South Maryville",
+     "lat": 35.743,
+     "lon": -83.973,
      "notable": false,
-     "near": "Sugarlands and Newfound Gap"
+     "near": "Cades Cove"
     },
     {
      "code": "rewbla",
@@ -8254,8 +8784,8 @@
      "code": "ribgul",
      "name": "Ring-billed Gull",
      "sci": "Larus delawarensis",
-     "count": 6,
-     "seen": "2026-12-22 13:28",
+     "count": 1,
+     "seen": "2026-12-26 09:33",
      "place": "Lake Junaluska",
      "lat": 35.528,
      "lon": -82.975,
@@ -8266,8 +8796,8 @@
      "code": "rinduc",
      "name": "Ring-necked Duck",
      "sci": "Aythya collaris",
-     "count": 11,
-     "seen": "2026-12-24 10:12",
+     "count": 9,
+     "seen": "2026-12-26 09:33",
      "place": "Lake Junaluska",
      "lat": 35.528,
      "lon": -82.975,
@@ -8278,13 +8808,13 @@
      "code": "rocpig",
      "name": "Rock Pigeon",
      "sci": "Columba livia",
-     "count": 6,
-     "seen": "2026-12-25 10:48",
-     "place": "Maryville-Alcoa Greenway--Maryville Section",
-     "lat": 35.758,
-     "lon": -83.967,
+     "count": 12,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
-     "near": "Cades Cove"
+     "near": "Cataloochee and Big Creek"
     },
     {
      "code": "ruckin",
@@ -8302,8 +8832,8 @@
      "code": "rudduc",
      "name": "Ruddy Duck",
      "sci": "Oxyura jamaicensis",
-     "count": 8,
-     "seen": "2026-12-24 10:12",
+     "count": 11,
+     "seen": "2026-12-26 09:33",
      "place": "Lake Junaluska",
      "lat": 35.528,
      "lon": -82.975,
@@ -8339,7 +8869,7 @@
      "name": "Song Sparrow",
      "sci": "Melospiza melodia",
      "count": 2,
-     "seen": "2026-12-24 10:12",
+     "seen": "2026-12-26 09:33",
      "place": "Lake Junaluska",
      "lat": 35.528,
      "lon": -82.975,
@@ -8357,18 +8887,6 @@
      "lon": -83.967,
      "notable": false,
      "near": "Cades Cove"
-    },
-    {
-     "code": "swagoo1",
-     "name": "Swan Goose",
-     "sci": "Anser cygnoides",
-     "count": 1,
-     "seen": "2026-12-19 14:04",
-     "place": "Lake Junaluska",
-     "lat": 35.528,
-     "lon": -82.975,
-     "notable": false,
-     "near": "Cataloochee and Big Creek"
     },
     {
      "code": "tuftit",
@@ -8399,12 +8917,12 @@
      "name": "White-breasted Nuthatch",
      "sci": "Sitta carolinensis",
      "count": 2,
-     "seen": "2026-12-25 16:29",
-     "place": "Maryville College Woods",
-     "lat": 35.749,
-     "lon": -83.957,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
-     "near": "Cades Cove"
+     "near": "Cataloochee and Big Creek"
     },
     {
      "code": "whcspa",
@@ -8459,7 +8977,7 @@
      "name": "Wood Duck",
      "sci": "Aix sponsa",
      "count": 2,
-     "seen": "2026-12-24 10:12",
+     "seen": "2026-12-26 09:33",
      "place": "Lake Junaluska",
      "lat": 35.528,
      "lon": -82.975,
@@ -8508,37 +9026,37 @@
      "code": "amecro",
      "name": "American Crow",
      "sci": "Corvus brachyrhynchos",
-     "count": 3,
-     "seen": "2026-12-24 11:58",
-     "place": "New River Gorge NP--Madams Creek to Sandstone Falls (Summers Co.)",
-     "lat": 37.702,
-     "lon": -80.889,
+     "count": 2,
+     "seen": "2026-12-26 11:54",
+     "place": "Pipestem Resort SP--Nature Center",
+     "lat": 37.525,
+     "lon": -80.99,
      "notable": false,
-     "near": "New River Gorge middle"
+     "near": "New River Gorge south"
     },
     {
      "code": "amegfi",
      "name": "American Goldfinch",
      "sci": "Spinus tristis",
      "count": 3,
-     "seen": "2026-12-24 11:58",
-     "place": "New River Gorge NP--Madams Creek to Sandstone Falls (Summers Co.)",
-     "lat": 37.702,
-     "lon": -80.889,
+     "seen": "2026-12-26 11:54",
+     "place": "Pipestem Resort SP--Nature Center",
+     "lat": 37.525,
+     "lon": -80.99,
      "notable": false,
-     "near": "New River Gorge middle"
+     "near": "New River Gorge south"
     },
     {
      "code": "baleag",
      "name": "Bald Eagle",
      "sci": "Haliaeetus leucocephalus",
-     "count": 1,
-     "seen": "2026-12-24 13:36",
-     "place": "Bluestone SP--Mouth of the Bluestone",
-     "lat": 37.612,
-     "lon": -80.917,
+     "count": 2,
+     "seen": "2026-12-26 07:40",
+     "place": "Summersville Lake--Summersville Dam",
+     "lat": 38.224,
+     "lon": -80.888,
      "notable": false,
-     "near": "New River Gorge south"
+     "near": "New River Gorge north"
     },
     {
      "code": "belkin1",
@@ -8565,16 +9083,28 @@
      "near": "New River Gorge middle"
     },
     {
+     "code": "bkcchi",
+     "name": "Black-capped Chickadee",
+     "sci": "Poecile atricapillus",
+     "count": 2,
+     "seen": "2026-12-26 11:54",
+     "place": "Pipestem Resort SP--Nature Center",
+     "lat": 37.525,
+     "lon": -80.99,
+     "notable": false,
+     "near": "New River Gorge south"
+    },
+    {
      "code": "blujay",
      "name": "Blue Jay",
      "sci": "Cyanocitta cristata",
-     "count": 2,
-     "seen": "2026-12-24 11:58",
-     "place": "New River Gorge NP--Madams Creek to Sandstone Falls (Summers Co.)",
-     "lat": 37.702,
-     "lon": -80.889,
+     "count": 1,
+     "seen": "2026-12-26 11:54",
+     "place": "Pipestem Resort SP--Nature Center",
+     "lat": 37.525,
+     "lon": -80.99,
      "notable": false,
-     "near": "New River Gorge middle"
+     "near": "New River Gorge south"
     },
     {
      "code": "buffle",
@@ -8604,85 +9134,73 @@
      "code": "carchi",
      "name": "Carolina Chickadee",
      "sci": "Poecile carolinensis",
-     "count": 1,
-     "seen": "2026-12-22 13:01",
-     "place": "Little Beaver SP",
-     "lat": 37.755,
-     "lon": -81.079,
+     "count": 6,
+     "seen": "2026-12-26 11:54",
+     "place": "Pipestem Resort SP--Nature Center",
+     "lat": 37.525,
+     "lon": -80.99,
      "notable": false,
-     "near": "New River Gorge middle"
+     "near": "New River Gorge south"
     },
     {
      "code": "commer",
      "name": "Common Merganser",
      "sci": "Mergus merganser",
-     "count": 3,
-     "seen": "2026-12-24 11:58",
-     "place": "New River Gorge NP--Madams Creek to Sandstone Falls (Summers Co.)",
-     "lat": 37.702,
-     "lon": -80.889,
+     "count": 18,
+     "seen": "2026-12-26 07:40",
+     "place": "Summersville Lake--Summersville Dam",
+     "lat": 38.224,
+     "lon": -80.888,
      "notable": false,
-     "near": "New River Gorge middle"
+     "near": "New River Gorge north"
     },
     {
      "code": "comrav",
      "name": "Common Raven",
      "sci": "Corvus corax",
-     "count": 2,
-     "seen": "2026-12-25 13:34",
-     "place": "New River Gorge NP--Endless Wall Trailhead #1",
-     "lat": 38.063,
-     "lon": -81.057,
+     "count": 1,
+     "seen": "2026-12-26 11:54",
+     "place": "Pipestem Resort SP--Nature Center",
+     "lat": 37.525,
+     "lon": -80.99,
      "notable": false,
-     "near": "New River Gorge north"
+     "near": "New River Gorge south"
     },
     {
      "code": "daejun",
      "name": "Dark-eyed Junco",
      "sci": "Junco hyemalis",
-     "count": 9,
-     "seen": "2026-12-25 13:34",
-     "place": "New River Gorge NP--Endless Wall Trailhead #1",
-     "lat": 38.063,
-     "lon": -81.057,
+     "count": 1,
+     "seen": "2026-12-26 11:54",
+     "place": "Pipestem Resort SP--Nature Center",
+     "lat": 37.525,
+     "lon": -80.99,
      "notable": false,
-     "near": "New River Gorge north"
+     "near": "New River Gorge south"
     },
     {
      "code": "dowwoo",
      "name": "Downy Woodpecker",
      "sci": "Dryobates pubescens",
-     "count": 1,
-     "seen": "2026-12-22 10:18",
-     "place": "Little Beaver SP",
-     "lat": 37.755,
-     "lon": -81.079,
-     "notable": false,
-     "near": "New River Gorge middle"
-    },
-    {
-     "code": "easblu",
-     "name": "Eastern Bluebird",
-     "sci": "Sialia sialis",
      "count": 3,
-     "seen": "2026-12-19 13:09",
-     "place": "Thurmond",
-     "lat": 37.957,
-     "lon": -81.079,
+     "seen": "2026-12-26 11:54",
+     "place": "Pipestem Resort SP--Nature Center",
+     "lat": 37.525,
+     "lon": -80.99,
      "notable": false,
-     "near": "New River Gorge north"
+     "near": "New River Gorge south"
     },
     {
-     "code": "easpho",
-     "name": "Eastern Phoebe",
-     "sci": "Sayornis phoebe",
-     "count": 1,
-     "seen": "2026-12-19 13:09",
-     "place": "Thurmond",
-     "lat": 37.957,
-     "lon": -81.079,
+     "code": "eastow",
+     "name": "Eastern Towhee",
+     "sci": "Pipilo erythrophthalmus",
+     "count": 2,
+     "seen": "2026-12-26 11:54",
+     "place": "Pipestem Resort SP--Nature Center",
+     "lat": 37.525,
+     "lon": -80.99,
      "notable": false,
-     "near": "New River Gorge north"
+     "near": "New River Gorge south"
     },
     {
      "code": "gadwal",
@@ -8697,50 +9215,26 @@
      "near": "New River Gorge south"
     },
     {
-     "code": "goleag",
-     "name": "Golden Eagle",
-     "sci": "Aquila chrysaetos",
-     "count": 1,
-     "seen": "2026-12-19 13:24",
-     "place": "Bluestone SP--Mouth of the Bluestone",
-     "lat": 37.612,
-     "lon": -80.917,
-     "notable": false,
-     "near": "New River Gorge south"
-    },
-    {
      "code": "gockin",
      "name": "Golden-crowned Kinglet",
      "sci": "Regulus satrapa",
-     "count": 3,
-     "seen": "2026-12-22 10:18",
-     "place": "Little Beaver SP",
-     "lat": 37.755,
-     "lon": -81.079,
+     "count": 4,
+     "seen": "2026-12-20 10:48",
+     "place": "New River Gorge NP--Endless Wall Trailhead #1",
+     "lat": 38.063,
+     "lon": -81.057,
      "notable": false,
-     "near": "New River Gorge middle"
+     "near": "New River Gorge north"
     },
     {
      "code": "grbher3",
      "name": "Great Blue Heron",
      "sci": "Ardea herodias",
      "count": 1,
-     "seen": "2026-12-24 11:58",
-     "place": "New River Gorge NP--Madams Creek to Sandstone Falls (Summers Co.)",
-     "lat": 37.702,
-     "lon": -80.889,
-     "notable": false,
-     "near": "New River Gorge middle"
-    },
-    {
-     "code": "haiwoo",
-     "name": "Hairy Woodpecker",
-     "sci": "Leuconotopicus villosus",
-     "count": 1,
-     "seen": "2026-12-19 15:11",
-     "place": "New River Gorge NP--Bridge Trail",
-     "lat": 38.07,
-     "lon": -81.096,
+     "seen": "2026-12-26 07:40",
+     "place": "Summersville Lake--Summersville Dam",
+     "lat": 38.224,
+     "lon": -80.888,
      "notable": false,
      "near": "New River Gorge north"
     },
@@ -8796,23 +9290,23 @@
      "code": "norcar",
      "name": "Northern Cardinal",
      "sci": "Cardinalis cardinalis",
-     "count": 4,
-     "seen": "2026-12-24 11:58",
-     "place": "New River Gorge NP--Madams Creek to Sandstone Falls (Summers Co.)",
-     "lat": 37.702,
-     "lon": -80.889,
+     "count": 2,
+     "seen": "2026-12-26 11:54",
+     "place": "Pipestem Resort SP--Nature Center",
+     "lat": 37.525,
+     "lon": -80.99,
      "notable": false,
-     "near": "New River Gorge middle"
+     "near": "New River Gorge south"
     },
     {
      "code": "pibgre",
      "name": "Pied-billed Grebe",
      "sci": "Podilymbus podiceps",
-     "count": 2,
-     "seen": "2026-12-20 10:15",
-     "place": "Gauley Bridge",
-     "lat": 38.163,
-     "lon": -81.196,
+     "count": 1,
+     "seen": "2026-12-26 07:40",
+     "place": "Summersville Lake--Summersville Dam",
+     "lat": 38.224,
+     "lon": -80.888,
      "notable": false,
      "near": "New River Gorge north"
     },
@@ -8820,13 +9314,25 @@
      "code": "pilwoo",
      "name": "Pileated Woodpecker",
      "sci": "Dryocopus pileatus",
-     "count": 2,
-     "seen": "2026-12-20 10:15",
-     "place": "Gauley Bridge",
-     "lat": 38.163,
-     "lon": -81.196,
+     "count": 1,
+     "seen": "2026-12-26 07:40",
+     "place": "Summersville Lake--Summersville Dam",
+     "lat": 38.224,
+     "lon": -80.888,
      "notable": false,
      "near": "New River Gorge north"
+    },
+    {
+     "code": "rebwoo",
+     "name": "Red-bellied Woodpecker",
+     "sci": "Melanerpes carolinus",
+     "count": 1,
+     "seen": "2026-12-26 11:54",
+     "place": "Pipestem Resort SP--Nature Center",
+     "lat": 37.525,
+     "lon": -80.99,
+     "notable": false,
+     "near": "New River Gorge south"
     },
     {
      "code": "rebmer",
@@ -8853,50 +9359,38 @@
      "near": "New River Gorge north"
     },
     {
-     "code": "rocpig",
-     "name": "Rock Pigeon",
-     "sci": "Columba livia",
-     "count": 22,
-     "seen": "2026-12-19 14:11",
-     "place": "Bellepoint Park",
-     "lat": 37.644,
-     "lon": -80.883,
+     "code": "ribgul",
+     "name": "Ring-billed Gull",
+     "sci": "Larus delawarensis",
+     "count": 1,
+     "seen": "2026-12-26 07:40",
+     "place": "Summersville Lake--Summersville Dam",
+     "lat": 38.224,
+     "lon": -80.888,
      "notable": false,
-     "near": "New River Gorge south"
-    },
-    {
-     "code": "sonspa",
-     "name": "Song Sparrow",
-     "sci": "Melospiza melodia",
-     "count": 2,
-     "seen": "2026-12-22 11:28",
-     "place": "New River Gorge NP Grandview--Tunnel Trail",
-     "lat": 37.831,
-     "lon": -81.062,
-     "notable": false,
-     "near": "New River Gorge middle"
+     "near": "New River Gorge north"
     },
     {
      "code": "tuftit",
      "name": "Tufted Titmouse",
      "sci": "Baeolophus bicolor",
-     "count": 3,
-     "seen": "2026-12-25 13:34",
-     "place": "New River Gorge NP--Endless Wall Trailhead #1",
-     "lat": 38.063,
-     "lon": -81.057,
+     "count": 12,
+     "seen": "2026-12-26 11:54",
+     "place": "Pipestem Resort SP--Nature Center",
+     "lat": 37.525,
+     "lon": -80.99,
      "notable": false,
-     "near": "New River Gorge north"
+     "near": "New River Gorge south"
     },
     {
      "code": "turvul",
      "name": "Turkey Vulture",
      "sci": "Cathartes aura",
      "count": 1,
-     "seen": "2026-12-24 13:36",
-     "place": "Bluestone SP--Mouth of the Bluestone",
-     "lat": 37.612,
-     "lon": -80.917,
+     "seen": "2026-12-26 11:54",
+     "place": "Pipestem Resort SP--Nature Center",
+     "lat": 37.525,
+     "lon": -80.99,
      "notable": false,
      "near": "New River Gorge south"
     },
@@ -8904,23 +9398,23 @@
      "code": "whbnut",
      "name": "White-breasted Nuthatch",
      "sci": "Sitta carolinensis",
-     "count": 1,
-     "seen": "2026-12-20 10:48",
-     "place": "New River Gorge NP--Endless Wall Trailhead #1",
-     "lat": 38.063,
-     "lon": -81.057,
+     "count": 4,
+     "seen": "2026-12-26 11:54",
+     "place": "Pipestem Resort SP--Nature Center",
+     "lat": 37.525,
+     "lon": -80.99,
      "notable": false,
-     "near": "New River Gorge north"
+     "near": "New River Gorge south"
     },
     {
      "code": "whtspa",
      "name": "White-throated Sparrow",
      "sci": "Zonotrichia albicollis",
      "count": 1,
-     "seen": "2026-12-22 11:18",
-     "place": "Bluestone SP",
-     "lat": 37.617,
-     "lon": -80.933,
+     "seen": "2026-12-26 11:54",
+     "place": "Pipestem Resort SP--Nature Center",
+     "lat": 37.525,
+     "lon": -80.99,
      "notable": false,
      "near": "New River Gorge south"
     },
@@ -9015,7 +9509,7 @@
      "name": "Snow Goose",
      "sci": "Anser caerulescens",
      "count": 6,
-     "seen": "2026-12-25 15:08",
+     "seen": "2026-12-26 11:43",
      "place": "Biltmore Estate--The Lagoon",
      "lat": 35.54,
      "lon": -82.561,
@@ -9038,37 +9532,37 @@
      "code": "y00475",
      "name": "American Coot",
      "sci": "Fulica americana",
-     "count": 30,
-     "seen": "2026-12-25 16:39",
-     "place": "Lake Julian Park",
-     "lat": 35.479,
-     "lon": -82.538,
+     "count": 45,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
-     "near": "Parkway near Asheville"
+     "near": "Black Balsam and Shining Rock"
     },
     {
      "code": "amecro",
      "name": "American Crow",
      "sci": "Corvus brachyrhynchos",
-     "count": 3,
-     "seen": "2026-12-24 15:21",
-     "place": "Nantahala NF--Jackrabbit Mountain Trail (Loop A)",
-     "lat": 35.014,
-     "lon": -83.768,
+     "count": null,
+     "seen": "2026-12-26 11:33",
+     "place": "Warren Wilson College--Farm Fields",
+     "lat": 35.607,
+     "lon": -82.435,
      "notable": false,
-     "near": "Wayah Bald and Standing Indian"
+     "near": "Mount Mitchell and the Black Mountains"
     },
     {
      "code": "amegfi",
      "name": "American Goldfinch",
      "sci": "Spinus tristis",
      "count": 4,
-     "seen": "2026-12-21 07:35",
-     "place": "Little Tennessee River--Calderwood Hwy.",
-     "lat": 35.546,
-     "lon": -84.071,
+     "seen": "2026-12-26 11:39",
+     "place": "Beaver Lake Bird Sanctuary",
+     "lat": 35.633,
+     "lon": -82.558,
      "notable": false,
-     "near": "Joyce Kilmer and the Cheoah district"
+     "near": "Parkway near Asheville"
     },
     {
      "code": "amekes",
@@ -9086,23 +9580,23 @@
      "code": "amepip",
      "name": "American Pipit",
      "sci": "Anthus rubescens",
-     "count": 30,
-     "seen": "2026-12-24 11:14",
-     "place": "Hooper Lane",
-     "lat": 35.398,
-     "lon": -82.544,
+     "count": 10,
+     "seen": "2026-12-26 11:33",
+     "place": "Warren Wilson College--Farm Fields",
+     "lat": 35.607,
+     "lon": -82.435,
      "notable": false,
-     "near": "Pisgah district near Brevard"
+     "near": "Parkway near Asheville"
     },
     {
      "code": "amerob",
      "name": "American Robin",
      "sci": "Turdus migratorius",
-     "count": 10,
-     "seen": "2026-12-25 16:39",
-     "place": "Lake Julian Park",
-     "lat": 35.479,
-     "lon": -82.538,
+     "count": 1,
+     "seen": "2026-12-26 11:03",
+     "place": "Azalea Park",
+     "lat": 35.576,
+     "lon": -82.485,
      "notable": false,
      "near": "Parkway near Asheville"
     },
@@ -9117,18 +9611,6 @@
      "lon": -82.975,
      "notable": false,
      "near": "Black Balsam and Shining Rock"
-    },
-    {
-     "code": "baleag",
-     "name": "Bald Eagle",
-     "sci": "Haliaeetus leucocephalus",
-     "count": 2,
-     "seen": "2026-12-25 11:56",
-     "place": "Lake Julian Park",
-     "lat": 35.479,
-     "lon": -82.538,
-     "notable": false,
-     "near": "Parkway near Asheville"
     },
     {
      "code": "brdowl",
@@ -9147,12 +9629,12 @@
      "name": "Belted Kingfisher",
      "sci": "Megaceryle alcyon",
      "count": 1,
-     "seen": "2026-12-25 11:03",
-     "place": "Osceola Lake",
-     "lat": 35.294,
-     "lon": -82.476,
+     "seen": "2026-12-26 11:39",
+     "place": "Beaver Lake Bird Sanctuary",
+     "lat": 35.633,
+     "lon": -82.558,
      "notable": false,
-     "near": "Pisgah district near Brevard"
+     "near": "Parkway near Asheville"
     },
     {
      "code": "blkvul",
@@ -9170,25 +9652,13 @@
      "code": "blujay",
      "name": "Blue Jay",
      "sci": "Cyanocitta cristata",
-     "count": null,
-     "seen": "2026-12-24 14:25",
-     "place": "Oak Hill Community Park & Forest",
-     "lat": 35.753,
-     "lon": -81.751,
-     "notable": false,
-     "near": "Linville Gorge and Grandfather"
-    },
-    {
-     "code": "bongul",
-     "name": "Bonaparte's Gull",
-     "sci": "Chroicocephalus philadelphia",
      "count": 1,
-     "seen": "2026-12-19 13:00",
-     "place": "Lake Junaluska",
-     "lat": 35.528,
-     "lon": -82.975,
+     "seen": "2026-12-26 11:33",
+     "place": "Warren Wilson College--Farm Fields",
+     "lat": 35.607,
+     "lon": -82.435,
      "notable": false,
-     "near": "Black Balsam and Shining Rock"
+     "near": "Parkway near Asheville"
     },
     {
      "code": "brncre",
@@ -9219,10 +9689,10 @@
      "name": "Bufflehead",
      "sci": "Bucephala albeola",
      "count": 10,
-     "seen": "2026-12-25 16:39",
-     "place": "Lake Julian Park",
-     "lat": 35.479,
-     "lon": -82.538,
+     "seen": "2026-12-26 11:39",
+     "place": "Beaver Lake Bird Sanctuary",
+     "lat": 35.633,
+     "lon": -82.558,
      "notable": false,
      "near": "Parkway near Asheville"
     },
@@ -9230,11 +9700,11 @@
      "code": "cangoo",
      "name": "Canada Goose",
      "sci": "Branta canadensis",
-     "count": 20,
-     "seen": "2026-12-25 16:39",
-     "place": "Lake Julian Park",
-     "lat": 35.479,
-     "lon": -82.538,
+     "count": null,
+     "seen": "2026-12-26 11:43",
+     "place": "Biltmore Estate--The Lagoon",
+     "lat": 35.54,
+     "lon": -82.561,
      "notable": false,
      "near": "Parkway near Asheville"
     },
@@ -9242,35 +9712,23 @@
      "code": "carchi",
      "name": "Carolina Chickadee",
      "sci": "Poecile carolinensis",
-     "count": 2,
-     "seen": "2026-12-25 16:39",
-     "place": "Lake Julian Park",
-     "lat": 35.479,
-     "lon": -82.538,
+     "count": 6,
+     "seen": "2026-12-26 10:26",
+     "place": "Grandfather Mountain--Nature Museum",
+     "lat": 36.09,
+     "lon": -81.835,
      "notable": false,
-     "near": "Parkway near Asheville"
+     "near": "Roan Highlands at Carvers Gap"
     },
     {
      "code": "carwre",
      "name": "Carolina Wren",
      "sci": "Thryothorus ludovicianus",
      "count": 2,
-     "seen": "2026-12-25 16:39",
-     "place": "Lake Julian Park",
-     "lat": 35.479,
-     "lon": -82.538,
-     "notable": false,
-     "near": "Parkway near Asheville"
-    },
-    {
-     "code": "cedwax",
-     "name": "Cedar Waxwing",
-     "sci": "Bombycilla cedrorum",
-     "count": 3,
-     "seen": "2026-12-19 14:26",
-     "place": "Meadows Loop Trail",
-     "lat": 35.655,
-     "lon": -82.171,
+     "seen": "2026-12-26 11:33",
+     "place": "Warren Wilson College--Farm Fields",
+     "lat": 35.607,
+     "lon": -82.435,
      "notable": false,
      "near": "Mount Mitchell and the Black Mountains"
     },
@@ -9278,13 +9736,13 @@
      "code": "chispa",
      "name": "Chipping Sparrow",
      "sci": "Spizella passerina",
-     "count": 2,
-     "seen": "2026-12-25 10:44",
-     "place": "Osceola Lake",
-     "lat": 35.294,
-     "lon": -82.476,
+     "count": 1,
+     "seen": "2026-12-26 11:33",
+     "place": "Warren Wilson College--Farm Fields",
+     "lat": 35.607,
+     "lon": -82.435,
      "notable": false,
-     "near": "Pisgah district near Brevard"
+     "near": "Parkway near Asheville"
     },
     {
      "code": "comloo",
@@ -9302,13 +9760,13 @@
      "code": "commer",
      "name": "Common Merganser",
      "sci": "Mergus merganser",
-     "count": 5,
-     "seen": "2026-12-24 09:15",
-     "place": "Osceola Lake",
-     "lat": 35.294,
-     "lon": -82.476,
+     "count": 15,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
-     "near": "Pisgah district near Brevard"
+     "near": "Black Balsam and Shining Rock"
     },
     {
      "code": "comrav",
@@ -9323,14 +9781,50 @@
      "near": "Pisgah district near Brevard"
     },
     {
+     "code": "coohaw",
+     "name": "Cooper's Hawk",
+     "sci": "Astur cooperii",
+     "count": 1,
+     "seen": "2026-12-26 11:11",
+     "place": "Biltmore Estate--Deer Park River Trail",
+     "lat": 35.553,
+     "lon": -82.587,
+     "notable": false,
+     "near": "Parkway near Asheville"
+    },
+    {
+     "code": "daejun",
+     "name": "Dark-eyed Junco",
+     "sci": "Junco hyemalis",
+     "count": 5,
+     "seen": "2026-12-26 10:26",
+     "place": "Grandfather Mountain--Nature Museum",
+     "lat": 36.09,
+     "lon": -81.835,
+     "notable": false,
+     "near": "Roan Highlands at Carvers Gap"
+    },
+    {
+     "code": "dowwoo",
+     "name": "Downy Woodpecker",
+     "sci": "Dryobates pubescens",
+     "count": 2,
+     "seen": "2026-12-26 11:39",
+     "place": "Beaver Lake Bird Sanctuary",
+     "lat": 35.633,
+     "lon": -82.558,
+     "notable": false,
+     "near": "Parkway near Asheville"
+    },
+    {
      "code": "easblu",
      "name": "Eastern Bluebird",
      "sci": "Sialia sialis",
-     "count": 2,
-     "seen": "2026-12-25 16:39",
-     "place": "Lake Julian Park",
-     "lat": 35.479,
-     "lon": -82.538,
+     "count": 1,
+     "seen": "2026-12-26 11:11",
+     "place": "Biltmore Estate--Deer Park River Trail",
+     "lat": 35.553,
+     "lon": -82.587,
      "notable": false,
      "near": "Parkway near Asheville"
     },
@@ -9339,10 +9833,10 @@
      "name": "Eastern Meadowlark",
      "sci": "Sturnella magna",
      "count": 7,
-     "seen": "2026-12-20 13:02",
-     "place": "Warren Wilson College--Farm Fields",
-     "lat": 35.607,
-     "lon": -82.435,
+     "seen": "2026-12-26 09:47",
+     "place": "Biltmore Estate--Deer Park River Trail",
+     "lat": 35.553,
+     "lon": -82.587,
      "notable": false,
      "near": "Parkway near Asheville"
     },
@@ -9350,13 +9844,13 @@
      "code": "easpho",
      "name": "Eastern Phoebe",
      "sci": "Sayornis phoebe",
-     "count": null,
-     "seen": "2026-12-24 14:25",
-     "place": "Oak Hill Community Park & Forest",
-     "lat": 35.753,
-     "lon": -81.751,
+     "count": 1,
+     "seen": "2026-12-26 11:39",
+     "place": "Beaver Lake Bird Sanctuary",
+     "lat": 35.633,
+     "lon": -82.558,
      "notable": false,
-     "near": "Linville Gorge and Grandfather"
+     "near": "Parkway near Asheville"
     },
     {
      "code": "easowl1",
@@ -9374,20 +9868,20 @@
      "code": "eastow",
      "name": "Eastern Towhee",
      "sci": "Pipilo erythrophthalmus",
-     "count": null,
-     "seen": "2026-12-24 14:25",
-     "place": "Oak Hill Community Park & Forest",
-     "lat": 35.753,
-     "lon": -81.751,
+     "count": 3,
+     "seen": "2026-12-26 11:33",
+     "place": "Warren Wilson College--Farm Fields",
+     "lat": 35.607,
+     "lon": -82.435,
      "notable": false,
-     "near": "Linville Gorge and Grandfather"
+     "near": "Parkway near Asheville"
     },
     {
      "code": "egygoo",
      "name": "Egyptian Goose",
      "sci": "Alopochen aegyptiaca",
      "count": 3,
-     "seen": "2026-12-25 11:56",
+     "seen": "2026-12-26 09:12",
      "place": "Lake Julian Park",
      "lat": 35.479,
      "lon": -82.538,
@@ -9398,11 +9892,11 @@
      "code": "eursta",
      "name": "European Starling",
      "sci": "Sturnus vulgaris",
-     "count": 8,
-     "seen": "2026-12-24 12:36",
-     "place": "Waynesville Greenway",
-     "lat": 35.5,
-     "lon": -82.981,
+     "count": 4,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
      "near": "Black Balsam and Shining Rock"
     },
@@ -9410,23 +9904,23 @@
      "code": "fiespa",
      "name": "Field Sparrow",
      "sci": "Spizella pusilla",
-     "count": null,
-     "seen": "2026-12-24 14:25",
-     "place": "Oak Hill Community Park & Forest",
-     "lat": 35.753,
-     "lon": -81.751,
+     "count": 3,
+     "seen": "2026-12-26 09:33",
+     "place": "Biltmore Estate--The Lagoon",
+     "lat": 35.54,
+     "lon": -82.561,
      "notable": false,
-     "near": "Linville Gorge and Grandfather"
+     "near": "Parkway near Asheville"
     },
     {
      "code": "fiscro",
      "name": "Fish Crow",
      "sci": "Corvus ossifragus",
-     "count": 1,
-     "seen": "2026-12-24 10:08",
-     "place": "Beaver Lake Bird Sanctuary",
-     "lat": 35.633,
-     "lon": -82.558,
+     "count": null,
+     "seen": "2026-12-26 11:33",
+     "place": "Warren Wilson College--Farm Fields",
+     "lat": 35.607,
+     "lon": -82.435,
      "notable": false,
      "near": "Parkway near Asheville"
     },
@@ -9435,12 +9929,12 @@
      "name": "Fox Sparrow",
      "sci": "Passerella iliaca",
      "count": 1,
-     "seen": "2026-12-22 11:54",
-     "place": "Mills River Park",
-     "lat": 35.383,
-     "lon": -82.549,
+     "seen": "2026-12-26 11:33",
+     "place": "Warren Wilson College--Farm Fields",
+     "lat": 35.607,
+     "lon": -82.435,
      "notable": false,
-     "near": "Pisgah district near Brevard"
+     "near": "Parkway near Asheville"
     },
     {
      "code": "gadwal",
@@ -9458,13 +9952,13 @@
      "code": "gockin",
      "name": "Golden-crowned Kinglet",
      "sci": "Regulus satrapa",
-     "count": null,
-     "seen": "2026-12-24 14:25",
-     "place": "Oak Hill Community Park & Forest",
-     "lat": 35.753,
-     "lon": -81.751,
+     "count": 2,
+     "seen": "2026-12-21 07:35",
+     "place": "Little Tennessee River--Calderwood Hwy.",
+     "lat": 35.546,
+     "lon": -84.071,
      "notable": false,
-     "near": "Linville Gorge and Grandfather"
+     "near": "Joyce Kilmer and the Cheoah district"
     },
     {
      "code": "gragoo",
@@ -9482,11 +9976,11 @@
      "code": "grbher3",
      "name": "Great Blue Heron",
      "sci": "Ardea herodias",
-     "count": 1,
-     "seen": "2026-12-25 16:39",
-     "place": "Lake Julian Park",
-     "lat": 35.479,
-     "lon": -82.538,
+     "count": 2,
+     "seen": "2026-12-26 11:43",
+     "place": "Biltmore Estate--The Lagoon",
+     "lat": 35.54,
+     "lon": -82.561,
      "notable": false,
      "near": "Parkway near Asheville"
     },
@@ -9494,13 +9988,13 @@
      "code": "gnwtea",
      "name": "Green-winged Teal",
      "sci": "Anas crecca",
-     "count": 1,
-     "seen": "2026-12-25 16:39",
-     "place": "Lake Julian Park",
-     "lat": 35.479,
-     "lon": -82.538,
+     "count": 2,
+     "seen": "2026-12-22 15:15",
+     "place": "Ecusta Pond (private)",
+     "lat": 35.258,
+     "lon": -82.694,
      "notable": false,
-     "near": "Parkway near Asheville"
+     "near": "Pisgah district near Brevard"
     },
     {
      "code": "haiwoo",
@@ -9531,7 +10025,7 @@
      "name": "Hooded Merganser",
      "sci": "Lophodytes cucullatus",
      "count": 4,
-     "seen": "2026-12-25 15:08",
+     "seen": "2026-12-26 11:43",
      "place": "Biltmore Estate--The Lagoon",
      "lat": 35.54,
      "lon": -82.561,
@@ -9543,7 +10037,7 @@
      "name": "Horned Grebe",
      "sci": "Podiceps auritus",
      "count": 2,
-     "seen": "2026-12-25 16:39",
+     "seen": "2026-12-26 09:12",
      "place": "Lake Julian Park",
      "lat": 35.479,
      "lon": -82.538,
@@ -9554,25 +10048,25 @@
      "code": "houfin",
      "name": "House Finch",
      "sci": "Haemorhous mexicanus",
-     "count": 3,
-     "seen": "2026-12-25 16:39",
-     "place": "Lake Julian Park",
-     "lat": 35.479,
-     "lon": -82.538,
+     "count": 2,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
-     "near": "Parkway near Asheville"
+     "near": "Black Balsam and Shining Rock"
     },
     {
      "code": "houspa",
      "name": "House Sparrow",
      "sci": "Passer domesticus",
-     "count": 1,
-     "seen": "2026-12-25 11:56",
-     "place": "Lake Julian Park",
-     "lat": 35.479,
-     "lon": -82.538,
+     "count": 2,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
-     "near": "Parkway near Asheville"
+     "near": "Black Balsam and Shining Rock"
     },
     {
      "code": "killde",
@@ -9591,7 +10085,19 @@
      "name": "Lesser Scaup",
      "sci": "Aythya affinis",
      "count": 1,
-     "seen": "2026-12-25 15:08",
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
+     "notable": false,
+     "near": "Black Balsam and Shining Rock"
+    },
+    {
+     "code": "mallar3",
+     "name": "Mallard",
+     "sci": "Anas platyrhynchos",
+     "count": 3,
+     "seen": "2026-12-26 11:43",
      "place": "Biltmore Estate--The Lagoon",
      "lat": 35.54,
      "lon": -82.561,
@@ -9599,28 +10105,16 @@
      "near": "Parkway near Asheville"
     },
     {
-     "code": "mallar3",
-     "name": "Mallard",
-     "sci": "Anas platyrhynchos",
-     "count": 5,
-     "seen": "2026-12-25 16:39",
-     "place": "Lake Julian Park",
-     "lat": 35.479,
-     "lon": -82.538,
-     "notable": false,
-     "near": "Parkway near Asheville"
-    },
-    {
      "code": "moudov",
      "name": "Mourning Dove",
      "sci": "Zenaida macroura",
-     "count": null,
-     "seen": "2026-12-24 14:25",
-     "place": "Oak Hill Community Park & Forest",
-     "lat": 35.753,
-     "lon": -81.751,
+     "count": 2,
+     "seen": "2026-12-26 11:11",
+     "place": "Biltmore Estate--Deer Park River Trail",
+     "lat": 35.553,
+     "lon": -82.587,
      "notable": false,
-     "near": "Linville Gorge and Grandfather"
+     "near": "Parkway near Asheville"
     },
     {
      "code": "musduc",
@@ -9638,8 +10132,8 @@
      "code": "mutswa",
      "name": "Mute Swan",
      "sci": "Cygnus olor",
-     "count": 10,
-     "seen": "2026-12-24 10:12",
+     "count": 5,
+     "seen": "2026-12-26 09:33",
      "place": "Lake Junaluska",
      "lat": 35.528,
      "lon": -82.975,
@@ -9650,25 +10144,25 @@
      "code": "norcar",
      "name": "Northern Cardinal",
      "sci": "Cardinalis cardinalis",
-     "count": 2,
-     "seen": "2026-12-25 16:39",
-     "place": "Lake Julian Park",
-     "lat": 35.479,
-     "lon": -82.538,
+     "count": 1,
+     "seen": "2026-12-26 11:59",
+     "place": "Blue Ridge Pkwy--Craven Gap",
+     "lat": 35.646,
+     "lon": -82.494,
      "notable": false,
-     "near": "Parkway near Asheville"
+     "near": "Mount Mitchell and the Black Mountains"
     },
     {
      "code": "norfli",
      "name": "Northern Flicker",
      "sci": "Colaptes auratus",
-     "count": null,
-     "seen": "2026-12-24 14:25",
-     "place": "Oak Hill Community Park & Forest",
-     "lat": 35.753,
-     "lon": -81.751,
+     "count": 1,
+     "seen": "2026-12-26 09:47",
+     "place": "Biltmore Estate--Deer Park River Trail",
+     "lat": 35.553,
+     "lon": -82.587,
      "notable": false,
-     "near": "Linville Gorge and Grandfather"
+     "near": "Parkway near Asheville"
     },
     {
      "code": "norhar2",
@@ -9692,17 +10186,17 @@
      "lat": 35.633,
      "lon": -82.558,
      "notable": false,
-     "near": "Parkway near Asheville"
+     "near": "Craggy Gardens"
     },
     {
      "code": "normoc",
      "name": "Northern Mockingbird",
      "sci": "Mimus polyglottos",
      "count": 1,
-     "seen": "2026-12-25 16:39",
-     "place": "Lake Julian Park",
-     "lat": 35.479,
-     "lon": -82.538,
+     "seen": "2026-12-26 10:18",
+     "place": "Azalea Park",
+     "lat": 35.576,
+     "lon": -82.485,
      "notable": false,
      "near": "Parkway near Asheville"
     },
@@ -9734,20 +10228,32 @@
      "code": "pibgre",
      "name": "Pied-billed Grebe",
      "sci": "Podilymbus podiceps",
-     "count": 2,
-     "seen": "2026-12-25 16:39",
-     "place": "Lake Julian Park",
-     "lat": 35.479,
-     "lon": -82.538,
+     "count": 8,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
-     "near": "Parkway near Asheville"
+     "near": "Black Balsam and Shining Rock"
     },
     {
      "code": "pilwoo",
      "name": "Pileated Woodpecker",
      "sci": "Dryocopus pileatus",
      "count": 1,
-     "seen": "2026-12-25 16:39",
+     "seen": "2026-12-26 11:17",
+     "place": "Silver-Line Park",
+     "lat": 35.626,
+     "lon": -82.583,
+     "notable": false,
+     "near": "Parkway near Asheville"
+    },
+    {
+     "code": "pinwar",
+     "name": "Pine Warbler",
+     "sci": "Setophaga pinus",
+     "count": 1,
+     "seen": "2026-12-26 07:25",
      "place": "Lake Julian Park",
      "lat": 35.479,
      "lon": -82.538,
@@ -9770,11 +10276,11 @@
      "code": "rebwoo",
      "name": "Red-bellied Woodpecker",
      "sci": "Melanerpes carolinus",
-     "count": 4,
-     "seen": "2026-12-25 16:39",
-     "place": "Lake Julian Park",
-     "lat": 35.479,
-     "lon": -82.538,
+     "count": 2,
+     "seen": "2026-12-26 11:33",
+     "place": "Warren Wilson College--Farm Fields",
+     "lat": 35.607,
+     "lon": -82.435,
      "notable": false,
      "near": "Parkway near Asheville"
     },
@@ -9782,37 +10288,37 @@
      "code": "rebnut",
      "name": "Red-breasted Nuthatch",
      "sci": "Sitta canadensis",
-     "count": 1,
-     "seen": "2026-12-25 10:52",
-     "place": "Gorges SP",
-     "lat": 35.097,
-     "lon": -82.945,
+     "count": 7,
+     "seen": "2026-12-26 10:26",
+     "place": "Grandfather Mountain--Nature Museum",
+     "lat": 36.09,
+     "lon": -81.835,
      "notable": false,
-     "near": "Panthertown and Highlands"
+     "near": "Roan Highlands at Carvers Gap"
     },
     {
      "code": "reshaw",
      "name": "Red-shouldered Hawk",
      "sci": "Buteo lineatus",
      "count": 1,
-     "seen": "2026-12-25 11:03",
-     "place": "Osceola Lake",
-     "lat": 35.294,
-     "lon": -82.476,
+     "seen": "2026-12-26 11:39",
+     "place": "Beaver Lake Bird Sanctuary",
+     "lat": 35.633,
+     "lon": -82.558,
      "notable": false,
-     "near": "Pisgah district near Brevard"
+     "near": "Parkway near Asheville"
     },
     {
      "code": "rethaw",
      "name": "Red-tailed Hawk",
      "sci": "Buteo jamaicensis",
-     "count": 2,
-     "seen": "2026-12-25 07:25",
-     "place": "Osceola Lake",
-     "lat": 35.294,
-     "lon": -82.476,
+     "count": 1,
+     "seen": "2026-12-26 11:03",
+     "place": "Azalea Park",
+     "lat": 35.576,
+     "lon": -82.485,
      "notable": false,
-     "near": "Pisgah district near Brevard"
+     "near": "Parkway near Asheville"
     },
     {
      "code": "rewbla",
@@ -9842,61 +10348,61 @@
      "code": "ribgul",
      "name": "Ring-billed Gull",
      "sci": "Larus delawarensis",
-     "count": 2,
-     "seen": "2026-12-22 13:30",
-     "place": "Lake Julian Park",
-     "lat": 35.479,
-     "lon": -82.538,
+     "count": 1,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
-     "near": "Parkway near Asheville"
+     "near": "Black Balsam and Shining Rock"
     },
     {
      "code": "rinduc",
      "name": "Ring-necked Duck",
      "sci": "Aythya collaris",
-     "count": 11,
-     "seen": "2026-12-24 10:12",
-     "place": "Lake Junaluska",
-     "lat": 35.528,
-     "lon": -82.975,
+     "count": 2,
+     "seen": "2026-12-26 11:39",
+     "place": "Beaver Lake Bird Sanctuary",
+     "lat": 35.633,
+     "lon": -82.558,
      "notable": false,
-     "near": "Black Balsam and Shining Rock"
+     "near": "Parkway near Asheville"
     },
     {
      "code": "rocpig",
      "name": "Rock Pigeon",
      "sci": "Columba livia",
-     "count": 25,
-     "seen": "2026-12-24 10:12",
-     "place": "Lake Junaluska",
-     "lat": 35.528,
-     "lon": -82.975,
+     "count": 30,
+     "seen": "2026-12-26 11:33",
+     "place": "Warren Wilson College--Farm Fields",
+     "lat": 35.607,
+     "lon": -82.435,
      "notable": false,
-     "near": "Black Balsam and Shining Rock"
+     "near": "Parkway near Asheville"
     },
     {
      "code": "ruckin",
      "name": "Ruby-crowned Kinglet",
      "sci": "Corthylio calendula",
      "count": 1,
-     "seen": "2026-12-24 15:21",
-     "place": "Nantahala NF--Jackrabbit Mountain Trail (Loop A)",
-     "lat": 35.014,
-     "lon": -83.768,
+     "seen": "2026-12-26 09:33",
+     "place": "Biltmore Estate--The Lagoon",
+     "lat": 35.54,
+     "lon": -82.561,
      "notable": false,
-     "near": "Wayah Bald and Standing Indian"
+     "near": "Parkway near Asheville"
     },
     {
      "code": "rudduc",
      "name": "Ruddy Duck",
      "sci": "Oxyura jamaicensis",
-     "count": 2,
-     "seen": "2026-12-25 11:56",
-     "place": "Lake Julian Park",
-     "lat": 35.479,
-     "lon": -82.538,
+     "count": 11,
+     "seen": "2026-12-26 09:33",
+     "place": "Lake Junaluska",
+     "lat": 35.528,
+     "lon": -82.975,
      "notable": false,
-     "near": "Parkway near Asheville"
+     "near": "Black Balsam and Shining Rock"
     },
     {
      "code": "rusbla",
@@ -9914,13 +10420,13 @@
      "code": "savspa",
      "name": "Savannah Sparrow",
      "sci": "Passerculus sandwichensis",
-     "count": 1,
-     "seen": "2026-12-24 11:41",
-     "place": "Beaver Lake Bird Sanctuary",
-     "lat": 35.633,
-     "lon": -82.558,
+     "count": 2,
+     "seen": "2026-12-26 11:11",
+     "place": "Biltmore Estate--Deer Park River Trail",
+     "lat": 35.553,
+     "lon": -82.587,
      "notable": false,
-     "near": "Craggy Gardens"
+     "near": "Parkway near Asheville"
     },
     {
      "code": "shshaw",
@@ -9938,25 +10444,25 @@
      "code": "sonspa",
      "name": "Song Sparrow",
      "sci": "Melospiza melodia",
-     "count": null,
-     "seen": "2026-12-24 14:25",
-     "place": "Oak Hill Community Park & Forest",
-     "lat": 35.753,
-     "lon": -81.751,
+     "count": 1,
+     "seen": "2026-12-26 11:54",
+     "place": "Ledges Whitewater River Park",
+     "lat": 35.684,
+     "lon": -82.618,
      "notable": false,
-     "near": "Linville Gorge and Grandfather"
+     "near": "Parkway near Asheville"
     },
     {
      "code": "swaspa",
      "name": "Swamp Sparrow",
      "sci": "Melospiza georgiana",
-     "count": 4,
-     "seen": "2026-12-21 14:40",
-     "place": "Warren Wilson College--Farm Fields",
-     "lat": 35.607,
-     "lon": -82.435,
+     "count": 1,
+     "seen": "2026-12-26 11:39",
+     "place": "Beaver Lake Bird Sanctuary",
+     "lat": 35.633,
+     "lon": -82.558,
      "notable": false,
-     "near": "Mount Mitchell and the Black Mountains"
+     "near": "Parkway near Asheville"
     },
     {
      "code": "swagoo1",
@@ -9974,11 +10480,11 @@
      "code": "tuftit",
      "name": "Tufted Titmouse",
      "sci": "Baeolophus bicolor",
-     "count": 2,
-     "seen": "2026-12-25 16:39",
-     "place": "Lake Julian Park",
-     "lat": 35.479,
-     "lon": -82.538,
+     "count": 1,
+     "seen": "2026-12-26 10:35",
+     "place": "Beaver Lake Bird Sanctuary",
+     "lat": 35.633,
+     "lon": -82.558,
      "notable": false,
      "near": "Parkway near Asheville"
     },
@@ -9987,46 +10493,46 @@
      "name": "Turkey Vulture",
      "sci": "Cathartes aura",
      "count": 1,
-     "seen": "2026-12-24 15:21",
-     "place": "Nantahala NF--Jackrabbit Mountain Trail (Loop A)",
-     "lat": 35.014,
-     "lon": -83.768,
+     "seen": "2026-12-26 11:39",
+     "place": "Beaver Lake Bird Sanctuary",
+     "lat": 35.633,
+     "lon": -82.558,
      "notable": false,
-     "near": "Wayah Bald and Standing Indian"
+     "near": "Parkway near Asheville"
     },
     {
      "code": "whbnut",
      "name": "White-breasted Nuthatch",
      "sci": "Sitta carolinensis",
-     "count": 2,
-     "seen": "2026-12-24 15:21",
-     "place": "Nantahala NF--Jackrabbit Mountain Trail (Loop A)",
-     "lat": 35.014,
-     "lon": -83.768,
+     "count": 1,
+     "seen": "2026-12-26 11:40",
+     "place": "Woodfin River Park",
+     "lat": 35.631,
+     "lon": -82.601,
      "notable": false,
-     "near": "Wayah Bald and Standing Indian"
+     "near": "Parkway near Asheville"
     },
     {
      "code": "whcspa",
      "name": "White-crowned Sparrow",
      "sci": "Zonotrichia leucophrys",
      "count": 1,
-     "seen": "2026-12-24 10:00",
-     "place": "Beaver Lake Bird Sanctuary",
-     "lat": 35.633,
-     "lon": -82.558,
+     "seen": "2026-12-26 11:11",
+     "place": "Biltmore Estate--Deer Park River Trail",
+     "lat": 35.553,
+     "lon": -82.587,
      "notable": false,
-     "near": "Craggy Gardens"
+     "near": "Parkway near Asheville"
     },
     {
      "code": "whtspa",
      "name": "White-throated Sparrow",
      "sci": "Zonotrichia albicollis",
-     "count": 5,
-     "seen": "2026-12-25 16:39",
-     "place": "Lake Julian Park",
-     "lat": 35.479,
-     "lon": -82.538,
+     "count": 12,
+     "seen": "2026-12-26 11:39",
+     "place": "Beaver Lake Bird Sanctuary",
+     "lat": 35.633,
+     "lon": -82.558,
      "notable": false,
      "near": "Parkway near Asheville"
     },
@@ -10034,32 +10540,32 @@
      "code": "wiltur",
      "name": "Wild Turkey",
      "sci": "Meleagris gallopavo",
-     "count": 22,
-     "seen": "2026-12-24 10:00",
-     "place": "N.C. Department of Agriculture and Consumer Services, Mountain Research Station aka Test Farm",
-     "lat": 35.486,
-     "lon": -82.968,
+     "count": 25,
+     "seen": "2026-12-26 09:33",
+     "place": "Biltmore Estate--The Lagoon",
+     "lat": 35.54,
+     "lon": -82.561,
      "notable": false,
-     "near": "Black Balsam and Shining Rock"
+     "near": "Parkway near Asheville"
     },
     {
      "code": "winwre3",
      "name": "Winter Wren",
      "sci": "Nannus hiemalis",
-     "count": 2,
-     "seen": "2026-12-21 10:17",
-     "place": "Blue Ridge Pkwy--Devil's Courthouse Overlook",
-     "lat": 35.305,
-     "lon": -82.899,
+     "count": 1,
+     "seen": "2026-12-26 11:39",
+     "place": "Beaver Lake Bird Sanctuary",
+     "lat": 35.633,
+     "lon": -82.558,
      "notable": false,
-     "near": "Panthertown and Highlands"
+     "near": "Parkway near Asheville"
     },
     {
      "code": "wooduc",
      "name": "Wood Duck",
      "sci": "Aix sponsa",
      "count": 2,
-     "seen": "2026-12-24 10:12",
+     "seen": "2026-12-26 09:33",
      "place": "Lake Junaluska",
      "lat": 35.528,
      "lon": -82.975,
@@ -10071,22 +10577,22 @@
      "name": "Yellow-bellied Sapsucker",
      "sci": "Sphyrapicus varius",
      "count": 1,
-     "seen": "2026-12-24 15:21",
-     "place": "Nantahala NF--Jackrabbit Mountain Trail (Loop A)",
-     "lat": 35.014,
-     "lon": -83.768,
+     "seen": "2026-12-26 11:33",
+     "place": "Warren Wilson College--Farm Fields",
+     "lat": 35.607,
+     "lon": -82.435,
      "notable": false,
-     "near": "Wayah Bald and Standing Indian"
+     "near": "Parkway near Asheville"
     },
     {
      "code": "yerwar",
      "name": "Yellow-rumped Warbler",
      "sci": "Setophaga coronata",
      "count": 1,
-     "seen": "2026-12-25 16:39",
-     "place": "Lake Julian Park",
-     "lat": 35.479,
-     "lon": -82.538,
+     "seen": "2026-12-26 11:11",
+     "place": "Biltmore Estate--Deer Park River Trail",
+     "lat": 35.553,
+     "lon": -82.587,
      "notable": false,
      "near": "Parkway near Asheville"
     }
@@ -10102,13 +10608,13 @@
     "side": "forest",
     "lat": 37.88639,
     "lon": -79.5575,
-    "airC": 6.9,
-    "surfaceC": 13.2,
+    "airC": 5.5,
+    "surfaceC": 7.1,
     "visibilityM": null,
     "precipRate": 0.0,
-    "humidity": 28.0,
+    "humidity": 37.0,
     "windKph": 0.0,
-    "updated": "2026-12-26T12:42:21-05:00"
+    "updated": "2026-12-26T17:01:57-05:00"
    },
    {
     "id": "NWRO-ESS-US211-E-00042",
@@ -10116,13 +10622,13 @@
     "side": "forest",
     "lat": 38.64275,
     "lon": -78.611683,
-    "airC": 6.7,
-    "surfaceC": 10.4,
+    "airC": 7.3,
+    "surfaceC": 5.9,
     "visibilityM": null,
     "precipRate": 0.0,
-    "humidity": 40.0,
+    "humidity": 42.0,
     "windKph": 0.0,
-    "updated": "2026-12-26T12:41:08-05:00"
+    "updated": "2026-12-26T17:01:08-05:00"
    },
    {
     "id": "NWRO-ESS-I81-N-01830",
@@ -10130,13 +10636,13 @@
     "side": "forest",
     "lat": 37.70669,
     "lon": -79.46077,
-    "airC": 10.4,
+    "airC": 7.0,
     "surfaceC": 0.4,
     "visibilityM": 2000.0,
     "precipRate": 0.0,
-    "humidity": 27.0,
+    "humidity": 51.0,
     "windKph": 0.0,
-    "updated": "2026-12-26T12:41:20-05:00"
+    "updated": "2026-12-26T17:01:20-05:00"
    },
    {
     "id": "NWRO-ESS-US33-W-00455",
@@ -10158,13 +10664,13 @@
     "side": "park",
     "lat": 38.912208,
     "lon": -78.075139,
-    "airC": 8.8,
-    "surfaceC": 11.3,
+    "airC": 5.1,
+    "surfaceC": 5.9,
     "visibilityM": 2000.0,
     "precipRate": 0.0,
-    "humidity": 34.0,
+    "humidity": 45.0,
     "windKph": 0.0,
-    "updated": "2026-12-26T12:42:21-05:00"
+    "updated": "2026-12-26T17:02:09-05:00"
    },
    {
     "id": "NWRO-ESS-I64-W-01011",
@@ -10172,13 +10678,13 @@
     "side": "park",
     "lat": 38.0382,
     "lon": -78.83838,
-    "airC": 9.3,
-    "surfaceC": 11.6,
+    "airC": 5.2,
+    "surfaceC": 7.0,
     "visibilityM": 2000.0,
     "precipRate": 0.0,
-    "humidity": 26.0,
-    "windKph": 1.1,
-    "updated": "2026-12-26T12:43:08-05:00"
+    "humidity": 52.0,
+    "windKph": 1.2,
+    "updated": "2026-12-26T17:02:44-05:00"
    },
    {
     "id": "NWRO-ESS-SR259-Bergton",
@@ -10186,13 +10692,13 @@
     "side": "forest",
     "lat": 38.752109,
     "lon": -78.915896,
-    "airC": 12.9,
-    "surfaceC": 10.5,
-    "visibilityM": 1950.0,
+    "airC": 6.1,
+    "surfaceC": 5.8,
+    "visibilityM": 1984.0,
     "precipRate": 0.0,
-    "humidity": 21.0,
-    "windKph": 0.8,
-    "updated": "2026-12-26T12:43:44-05:00"
+    "humidity": 50.0,
+    "windKph": 0.0,
+    "updated": "2026-12-26T17:02:44-05:00"
    },
    {
     "id": "NWRO-ESS-US211-E-00043",
@@ -10200,13 +10706,13 @@
     "side": "park",
     "lat": 38.660684,
     "lon": -78.318726,
-    "airC": 6.2,
-    "surfaceC": 5.7,
+    "airC": 2.8,
+    "surfaceC": 1.9,
     "visibilityM": 2000.0,
     "precipRate": 0.0,
-    "humidity": 30.0,
-    "windKph": 5.0,
-    "updated": "2026-12-26T12:43:44-05:00"
+    "humidity": 43.0,
+    "windKph": 0.1,
+    "updated": "2026-12-26T17:02:44-05:00"
    }
   ]
  },
@@ -10217,7 +10723,7 @@
    "items": [
     {
      "title": "Incident INNW12032183727-12262026 updated",
-     "description": "On US-250 West in Albemarle County, in the vicinity of Tanyard Path, motorists can expect delays due to congestion. Traffic backups are approximately 3.0 miles.",
+     "description": "On US-250 West in Albemarle County, in the vicinity of Tanyard Path, motorists can expect delays due to congestion. Traffic backups are approximately 4.5 miles.",
      "lat": 38.02902,
      "lon": -78.80253,
      "line": null,
@@ -17456,526 +17962,6 @@
      "published": null,
      "side": "forest",
      "milesFromTrailhead": 1.2,
-     "id": "https://data.511-atis-ttrip-prod.iteriscloud.com/smarterRoads/roadCondition/detail/current/VATRAFFIC-WXNW4709241-12242026.xml",
-     "link": "https://data.511-atis-ttrip-prod.iteriscloud.com/smarterRoads/roadCondition/detail/current/VATRAFFIC-WXNW4709241-12242026.xml",
-     "tags": [
-      "description",
-      "guid",
-      "line",
-      "link",
-      "title"
-     ]
-    },
-    {
-     "title": "Road Condition WXNW4709241-12242026-25 updated",
-     "description": "county: Shenandoah (County)\n                    route: Rt. 675E (Shenandoah County)\n                    pavementCondition: impassable\n                    roadStatus: Closed\n                    category: Weather\n                    type: Flood\n                    message:",
-     "lat": 38.92425,
-     "lon": -78.6901,
-     "line": [
-      [
-       38.924252,
-       -78.690102
-      ],
-      [
-       38.924071,
-       -78.690005
-      ],
-      [
-       38.923953,
-       -78.689914
-      ],
-      [
-       38.923774,
-       -78.689736
-      ],
-      [
-       38.923635,
-       -78.689573
-      ],
-      [
-       38.923506,
-       -78.689342
-      ],
-      [
-       38.923445,
-       -78.689188
-      ],
-      [
-       38.923402,
-       -78.68899
-      ],
-      [
-       38.923359,
-       -78.68869
-      ],
-      [
-       38.923336,
-       -78.688463
-      ],
-      [
-       38.923318,
-       -78.688156
-      ],
-      [
-       38.923296,
-       -78.68802
-      ],
-      [
-       38.923232,
-       -78.6878
-      ],
-      [
-       38.923145,
-       -78.68765
-      ],
-      [
-       38.923026,
-       -78.687543
-      ],
-      [
-       38.922648,
-       -78.687349
-      ],
-      [
-       38.922035,
-       -78.686938
-      ],
-      [
-       38.921855,
-       -78.686856
-      ],
-      [
-       38.921794,
-       -78.686844
-      ],
-      [
-       38.921716,
-       -78.68687
-      ],
-      [
-       38.921649,
-       -78.686928
-      ],
-      [
-       38.921613,
-       -78.686986
-      ],
-      [
-       38.921595,
-       -78.687098
-      ],
-      [
-       38.921599,
-       -78.687179
-      ],
-      [
-       38.921619,
-       -78.687257
-      ],
-      [
-       38.921708,
-       -78.68746
-      ],
-      [
-       38.921878,
-       -78.687798
-      ],
-      [
-       38.921909,
-       -78.687915
-      ],
-      [
-       38.921908,
-       -78.688023
-      ],
-      [
-       38.921874,
-       -78.688138
-      ],
-      [
-       38.92182,
-       -78.688221
-      ],
-      [
-       38.921723,
-       -78.688309
-      ],
-      [
-       38.920275,
-       -78.689119
-      ],
-      [
-       38.919968,
-       -78.689247
-      ],
-      [
-       38.919854,
-       -78.689266
-      ],
-      [
-       38.919758,
-       -78.689261
-      ],
-      [
-       38.919683,
-       -78.689244
-      ],
-      [
-       38.919459,
-       -78.689152
-      ],
-      [
-       38.919363,
-       -78.689138
-      ],
-      [
-       38.919267,
-       -78.689142
-      ],
-      [
-       38.91919,
-       -78.689159
-      ],
-      [
-       38.918922,
-       -78.689263
-      ],
-      [
-       38.91853,
-       -78.689445
-      ],
-      [
-       38.918268,
-       -78.68953
-      ],
-      [
-       38.918034,
-       -78.689553
-      ],
-      [
-       38.917691,
-       -78.689508
-      ],
-      [
-       38.917515,
-       -78.689507
-      ],
-      [
-       38.917206,
-       -78.689559
-      ],
-      [
-       38.917044,
-       -78.689626
-      ],
-      [
-       38.916932,
-       -78.689704
-      ],
-      [
-       38.916816,
-       -78.689823
-      ],
-      [
-       38.916594,
-       -78.690173
-      ],
-      [
-       38.916421,
-       -78.690552
-      ],
-      [
-       38.916229,
-       -78.691129
-      ],
-      [
-       38.916156,
-       -78.691254
-      ],
-      [
-       38.916071,
-       -78.691337
-      ],
-      [
-       38.915815,
-       -78.691502
-      ],
-      [
-       38.915525,
-       -78.691738
-      ],
-      [
-       38.91533,
-       -78.691873
-      ],
-      [
-       38.915191,
-       -78.691887
-      ]
-     ],
-     "published": null,
-     "side": "forest",
-     "milesFromTrailhead": 0.0,
-     "id": "https://data.511-atis-ttrip-prod.iteriscloud.com/smarterRoads/roadCondition/detail/current/VATRAFFIC-WXNW4709241-12242026.xml",
-     "link": "https://data.511-atis-ttrip-prod.iteriscloud.com/smarterRoads/roadCondition/detail/current/VATRAFFIC-WXNW4709241-12242026.xml",
-     "tags": [
-      "description",
-      "guid",
-      "line",
-      "link",
-      "title"
-     ]
-    },
-    {
-     "title": "Road Condition WXNW4709241-12242026-26 updated",
-     "description": "county: Shenandoah (County)\n                    route: Rt. 675W (Shenandoah County)\n                    pavementCondition: impassable\n                    roadStatus: Closed\n                    category: Weather\n                    type: Flood\n                    message:",
-     "lat": 38.72825,
-     "lon": -78.51718,
-     "line": [
-      [
-       38.728254,
-       -78.517177
-      ],
-      [
-       38.728324,
-       -78.517255
-      ],
-      [
-       38.728488,
-       -78.517388
-      ],
-      [
-       38.72858,
-       -78.517441
-      ],
-      [
-       38.729254,
-       -78.51776
-      ],
-      [
-       38.729648,
-       -78.517923
-      ],
-      [
-       38.729875,
-       -78.517985
-      ],
-      [
-       38.730174,
-       -78.518039
-      ],
-      [
-       38.730264,
-       -78.51804
-      ],
-      [
-       38.730646,
-       -78.517967
-      ],
-      [
-       38.730855,
-       -78.517946
-      ],
-      [
-       38.731028,
-       -78.517983
-      ],
-      [
-       38.731125,
-       -78.518021
-      ],
-      [
-       38.731274,
-       -78.518108
-      ],
-      [
-       38.731387,
-       -78.518143
-      ],
-      [
-       38.731589,
-       -78.518156
-      ],
-      [
-       38.731681,
-       -78.51815
-      ],
-      [
-       38.731954,
-       -78.518101
-      ],
-      [
-       38.732231,
-       -78.51803
-      ],
-      [
-       38.732531,
-       -78.51797
-      ],
-      [
-       38.733301,
-       -78.517855
-      ],
-      [
-       38.733471,
-       -78.517804
-      ],
-      [
-       38.733481,
-       -78.517587
-      ],
-      [
-       38.733529,
-       -78.51716
-      ],
-      [
-       38.733858,
-       -78.515083
-      ],
-      [
-       38.733903,
-       -78.514901
-      ],
-      [
-       38.733955,
-       -78.514757
-      ],
-      [
-       38.73402,
-       -78.514621
-      ],
-      [
-       38.734097,
-       -78.514496
-      ],
-      [
-       38.734346,
-       -78.514144
-      ],
-      [
-       38.735598,
-       -78.512532
-      ],
-      [
-       38.735871,
-       -78.512198
-      ],
-      [
-       38.736056,
-       -78.512011
-      ],
-      [
-       38.736257,
-       -78.511854
-      ],
-      [
-       38.73644,
-       -78.511744
-      ],
-      [
-       38.737129,
-       -78.511425
-      ],
-      [
-       38.737696,
-       -78.511146
-      ],
-      [
-       38.737932,
-       -78.511053
-      ],
-      [
-       38.738232,
-       -78.511
-      ],
-      [
-       38.738719,
-       -78.510981
-      ],
-      [
-       38.74152,
-       -78.510972
-      ],
-      [
-       38.742055,
-       -78.510957
-      ],
-      [
-       38.742562,
-       -78.510912
-      ],
-      [
-       38.742825,
-       -78.510845
-      ],
-      [
-       38.743277,
-       -78.510668
-      ],
-      [
-       38.743549,
-       -78.510521
-      ],
-      [
-       38.744142,
-       -78.510114
-      ],
-      [
-       38.744327,
-       -78.510041
-      ],
-      [
-       38.744518,
-       -78.510013
-      ],
-      [
-       38.744703,
-       -78.510019
-      ],
-      [
-       38.74498,
-       -78.510054
-      ],
-      [
-       38.745806,
-       -78.510189
-      ],
-      [
-       38.746088,
-       -78.510257
-      ],
-      [
-       38.746286,
-       -78.510329
-      ],
-      [
-       38.747369,
-       -78.510882
-      ],
-      [
-       38.747512,
-       -78.510938
-      ],
-      [
-       38.747689,
-       -78.510982
-      ],
-      [
-       38.747929,
-       -78.511
-      ],
-      [
-       38.748665,
-       -78.510954
-      ],
-      [
-       38.748904,
-       -78.51091
-      ]
-     ],
-     "published": null,
-     "side": "forest",
-     "milesFromTrailhead": 0.0,
      "id": "https://data.511-atis-ttrip-prod.iteriscloud.com/smarterRoads/roadCondition/detail/current/VATRAFFIC-WXNW4709241-12242026.xml",
      "link": "https://data.511-atis-ttrip-prod.iteriscloud.com/smarterRoads/roadCondition/detail/current/VATRAFFIC-WXNW4709241-12242026.xml",
      "tags": [
