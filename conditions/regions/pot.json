@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-26T10:17:32Z",
+ "fetchedAt": "2026-12-26T17:44:22Z",
  "region": "pot",
  "air": {
   "status": "ok",
@@ -14,10 +14,10 @@
     "lat": 38.998,
     "lon": -77.249,
     "pollutant": "PM2.5",
-    "aqi": 49,
+    "aqi": 44,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 5:00 local"
+    "observed": "2026-12-26 12:00 local"
    },
    {
     "area": "Harpers Ferry",
@@ -29,10 +29,10 @@
     "lat": 39.325,
     "lon": -77.739,
     "pollutant": "PM2.5",
-    "aqi": 35,
+    "aqi": 28,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 5:00 local"
+    "observed": "2026-12-26 12:00 local"
    },
    {
     "area": "Catoctin Mountain",
@@ -44,10 +44,10 @@
     "lat": 39.654,
     "lon": -77.442,
     "pollutant": "PM2.5",
-    "aqi": 36,
+    "aqi": 29,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 5:00 local"
+    "observed": "2026-12-26 12:00 local"
    },
    {
     "area": "Prince William Forest",
@@ -58,11 +58,11 @@
     "source": "open-meteo",
     "lat": 38.576,
     "lon": -77.343,
-    "pollutant": "PM2.5",
-    "aqi": 31,
+    "pollutant": "O3",
+    "aqi": 23,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 5:00 local"
+    "observed": "2026-12-26 12:00 local"
    },
    {
     "area": "C&O Canal at Hancock",
@@ -74,10 +74,10 @@
     "lat": 39.7,
     "lon": -78.18,
     "pollutant": "PM2.5",
-    "aqi": 33,
+    "aqi": 29,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 5:00 local"
+    "observed": "2026-12-26 12:00 local"
    },
    {
     "area": "C&O Canal at Cumberland",
@@ -89,10 +89,10 @@
     "lat": 39.65,
     "lon": -78.76,
     "pollutant": "O3",
-    "aqi": 31,
+    "aqi": 30,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 5:00 local"
+    "observed": "2026-12-26 12:00 local"
    }
   ],
   "forecasts": [
@@ -282,6 +282,18 @@
   "status": "ok",
   "list": [
    {
+    "code": "balori",
+    "name": "Baltimore Oriole",
+    "sci": "Icterus galbula",
+    "count": 1,
+    "seen": "2026-12-26 11:28",
+    "place": "Occoquan Bay NWR",
+    "lat": 38.646,
+    "lon": -77.236,
+    "notable": true,
+    "near": "Prince William Forest"
+   },
+   {
     "code": "bawwar",
     "name": "Black-and-white Warbler",
     "sci": "Mniotilta varia",
@@ -354,18 +366,6 @@
     "near": "Great Falls and Washington"
    },
    {
-    "code": "forter",
-    "name": "Forster's Tern",
-    "sci": "Sterna forsteri",
-    "count": 2,
-    "seen": "2026-12-19 09:44",
-    "place": "Accotink Bay Wildlife Refuge",
-    "lat": 38.686,
-    "lon": -77.155,
-    "notable": true,
-    "near": "Prince William Forest"
-   },
-   {
     "code": "gwfgoo",
     "name": "Greater White-fronted Goose",
     "sci": "Anser albifrons",
@@ -394,7 +394,7 @@
     "name": "Mute Swan",
     "sci": "Cygnus olor",
     "count": 1,
-    "seen": "2026-12-24 11:55",
+    "seen": "2026-12-26 09:41",
     "place": "Gunners Lake",
     "lat": 39.164,
     "lon": -77.255,
@@ -418,10 +418,10 @@
     "name": "Red-flanked Bluetail",
     "sci": "Tarsiger cyanurus",
     "count": 1,
-    "seen": "2026-12-24 09:14",
-    "place": "stakeout Red-flanked Bluetail, Potomac River Islands MD (2026)",
-    "lat": 39.004,
-    "lon": -77.248,
+    "seen": "2026-12-26 10:11",
+    "place": "Great Falls Park",
+    "lat": 38.994,
+    "lon": -77.255,
     "notable": true,
     "near": "Great Falls and Washington"
    },
@@ -916,18 +916,6 @@
     "lon": -77.179,
     "notable": false,
     "near": "Great Falls and Washington"
-   },
-   {
-    "code": "easowl1",
-    "name": "Eastern Screech-Owl",
-    "sci": "Megascops asio",
-    "count": 1,
-    "seen": "2026-12-19 06:00",
-    "place": "Hallowing Point Association Park",
-    "lat": 38.636,
-    "lon": -77.144,
-    "notable": false,
-    "near": "Prince William Forest"
    },
    {
     "code": "eastow",
@@ -1742,18 +1730,6 @@
     "place": "Seneca Greenway and Magruder Branch Trails--Watkins Rd. - Huntmaster Rd.",
     "lat": 39.217,
     "lon": -77.208,
-    "notable": false,
-    "near": "Great Falls and Washington"
-   },
-   {
-    "code": "wilsni1",
-    "name": "Wilson's Snipe",
-    "sci": "Gallinago delicata",
-    "count": 1,
-    "seen": "2026-12-19 12:22",
-    "place": "Hughes Hollow - McKee Beshers WMA",
-    "lat": 39.08,
-    "lon": -77.404,
     "notable": false,
     "near": "Great Falls and Washington"
    },
