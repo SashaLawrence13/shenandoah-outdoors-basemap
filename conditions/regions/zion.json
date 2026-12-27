@@ -1,8 +1,8 @@
 {
- "fetchedAt": "2026-12-27T05:58:42Z",
+ "fetchedAt": "2026-12-27T13:36:48Z",
  "region": "zion",
  "air": {
-  "status": "stale",
+  "status": "ok",
   "observations": [
    {
     "area": "Springdale",
@@ -13,11 +13,11 @@
     "source": "open-meteo",
     "lat": 37.1889,
     "lon": -112.9986,
-    "pollutant": "O3",
-    "aqi": 36,
+    "pollutant": "PM2.5",
+    "aqi": 30,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 15:00 local"
+    "observed": "2026-12-27 6:00 local"
    },
    {
     "area": "Zion Canyon (The Grotto)",
@@ -28,11 +28,11 @@
     "source": "open-meteo",
     "lat": 37.259,
     "lon": -112.9482,
-    "pollutant": "O3",
-    "aqi": 36,
+    "pollutant": "PM2.5",
+    "aqi": 30,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 15:00 local"
+    "observed": "2026-12-27 6:00 local"
    },
    {
     "area": "Kolob Terrace (Lava Point)",
@@ -44,10 +44,10 @@
     "lat": 37.385,
     "lon": -113.039,
     "pollutant": "O3",
-    "aqi": 36,
+    "aqi": 32,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 15:00 local"
+    "observed": "2026-12-27 6:00 local"
    },
    {
     "area": "Kolob Canyons",
@@ -59,10 +59,10 @@
     "lat": 37.4575,
     "lon": -113.224,
     "pollutant": "O3",
-    "aqi": 44,
+    "aqi": 40,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-26 15:00 local"
+    "observed": "2026-12-27 6:00 local"
    }
   ],
   "forecasts": [
@@ -73,9 +73,9 @@
     "side": "forest",
     "region": "zion",
     "source": "open-meteo",
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "pollutant": "O3",
-    "aqi": 39,
+    "aqi": 40,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -88,22 +88,7 @@
     "side": "forest",
     "region": "zion",
     "source": "open-meteo",
-    "date": "2026-12-27",
-    "pollutant": "O3",
-    "aqi": 41,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Zion Canyon (The Grotto)",
-    "state": "UT",
-    "near": "zion-canyon",
-    "side": "forest",
-    "region": "zion",
-    "source": "open-meteo",
-    "date": "2026-12-26",
+    "date": "2026-12-28",
     "pollutant": "O3",
     "aqi": 39,
     "category": "Good",
@@ -120,20 +105,20 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "O3",
-    "aqi": 41,
+    "aqi": 40,
     "category": "Good",
     "level": 1,
     "actionDay": false,
     "discussion": ""
    },
    {
-    "area": "Kolob Terrace (Lava Point)",
+    "area": "Zion Canyon (The Grotto)",
     "state": "UT",
-    "near": "zion-kolob-terrace",
+    "near": "zion-canyon",
     "side": "forest",
     "region": "zion",
     "source": "open-meteo",
-    "date": "2026-12-26",
+    "date": "2026-12-28",
     "pollutant": "O3",
     "aqi": 39,
     "category": "Good",
@@ -150,22 +135,22 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "O3",
-    "aqi": 41,
+    "aqi": 40,
     "category": "Good",
     "level": 1,
     "actionDay": false,
     "discussion": ""
    },
    {
-    "area": "Kolob Canyons",
+    "area": "Kolob Terrace (Lava Point)",
     "state": "UT",
-    "near": "zion-kolob-canyons",
+    "near": "zion-kolob-terrace",
     "side": "forest",
     "region": "zion",
     "source": "open-meteo",
-    "date": "2026-12-26",
+    "date": "2026-12-28",
     "pollutant": "O3",
-    "aqi": 45,
+    "aqi": 38,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -181,13 +166,27 @@
     "date": "2026-12-27",
     "pollutant": "O3",
     "aqi": 45,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Kolob Canyons",
+    "state": "UT",
+    "near": "zion-kolob-canyons",
+    "side": "forest",
+    "region": "zion",
+    "source": "open-meteo",
+    "date": "2026-12-28",
+    "pollutant": "O3",
+    "aqi": 43,
     "category": "Good",
     "level": 1,
     "actionDay": false,
     "discussion": ""
    }
-  ],
-  "staleSince": "2026-12-27T05:58:42Z"
+  ]
  },
  "birds": {
   "status": "ok",
@@ -301,6 +300,18 @@
     "near": "Springdale"
    },
    {
+    "code": "casfin",
+    "name": "Cassin's Finch",
+    "sci": "Haemorhous cassinii",
+    "count": 1,
+    "seen": "2026-12-26 08:47",
+    "place": "Zion NP--Sand Bench Trail Loop",
+    "lat": 37.231,
+    "lon": -112.971,
+    "notable": false,
+    "near": "Springdale"
+   },
+   {
     "code": "cedwax",
     "name": "Cedar Waxwing",
     "sci": "Bombycilla cedrorum",
@@ -377,7 +388,7 @@
     "name": "Golden Eagle",
     "sci": "Aquila chrysaetos",
     "count": 1,
-    "seen": "2026-12-23 11:21",
+    "seen": "2026-12-23 12:26",
     "place": "Zion NP--Watchman Trail",
     "lat": 37.197,
     "lon": -112.974,
@@ -545,10 +556,10 @@
     "name": "Sharp-shinned Hawk",
     "sci": "Accipiter striatus",
     "count": 1,
-    "seen": "2026-12-23 09:15",
-    "place": "Zion NP--Grotto Picnic Area",
-    "lat": 37.259,
-    "lon": -112.952,
+    "seen": "2026-12-26 08:47",
+    "place": "Zion NP--Sand Bench Trail Loop",
+    "lat": 37.231,
+    "lon": -112.971,
     "notable": false,
     "near": "Springdale"
    },
@@ -597,6 +608,18 @@
     "place": "Grafton",
     "lat": 37.167,
     "lon": -113.082,
+    "notable": false,
+    "near": "Springdale"
+   },
+   {
+    "code": "wesblu",
+    "name": "Western Bluebird",
+    "sci": "Sialia mexicana",
+    "count": 9,
+    "seen": "2026-12-26 08:47",
+    "place": "Zion NP--Sand Bench Trail Loop",
+    "lat": 37.231,
+    "lon": -112.971,
     "notable": false,
     "near": "Springdale"
    },
