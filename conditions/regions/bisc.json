@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-28T01:20:37Z",
+ "fetchedAt": "2026-12-28T11:51:08Z",
  "region": "bisc",
  "air": {
   "status": "ok",
@@ -14,10 +14,10 @@
     "lat": 25.4646,
     "lon": -80.3349,
     "pollutant": "PM2.5",
-    "aqi": 50,
+    "aqi": 43,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-27 20:00 local"
+    "observed": "2026-12-28 6:00 local"
    },
    {
     "area": "Elliott Key",
@@ -29,10 +29,10 @@
     "lat": 25.4532,
     "lon": -80.1966,
     "pollutant": "PM2.5",
-    "aqi": 52,
-    "category": "Moderate",
-    "level": 2,
-    "observed": "2026-12-27 20:00 local"
+    "aqi": 50,
+    "category": "Good",
+    "level": 1,
+    "observed": "2026-12-28 6:00 local"
    }
   ],
   "forecasts": [
@@ -43,9 +43,9 @@
     "side": "forest",
     "region": "bisc",
     "source": "open-meteo",
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "pollutant": "PM2.5",
-    "aqi": 50,
+    "aqi": 49,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -58,26 +58,11 @@
     "side": "forest",
     "region": "bisc",
     "source": "open-meteo",
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "pollutant": "PM2.5",
-    "aqi": 50,
+    "aqi": 44,
     "category": "Good",
     "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Elliott Key",
-    "state": "FL",
-    "near": "bisc-elliott",
-    "side": "forest",
-    "region": "bisc",
-    "source": "open-meteo",
-    "date": "2026-12-27",
-    "pollutant": "O3",
-    "aqi": 54,
-    "category": "Moderate",
-    "level": 2,
     "actionDay": false,
     "discussion": ""
    },
@@ -95,12 +80,39 @@
     "level": 2,
     "actionDay": false,
     "discussion": ""
+   },
+   {
+    "area": "Elliott Key",
+    "state": "FL",
+    "near": "bisc-elliott",
+    "side": "forest",
+    "region": "bisc",
+    "source": "open-meteo",
+    "date": "2026-12-29",
+    "pollutant": "PM2.5",
+    "aqi": 51,
+    "category": "Moderate",
+    "level": 2,
+    "actionDay": false,
+    "discussion": ""
    }
   ]
  },
  "birds": {
   "status": "ok",
   "list": [
+   {
+    "code": "banswa",
+    "name": "Bank Swallow",
+    "sci": "Riparia riparia",
+    "count": 2,
+    "seen": "2026-12-27 06:25",
+    "place": "Frog Pond WMA--south of Hainlin Mill Sparrow Drive, north of S332D impoundment",
+    "lat": 25.524,
+    "lon": -80.569,
+    "notable": true,
+    "near": "Convoy Point"
+   },
    {
     "code": "blugrb1",
     "name": "Blue Grosbeak",
@@ -138,18 +150,6 @@
     "near": "Convoy Point"
    },
    {
-    "code": "crecar1",
-    "name": "Crested Caracara (Northern)",
-    "sci": "Caracara plancus",
-    "count": 1,
-    "seen": "2026-12-21 06:20",
-    "place": "Southern Glades Trail (C111 Canal outside ENP)",
-    "lat": 25.403,
-    "lon": -80.559,
-    "notable": true,
-    "near": "Convoy Point"
-   },
-   {
     "code": "dickci",
     "name": "Dickcissel",
     "sci": "Spiza americana",
@@ -158,6 +158,18 @@
     "place": "L31W Canal (north of SR9336)",
     "lat": 25.399,
     "lon": -80.573,
+    "notable": true,
+    "near": "Convoy Point"
+   },
+   {
+    "code": "marwre3",
+    "name": "Eastern Marsh Wren (Common)",
+    "sci": "Cistothorus palustris",
+    "count": 2,
+    "seen": "2026-12-27 06:25",
+    "place": "Frog Pond WMA--south of Hainlin Mill Sparrow Drive, north of S332D impoundment",
+    "lat": 25.524,
+    "lon": -80.569,
     "notable": true,
     "near": "Convoy Point"
    },
@@ -546,6 +558,18 @@
     "near": "Convoy Point"
    },
    {
+    "code": "buwtea",
+    "name": "Blue-winged Teal",
+    "sci": "Spatula discors",
+    "count": 3,
+    "seen": "2026-12-27 06:25",
+    "place": "Frog Pond WMA--south of Hainlin Mill Sparrow Drive, north of S332D impoundment",
+    "lat": 25.524,
+    "lon": -80.569,
+    "notable": false,
+    "near": "Convoy Point"
+   },
+   {
     "code": "bongul",
     "name": "Bonaparte's Gull",
     "sci": "Chroicocephalus philadelphia",
@@ -609,11 +633,11 @@
     "code": "cavswa",
     "name": "Cave Swallow",
     "sci": "Petrochelidon fulva",
-    "count": 5,
-    "seen": "2026-12-27 13:38",
-    "place": "Audubon Park",
-    "lat": 25.456,
-    "lon": -80.456,
+    "count": 130,
+    "seen": "2026-12-27 16:47",
+    "place": "Portofino Plaza Swallow Colony",
+    "lat": 25.475,
+    "lon": -80.446,
     "notable": false,
     "near": "Convoy Point"
    },
@@ -682,24 +706,12 @@
     "name": "Cooper's Hawk",
     "sci": "Astur cooperii",
     "count": 1,
-    "seen": "2026-12-27 10:40",
-    "place": "Fuchs/Meissner Hammocks EEL Preserve (restricted access)",
-    "lat": 25.484,
-    "lon": -80.513,
+    "seen": "2026-12-21 14:57",
+    "place": "Coral Reef Park",
+    "lat": 25.631,
+    "lon": -80.32,
     "notable": false,
-    "near": "Convoy Point"
-   },
-   {
-    "code": "y00678",
-    "name": "Crested Caracara",
-    "sci": "Caracara plancus",
-    "count": 1,
-    "seen": "2026-12-21 06:20",
-    "place": "Southern Glades Trail (C111 Canal outside ENP)",
-    "lat": 25.403,
-    "lon": -80.559,
-    "notable": false,
-    "near": "Convoy Point"
+    "near": "Elliott Key"
    },
    {
     "code": "doccor",
@@ -734,6 +746,18 @@
     "place": "Frog Pond WMA--Lucky Hammock",
     "lat": 25.396,
     "lon": -80.567,
+    "notable": false,
+    "near": "Convoy Point"
+   },
+   {
+    "code": "eamwre1",
+    "name": "Eastern Marsh Wren",
+    "sci": "Cistothorus palustris",
+    "count": 2,
+    "seen": "2026-12-27 06:25",
+    "place": "Frog Pond WMA--south of Hainlin Mill Sparrow Drive, north of S332D impoundment",
+    "lat": 25.524,
+    "lon": -80.569,
     "notable": false,
     "near": "Convoy Point"
    },
@@ -970,10 +994,10 @@
     "name": "Least Flycatcher",
     "sci": "Empidonax minimus",
     "count": 1,
-    "seen": "2026-12-27 09:49",
-    "place": "Southern Glades Trail (C111 Canal outside ENP)",
-    "lat": 25.403,
-    "lon": -80.559,
+    "seen": "2026-12-27 07:05",
+    "place": "Frog Pond WMA--Lucky Hammock",
+    "lat": 25.396,
+    "lon": -80.567,
     "notable": false,
     "near": "Convoy Point"
    },
@@ -1029,11 +1053,11 @@
     "code": "linspa",
     "name": "Lincoln's Sparrow",
     "sci": "Melospiza lincolnii",
-    "count": 2,
-    "seen": "2026-12-22 06:37",
-    "place": "Southern Glades Trail (C111 Canal outside ENP)",
-    "lat": 25.403,
-    "lon": -80.559,
+    "count": 1,
+    "seen": "2026-12-27 06:25",
+    "place": "Frog Pond WMA--south of Hainlin Mill Sparrow Drive, north of S332D impoundment",
+    "lat": 25.524,
+    "lon": -80.569,
     "notable": false,
     "near": "Convoy Point"
    },
@@ -1461,11 +1485,11 @@
     "code": "savspa",
     "name": "Savannah Sparrow",
     "sci": "Passerculus sandwichensis",
-    "count": 6,
-    "seen": "2026-12-27 09:03",
-    "place": "Homestead Racetrack Fields",
-    "lat": 25.467,
-    "lon": -80.404,
+    "count": 1,
+    "seen": "2026-12-27 12:49",
+    "place": "L31W Canal (north of SR9336)",
+    "lat": 25.399,
+    "lon": -80.573,
     "notable": false,
     "near": "Convoy Point"
    },
@@ -1569,11 +1593,11 @@
     "code": "swaspa",
     "name": "Swamp Sparrow",
     "sci": "Melospiza georgiana",
-    "count": 1,
-    "seen": "2026-12-27 08:53",
-    "place": "Cutler Wetlands Flow Way",
-    "lat": 25.554,
-    "lon": -80.346,
+    "count": 2,
+    "seen": "2026-12-27 12:49",
+    "place": "L31W Canal (north of SR9336)",
+    "lat": 25.399,
+    "lon": -80.573,
     "notable": false,
     "near": "Convoy Point"
    },
