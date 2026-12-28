@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-27T19:52:13Z",
+ "fetchedAt": "2026-12-28T01:20:37Z",
  "region": "thro",
  "air": {
   "status": "ok",
@@ -17,7 +17,7 @@
     "aqi": 29,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-27 12:00 local"
+    "observed": "2026-12-27 18:00 local"
    },
    {
     "area": "Painted Canyon",
@@ -29,10 +29,10 @@
     "lat": 46.8955,
     "lon": -103.3818,
     "pollutant": "O3",
-    "aqi": 29,
+    "aqi": 28,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-27 12:00 local"
+    "observed": "2026-12-27 18:00 local"
    },
    {
     "area": "North Unit Visitor Center",
@@ -47,7 +47,7 @@
     "aqi": 28,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-27 13:00 local"
+    "observed": "2026-12-27 19:00 local"
    }
   ],
   "forecasts": [
@@ -60,7 +60,7 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "O3",
-    "aqi": 31,
+    "aqi": 32,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -75,7 +75,7 @@
     "source": "open-meteo",
     "date": "2026-12-28",
     "pollutant": "O3",
-    "aqi": 31,
+    "aqi": 32,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -90,7 +90,7 @@
     "source": "open-meteo",
     "date": "2026-12-27",
     "pollutant": "O3",
-    "aqi": 30,
+    "aqi": 31,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -105,7 +105,7 @@
     "source": "open-meteo",
     "date": "2026-12-28",
     "pollutant": "O3",
-    "aqi": 30,
+    "aqi": 31,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -144,43 +144,67 @@
   ]
  },
  "birds": {
-  "status": "stale",
+  "status": "ok",
   "list": [
+   {
+    "code": "amekes",
+    "name": "American Kestrel",
+    "sci": "Falco sparverius",
+    "count": 1,
+    "seen": "2026-12-27 13:00",
+    "place": "Theodore Roosevelt NP (North Unit)",
+    "lat": 47.599,
+    "lon": -103.26,
+    "notable": false,
+    "near": "North Unit Visitor Center"
+   },
    {
     "code": "amerob",
     "name": "American Robin",
     "sci": "Turdus migratorius",
-    "count": null,
-    "seen": "2026-12-24 07:16",
-    "place": "Theodore Roosevelt NP (South Unit)",
-    "lat": 46.947,
-    "lon": -103.454,
+    "count": 50,
+    "seen": "2026-12-27 13:00",
+    "place": "Theodore Roosevelt NP (North Unit)",
+    "lat": 47.599,
+    "lon": -103.26,
     "notable": false,
-    "near": "South Unit Visitor Center in Medora"
+    "near": "North Unit Visitor Center"
    },
    {
     "code": "bkbmag1",
     "name": "Black-billed Magpie",
     "sci": "Pica hudsonia",
-    "count": 4,
-    "seen": "2026-12-24 07:16",
-    "place": "Theodore Roosevelt NP (South Unit)",
-    "lat": 46.947,
-    "lon": -103.454,
+    "count": 2,
+    "seen": "2026-12-27 13:00",
+    "place": "Theodore Roosevelt NP (North Unit)",
+    "lat": 47.599,
+    "lon": -103.26,
     "notable": false,
-    "near": "South Unit Visitor Center in Medora"
+    "near": "North Unit Visitor Center"
+   },
+   {
+    "code": "bkcchi",
+    "name": "Black-capped Chickadee",
+    "sci": "Poecile atricapillus",
+    "count": 5,
+    "seen": "2026-12-27 13:00",
+    "place": "Theodore Roosevelt NP (North Unit)",
+    "lat": 47.599,
+    "lon": -103.26,
+    "notable": false,
+    "near": "North Unit Visitor Center"
    },
    {
     "code": "cedwax",
     "name": "Cedar Waxwing",
     "sci": "Bombycilla cedrorum",
-    "count": 4,
-    "seen": "2026-12-23 13:47",
-    "place": "Theodore Roosevelt NP (South Unit)",
-    "lat": 46.947,
-    "lon": -103.454,
+    "count": 10,
+    "seen": "2026-12-27 13:00",
+    "place": "Theodore Roosevelt NP (North Unit)",
+    "lat": 47.599,
+    "lon": -103.26,
     "notable": false,
-    "near": "South Unit Visitor Center in Medora"
+    "near": "North Unit Visitor Center"
    },
    {
     "code": "goleag",
@@ -193,18 +217,6 @@
     "lon": -103.454,
     "notable": false,
     "near": "South Unit Visitor Center in Medora"
-   },
-   {
-    "code": "norhar2",
-    "name": "Northern Harrier",
-    "sci": "Circus hudsonius",
-    "count": 1,
-    "seen": "2026-12-20 14:22",
-    "place": "Theodore Roosevelt NP--Scenic Drive (North Unit)",
-    "lat": 47.593,
-    "lon": -103.308,
-    "notable": false,
-    "near": "North Unit Visitor Center"
    },
    {
     "code": "norshr4",
@@ -254,7 +266,6 @@
     "notable": false,
     "near": "South Unit Visitor Center in Medora"
    }
-  ],
-  "staleSince": "2026-12-27T19:52:13Z"
+  ]
  }
 }
