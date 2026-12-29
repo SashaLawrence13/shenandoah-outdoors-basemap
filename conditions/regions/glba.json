@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-29T07:22:52Z",
+ "fetchedAt": "2026-12-29T17:23:42Z",
  "region": "glba",
  "air": {
   "status": "ok",
@@ -14,28 +14,13 @@
     "lat": 58.4547,
     "lon": -135.8824,
     "pollutant": "O3",
-    "aqi": 37,
+    "aqi": 36,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-28 22:00 local"
+    "observed": "2026-12-29 8:00 local"
    }
   ],
   "forecasts": [
-   {
-    "area": "Bartlett Cove",
-    "state": "AK",
-    "near": "glba-bartlett-cove",
-    "side": "forest",
-    "region": "glba",
-    "source": "open-meteo",
-    "date": "2026-12-28",
-    "pollutant": "O3",
-    "aqi": 38,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
    {
     "area": "Bartlett Cove",
     "state": "AK",
@@ -50,11 +35,26 @@
     "level": 1,
     "actionDay": false,
     "discussion": ""
+   },
+   {
+    "area": "Bartlett Cove",
+    "state": "AK",
+    "near": "glba-bartlett-cove",
+    "side": "forest",
+    "region": "glba",
+    "source": "open-meteo",
+    "date": "2026-12-30",
+    "pollutant": "O3",
+    "aqi": 34,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
    }
   ]
  },
  "birds": {
-  "status": "ok",
+  "status": "stale",
   "list": [
    {
     "code": "blktur",
@@ -212,6 +212,7 @@
     "notable": false,
     "near": "Bartlett Cove"
    }
-  ]
+  ],
+  "staleSince": "2026-12-29T17:23:42Z"
  }
 }

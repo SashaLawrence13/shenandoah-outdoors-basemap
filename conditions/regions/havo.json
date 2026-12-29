@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-29T07:22:52Z",
+ "fetchedAt": "2026-12-29T17:23:42Z",
  "region": "havo",
  "air": {
   "status": "ok",
@@ -14,10 +14,10 @@
     "lat": 19.4295,
     "lon": -155.2575,
     "pollutant": "PM2.5",
-    "aqi": 35,
+    "aqi": 32,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-28 21:00 local"
+    "observed": "2026-12-29 7:00 local"
    },
    {
     "area": "End of Chain of Craters Road",
@@ -29,10 +29,10 @@
     "lat": 19.2944,
     "lon": -155.0868,
     "pollutant": "PM2.5",
-    "aqi": 52,
-    "category": "Moderate",
-    "level": 2,
-    "observed": "2026-12-28 21:00 local"
+    "aqi": 49,
+    "category": "Good",
+    "level": 1,
+    "observed": "2026-12-29 7:00 local"
    },
    {
     "area": "Mauna Loa Road",
@@ -44,10 +44,10 @@
     "lat": 19.4934,
     "lon": -155.3843,
     "pollutant": "PM2.5",
-    "aqi": 35,
+    "aqi": 32,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-28 21:00 local"
+    "observed": "2026-12-29 7:00 local"
    },
    {
     "area": "Kahuku",
@@ -59,10 +59,10 @@
     "lat": 19.13,
     "lon": -155.68,
     "pollutant": "O3",
-    "aqi": 38,
+    "aqi": 34,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-28 21:00 local"
+    "observed": "2026-12-29 7:00 local"
    }
   ],
   "forecasts": [
@@ -73,9 +73,9 @@
     "side": "forest",
     "region": "havo",
     "source": "open-meteo",
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "pollutant": "O3",
-    "aqi": 38,
+    "aqi": 36,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -88,9 +88,9 @@
     "side": "forest",
     "region": "havo",
     "source": "open-meteo",
-    "date": "2026-12-29",
-    "pollutant": "PM2.5",
-    "aqi": 39,
+    "date": "2026-12-30",
+    "pollutant": "O3",
+    "aqi": 37,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -103,11 +103,11 @@
     "side": "forest",
     "region": "havo",
     "source": "open-meteo",
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "pollutant": "PM2.5",
-    "aqi": 52,
-    "category": "Moderate",
-    "level": 2,
+    "aqi": 49,
+    "category": "Good",
+    "level": 1,
     "actionDay": false,
     "discussion": ""
    },
@@ -118,7 +118,7 @@
     "side": "forest",
     "region": "havo",
     "source": "open-meteo",
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "pollutant": "PM2.5",
     "aqi": 53,
     "category": "Moderate",
@@ -133,9 +133,9 @@
     "side": "forest",
     "region": "havo",
     "source": "open-meteo",
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "pollutant": "O3",
-    "aqi": 38,
+    "aqi": 36,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -148,24 +148,9 @@
     "side": "forest",
     "region": "havo",
     "source": "open-meteo",
-    "date": "2026-12-29",
-    "pollutant": "PM2.5",
-    "aqi": 39,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Kahuku",
-    "state": "HI",
-    "near": "havo-kahuku",
-    "side": "forest",
-    "region": "havo",
-    "source": "open-meteo",
-    "date": "2026-12-28",
+    "date": "2026-12-30",
     "pollutant": "O3",
-    "aqi": 40,
+    "aqi": 37,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -179,8 +164,23 @@
     "region": "havo",
     "source": "open-meteo",
     "date": "2026-12-29",
-    "pollutant": "PM2.5",
-    "aqi": 41,
+    "pollutant": "O3",
+    "aqi": 38,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Kahuku",
+    "state": "HI",
+    "near": "havo-kahuku",
+    "side": "forest",
+    "region": "havo",
+    "source": "open-meteo",
+    "date": "2026-12-30",
+    "pollutant": "O3",
+    "aqi": 39,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -189,7 +189,7 @@
   ]
  },
  "birds": {
-  "status": "ok",
+  "status": "stale",
   "list": [
    {
     "code": "akiapo",
@@ -635,6 +635,7 @@
     "notable": false,
     "near": "Kahuku"
    }
-  ]
+  ],
+  "staleSince": "2026-12-29T17:23:42Z"
  }
 }
