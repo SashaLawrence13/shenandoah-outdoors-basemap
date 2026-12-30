@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-29T23:46:11Z",
+ "fetchedAt": "2026-12-30T06:48:19Z",
  "region": "bisc",
  "air": {
   "status": "ok",
@@ -14,10 +14,10 @@
     "lat": 25.4646,
     "lon": -80.3349,
     "pollutant": "O3",
-    "aqi": 36,
+    "aqi": 33,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-29 18:00 local"
+    "observed": "2026-12-30 1:00 local"
    },
    {
     "area": "Elliott Key",
@@ -29,28 +29,13 @@
     "lat": 25.4532,
     "lon": -80.1966,
     "pollutant": "PM2.5",
-    "aqi": 41,
+    "aqi": 39,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-29 18:00 local"
+    "observed": "2026-12-30 1:00 local"
    }
   ],
   "forecasts": [
-   {
-    "area": "Convoy Point",
-    "state": "FL",
-    "near": "bisc-convoy",
-    "side": "forest",
-    "region": "bisc",
-    "source": "open-meteo",
-    "date": "2026-12-29",
-    "pollutant": "O3",
-    "aqi": 37,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
    {
     "area": "Convoy Point",
     "state": "FL",
@@ -67,15 +52,15 @@
     "discussion": ""
    },
    {
-    "area": "Elliott Key",
+    "area": "Convoy Point",
     "state": "FL",
-    "near": "bisc-elliott",
+    "near": "bisc-convoy",
     "side": "forest",
     "region": "bisc",
     "source": "open-meteo",
-    "date": "2026-12-29",
-    "pollutant": "O3",
-    "aqi": 42,
+    "date": "2026-12-31",
+    "pollutant": "PM2.5",
+    "aqi": 47,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -95,11 +80,26 @@
     "level": 1,
     "actionDay": false,
     "discussion": ""
+   },
+   {
+    "area": "Elliott Key",
+    "state": "FL",
+    "near": "bisc-elliott",
+    "side": "forest",
+    "region": "bisc",
+    "source": "open-meteo",
+    "date": "2026-12-31",
+    "pollutant": "PM2.5",
+    "aqi": 51,
+    "category": "Moderate",
+    "level": 2,
+    "actionDay": false,
+    "discussion": ""
    }
   ]
  },
  "birds": {
-  "status": "ok",
+  "status": "stale",
   "list": [
    {
     "code": "banswa",
@@ -2033,6 +2033,7 @@
     "notable": false,
     "near": "Convoy Point"
    }
-  ]
+  ],
+  "staleSince": "2026-12-30T06:48:19Z"
  }
 }
