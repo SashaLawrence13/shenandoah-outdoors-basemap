@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-30T06:48:19Z",
+ "fetchedAt": "2026-12-30T21:10:14Z",
  "region": "blca",
  "air": {
   "status": "ok",
@@ -17,7 +17,7 @@
     "aqi": 41,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-29 23:00 local"
+    "observed": "2026-12-30 14:00 local"
    },
    {
     "area": "North Rim Ranger Station",
@@ -32,7 +32,7 @@
     "aqi": 41,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-29 23:00 local"
+    "observed": "2026-12-30 14:00 local"
    }
   ],
   "forecasts": [
@@ -43,9 +43,9 @@
     "side": "forest",
     "region": "blca",
     "source": "open-meteo",
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "pollutant": "O3",
-    "aqi": 42,
+    "aqi": 45,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -58,6 +58,21 @@
     "side": "forest",
     "region": "blca",
     "source": "open-meteo",
+    "date": "2026-12-31",
+    "pollutant": "O3",
+    "aqi": 45,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "North Rim Ranger Station",
+    "state": "CO",
+    "near": "blca-north-rim",
+    "side": "forest",
+    "region": "blca",
+    "source": "open-meteo",
     "date": "2026-12-30",
     "pollutant": "O3",
     "aqi": 45,
@@ -73,22 +88,7 @@
     "side": "forest",
     "region": "blca",
     "source": "open-meteo",
-    "date": "2026-12-29",
-    "pollutant": "O3",
-    "aqi": 42,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "North Rim Ranger Station",
-    "state": "CO",
-    "near": "blca-north-rim",
-    "side": "forest",
-    "region": "blca",
-    "source": "open-meteo",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "pollutant": "O3",
     "aqi": 45,
     "category": "Good",
@@ -99,7 +99,7 @@
   ]
  },
  "birds": {
-  "status": "stale",
+  "status": "ok",
   "list": [
    {
     "code": "mexduc",
@@ -142,10 +142,22 @@
     "name": "Belted Kingfisher",
     "sci": "Megaceryle alcyon",
     "count": 1,
-    "seen": "2026-12-26 09:17",
-    "place": "Uncompahgre Riverway Trail (Montrose section)",
-    "lat": 38.452,
-    "lon": -107.874,
+    "seen": "2026-12-29 14:45",
+    "place": "Marine Road Park",
+    "lat": 38.483,
+    "lon": -107.896,
+    "notable": false,
+    "near": "South Rim Visitor Center"
+   },
+   {
+    "code": "bkbmag1",
+    "name": "Black-billed Magpie",
+    "sci": "Pica hudsonia",
+    "count": 2,
+    "seen": "2026-12-29 14:45",
+    "place": "Marine Road Park",
+    "lat": 38.483,
+    "lon": -107.896,
     "notable": false,
     "near": "South Rim Visitor Center"
    },
@@ -174,14 +186,26 @@
     "near": "South Rim Visitor Center"
    },
    {
-    "code": "comgol",
-    "name": "Common Goldeneye",
-    "sci": "Bucephala clangula",
-    "count": 1,
-    "seen": "2026-12-23 10:59",
-    "place": "Otter Pond area",
-    "lat": 38.448,
-    "lon": -107.858,
+    "code": "cangoo",
+    "name": "Canada Goose",
+    "sci": "Branta canadensis",
+    "count": 32,
+    "seen": "2026-12-29 14:45",
+    "place": "Marine Road Park",
+    "lat": 38.483,
+    "lon": -107.896,
+    "notable": false,
+    "near": "South Rim Visitor Center"
+   },
+   {
+    "code": "clanut",
+    "name": "Clark's Nutcracker",
+    "sci": "Nucifraga columbiana",
+    "count": 2,
+    "seen": "2026-12-29 13:29",
+    "place": "Black Canyon of the Gunnison NP--Oak Flats Trail",
+    "lat": 38.555,
+    "lon": -107.691,
     "notable": false,
     "near": "South Rim Visitor Center"
    },
@@ -198,14 +222,38 @@
     "near": "South Rim Visitor Center"
    },
    {
+    "code": "comrav",
+    "name": "Common Raven",
+    "sci": "Corvus corax",
+    "count": 1,
+    "seen": "2026-12-29 13:26",
+    "place": "Black Canyon of the Gunnison NP--Oak Flats Trail",
+    "lat": 38.555,
+    "lon": -107.691,
+    "notable": false,
+    "near": "South Rim Visitor Center"
+   },
+   {
+    "code": "daejun",
+    "name": "Dark-eyed Junco",
+    "sci": "Junco hyemalis",
+    "count": 19,
+    "seen": "2026-12-29 14:45",
+    "place": "Marine Road Park",
+    "lat": 38.483,
+    "lon": -107.896,
+    "notable": false,
+    "near": "North Rim Ranger Station"
+   },
+   {
     "code": "gadwal",
     "name": "Gadwall",
     "sci": "Mareca strepera",
-    "count": 2,
-    "seen": "2026-12-23 15:50",
-    "place": "Ute Indian Museum area",
-    "lat": 38.435,
-    "lon": -107.867,
+    "count": 3,
+    "seen": "2026-12-29 14:45",
+    "place": "Marine Road Park",
+    "lat": 38.483,
+    "lon": -107.896,
     "notable": false,
     "near": "South Rim Visitor Center"
    },
@@ -218,6 +266,30 @@
     "place": "Uncompahgre Riverway Trail (Montrose section)",
     "lat": 38.452,
     "lon": -107.874,
+    "notable": false,
+    "near": "North Rim Ranger Station"
+   },
+   {
+    "code": "gnwtea",
+    "name": "Green-winged Teal",
+    "sci": "Anas crecca",
+    "count": 31,
+    "seen": "2026-12-29 14:45",
+    "place": "Marine Road Park",
+    "lat": 38.483,
+    "lon": -107.896,
+    "notable": false,
+    "near": "South Rim Visitor Center"
+   },
+   {
+    "code": "haiwoo",
+    "name": "Hairy Woodpecker",
+    "sci": "Leuconotopicus villosus",
+    "count": 2,
+    "seen": "2026-12-29 13:29",
+    "place": "Black Canyon of the Gunnison NP--Oak Flats Trail",
+    "lat": 38.555,
+    "lon": -107.691,
     "notable": false,
     "near": "South Rim Visitor Center"
    },
@@ -234,6 +306,30 @@
     "near": "South Rim Visitor Center"
    },
    {
+    "code": "houfin",
+    "name": "House Finch",
+    "sci": "Haemorhous mexicanus",
+    "count": 3,
+    "seen": "2026-12-29 14:45",
+    "place": "Marine Road Park",
+    "lat": 38.483,
+    "lon": -107.896,
+    "notable": false,
+    "near": "South Rim Visitor Center"
+   },
+   {
+    "code": "houspa",
+    "name": "House Sparrow",
+    "sci": "Passer domesticus",
+    "count": 6,
+    "seen": "2026-12-29 14:45",
+    "place": "Marine Road Park",
+    "lat": 38.483,
+    "lon": -107.896,
+    "notable": false,
+    "near": "South Rim Visitor Center"
+   },
+   {
     "code": "killde",
     "name": "Killdeer",
     "sci": "Charadrius vociferus",
@@ -242,6 +338,42 @@
     "place": "Uncompahgre Riverway Trail (Montrose section)",
     "lat": 38.452,
     "lon": -107.874,
+    "notable": false,
+    "near": "South Rim Visitor Center"
+   },
+   {
+    "code": "mallar3",
+    "name": "Mallard",
+    "sci": "Anas platyrhynchos",
+    "count": 6,
+    "seen": "2026-12-29 14:45",
+    "place": "Marine Road Park",
+    "lat": 38.483,
+    "lon": -107.896,
+    "notable": false,
+    "near": "South Rim Visitor Center"
+   },
+   {
+    "code": "moudov",
+    "name": "Mourning Dove",
+    "sci": "Zenaida macroura",
+    "count": 2,
+    "seen": "2026-12-29 14:45",
+    "place": "Marine Road Park",
+    "lat": 38.483,
+    "lon": -107.896,
+    "notable": false,
+    "near": "South Rim Visitor Center"
+   },
+   {
+    "code": "norhar2",
+    "name": "Northern Harrier",
+    "sci": "Circus hudsonius",
+    "count": 1,
+    "seen": "2026-12-29 14:45",
+    "place": "Marine Road Park",
+    "lat": 38.483,
+    "lon": -107.896,
     "notable": false,
     "near": "South Rim Visitor Center"
    },
@@ -270,6 +402,18 @@
     "near": "South Rim Visitor Center"
    },
    {
+    "code": "rewbla",
+    "name": "Red-winged Blackbird",
+    "sci": "Agelaius phoeniceus",
+    "count": 14,
+    "seen": "2026-12-29 14:45",
+    "place": "Marine Road Park",
+    "lat": 38.483,
+    "lon": -107.896,
+    "notable": false,
+    "near": "South Rim Visitor Center"
+   },
+   {
     "code": "rinduc",
     "name": "Ring-necked Duck",
     "sci": "Aythya collaris",
@@ -294,6 +438,30 @@
     "near": "South Rim Visitor Center"
    },
    {
+    "code": "sonspa",
+    "name": "Song Sparrow",
+    "sci": "Melospiza melodia",
+    "count": 2,
+    "seen": "2026-12-29 14:45",
+    "place": "Marine Road Park",
+    "lat": 38.483,
+    "lon": -107.896,
+    "notable": false,
+    "near": "North Rim Ranger Station"
+   },
+   {
+    "code": "marwre1",
+    "name": "Western Marsh Wren",
+    "sci": "Cistothorus paludicola",
+    "count": 1,
+    "seen": "2026-12-29 14:45",
+    "place": "Marine Road Park",
+    "lat": 38.483,
+    "lon": -107.896,
+    "notable": false,
+    "near": "South Rim Visitor Center"
+   },
+   {
     "code": "whcspa",
     "name": "White-crowned Sparrow",
     "sci": "Zonotrichia leucophrys",
@@ -306,16 +474,16 @@
     "near": "North Rim Ranger Station"
    },
    {
-    "code": "wilsni1",
-    "name": "Wilson's Snipe",
-    "sci": "Gallinago delicata",
+    "code": "wooscj2",
+    "name": "Woodhouse's Scrub-Jay",
+    "sci": "Aphelocoma woodhouseii",
     "count": 1,
-    "seen": "2026-12-23 07:44",
-    "place": "Uncompahgre Riverway Trail (Montrose section)",
-    "lat": 38.452,
-    "lon": -107.874,
+    "seen": "2026-12-29 13:26",
+    "place": "Black Canyon of the Gunnison NP--Oak Flats Trail",
+    "lat": 38.555,
+    "lon": -107.691,
     "notable": false,
-    "near": "South Rim Visitor Center"
+    "near": "North Rim Ranger Station"
    },
    {
     "code": "yerwar",
@@ -329,7 +497,6 @@
     "notable": false,
     "near": "South Rim Visitor Center"
    }
-  ],
-  "staleSince": "2026-12-30T06:48:19Z"
+  ]
  }
 }

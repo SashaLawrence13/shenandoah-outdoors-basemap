@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-30T06:48:19Z",
+ "fetchedAt": "2026-12-30T21:10:14Z",
  "region": "cave",
  "air": {
   "status": "ok",
@@ -14,10 +14,10 @@
     "lat": 32.1754,
     "lon": -104.4442,
     "pollutant": "PM2.5",
-    "aqi": 57,
-    "category": "Moderate",
-    "level": 2,
-    "observed": "2026-12-29 23:00 local"
+    "aqi": 48,
+    "category": "Good",
+    "level": 1,
+    "observed": "2026-12-30 14:00 local"
    },
    {
     "area": "Slaughter Canyon parking area",
@@ -29,10 +29,10 @@
     "lat": 32.1106,
     "lon": -104.5628,
     "pollutant": "PM2.5",
-    "aqi": 57,
-    "category": "Moderate",
-    "level": 2,
-    "observed": "2026-12-29 23:00 local"
+    "aqi": 48,
+    "category": "Good",
+    "level": 1,
+    "observed": "2026-12-30 14:00 local"
    }
   ],
   "forecasts": [
@@ -45,7 +45,7 @@
     "source": "open-meteo",
     "date": "2026-12-30",
     "pollutant": "PM2.5",
-    "aqi": 59,
+    "aqi": 56,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -58,24 +58,9 @@
     "side": "forest",
     "region": "cave",
     "source": "open-meteo",
-    "date": "2026-12-29",
+    "date": "2026-12-31",
     "pollutant": "PM2.5",
-    "aqi": 57,
-    "category": "Moderate",
-    "level": 2,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "Slaughter Canyon parking area",
-    "state": "NM",
-    "near": "cave-slaughter-canyon",
-    "side": "forest",
-    "region": "cave",
-    "source": "open-meteo",
-    "date": "2026-12-29",
-    "pollutant": "PM2.5",
-    "aqi": 57,
+    "aqi": 53,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -90,7 +75,22 @@
     "source": "open-meteo",
     "date": "2026-12-30",
     "pollutant": "PM2.5",
-    "aqi": 59,
+    "aqi": 56,
+    "category": "Moderate",
+    "level": 2,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Slaughter Canyon parking area",
+    "state": "NM",
+    "near": "cave-slaughter-canyon",
+    "side": "forest",
+    "region": "cave",
+    "source": "open-meteo",
+    "date": "2026-12-31",
+    "pollutant": "PM2.5",
+    "aqi": 53,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -99,8 +99,20 @@
   ]
  },
  "birds": {
-  "status": "stale",
+  "status": "ok",
   "list": [
+   {
+    "code": "casfin",
+    "name": "Cassin's Finch",
+    "sci": "Haemorhous cassinii",
+    "count": 2,
+    "seen": "2026-12-28 17:01",
+    "place": "Guadalupe Mts. NP--road to McKittrick Canyon",
+    "lat": 31.953,
+    "lon": -104.741,
+    "notable": true,
+    "near": "Slaughter Canyon parking area"
+   },
    {
     "code": "acowoo",
     "name": "Acorn Woodpecker",
@@ -129,8 +141,8 @@
     "code": "amerob",
     "name": "American Robin",
     "sci": "Turdus migratorius",
-    "count": 10,
-    "seen": "2026-12-26 14:20",
+    "count": 40,
+    "seen": "2026-12-29 14:54",
     "place": "Carlsbad Caverns NP--Rattlesnake Springs",
     "lat": 32.111,
     "lon": -104.466,
@@ -222,18 +234,6 @@
     "near": "Slaughter Canyon parking area"
    },
    {
-    "code": "casfin",
-    "name": "Cassin's Finch",
-    "sci": "Haemorhous cassinii",
-    "count": 2,
-    "seen": "2026-12-28 17:01",
-    "place": "Guadalupe Mts. NP--road to McKittrick Canyon",
-    "lat": 31.953,
-    "lon": -104.741,
-    "notable": false,
-    "near": "Slaughter Canyon parking area"
-   },
-   {
     "code": "chispa",
     "name": "Chipping Sparrow",
     "sci": "Spizella passerina",
@@ -270,11 +270,11 @@
     "near": "Slaughter Canyon parking area"
    },
    {
-    "code": "easpho",
-    "name": "Eastern Phoebe",
-    "sci": "Sayornis phoebe",
-    "count": 1,
-    "seen": "2026-12-26 14:20",
+    "code": "easblu",
+    "name": "Eastern Bluebird",
+    "sci": "Sialia sialis",
+    "count": 15,
+    "seen": "2026-12-29 14:17",
     "place": "Carlsbad Caverns NP--Rattlesnake Springs",
     "lat": 32.111,
     "lon": -104.466,
@@ -282,11 +282,11 @@
     "near": "Visitor center"
    },
    {
-    "code": "greroa",
-    "name": "Greater Roadrunner",
-    "sci": "Geococcyx californianus",
+    "code": "easpho",
+    "name": "Eastern Phoebe",
+    "sci": "Sayornis phoebe",
     "count": 1,
-    "seen": "2026-12-26 09:11",
+    "seen": "2026-12-29 14:54",
     "place": "Carlsbad Caverns NP--Rattlesnake Springs",
     "lat": 32.111,
     "lon": -104.466,
@@ -322,12 +322,12 @@
     "name": "Ladder-backed Woodpecker",
     "sci": "Dryobates scalaris",
     "count": 2,
-    "seen": "2026-12-28 08:36",
-    "place": "Guadalupe Mts. NP--road to McKittrick Canyon",
-    "lat": 31.953,
-    "lon": -104.741,
+    "seen": "2026-12-29 14:54",
+    "place": "Carlsbad Caverns NP--Rattlesnake Springs",
+    "lat": 32.111,
+    "lon": -104.466,
     "notable": false,
-    "near": "Slaughter Canyon parking area"
+    "near": "Visitor center"
    },
    {
     "code": "lesgol",
@@ -350,18 +350,6 @@
     "place": "Carlsbad Caverns NP--Cavern Entrance",
     "lat": 32.177,
     "lon": -104.437,
-    "notable": false,
-    "near": "Visitor center"
-   },
-   {
-    "code": "logshr",
-    "name": "Loggerhead Shrike",
-    "sci": "Lanius ludovicianus",
-    "count": 1,
-    "seen": "2026-12-26 09:11",
-    "place": "Carlsbad Caverns NP--Rattlesnake Springs",
-    "lat": 32.111,
-    "lon": -104.466,
     "notable": false,
     "near": "Visitor center"
    },
@@ -405,8 +393,8 @@
     "code": "norcar",
     "name": "Northern Cardinal",
     "sci": "Cardinalis cardinalis",
-    "count": 1,
-    "seen": "2026-12-26 09:11",
+    "count": 2,
+    "seen": "2026-12-29 14:54",
     "place": "Carlsbad Caverns NP--Rattlesnake Springs",
     "lat": 32.111,
     "lon": -104.466,
@@ -417,13 +405,13 @@
     "code": "norfli",
     "name": "Northern Flicker",
     "sci": "Colaptes auratus",
-    "count": 1,
-    "seen": "2026-12-28 17:01",
-    "place": "Guadalupe Mts. NP--road to McKittrick Canyon",
-    "lat": 31.953,
-    "lon": -104.741,
+    "count": 4,
+    "seen": "2026-12-29 14:54",
+    "place": "Carlsbad Caverns NP--Rattlesnake Springs",
+    "lat": 32.111,
+    "lon": -104.466,
     "notable": false,
-    "near": "Slaughter Canyon parking area"
+    "near": "Visitor center"
    },
    {
     "code": "rebnut",
@@ -450,11 +438,11 @@
     "near": "Slaughter Canyon parking area"
    },
    {
-    "code": "rethaw",
-    "name": "Red-tailed Hawk",
-    "sci": "Buteo jamaicensis",
+    "code": "rinduc",
+    "name": "Ring-necked Duck",
+    "sci": "Aythya collaris",
     "count": 1,
-    "seen": "2026-12-26 14:20",
+    "seen": "2026-12-29 14:54",
     "place": "Carlsbad Caverns NP--Rattlesnake Springs",
     "lat": 32.111,
     "lon": -104.466,
@@ -477,13 +465,13 @@
     "code": "ruckin",
     "name": "Ruby-crowned Kinglet",
     "sci": "Corthylio calendula",
-    "count": 1,
-    "seen": "2026-12-27 10:41",
-    "place": "Guadalupe Mts. NP--McKittrick Canyon (FWTX 17)",
-    "lat": 31.986,
-    "lon": -104.769,
+    "count": 2,
+    "seen": "2026-12-29 14:54",
+    "place": "Carlsbad Caverns NP--Rattlesnake Springs",
+    "lat": 32.111,
+    "lon": -104.466,
     "notable": false,
-    "near": "Slaughter Canyon parking area"
+    "near": "Visitor center"
    },
    {
     "code": "sagthr",
@@ -498,28 +486,40 @@
     "near": "Slaughter Canyon parking area"
    },
    {
+    "code": "shshaw",
+    "name": "Sharp-shinned Hawk",
+    "sci": "Accipiter striatus",
+    "count": 1,
+    "seen": "2026-12-24 16:17",
+    "place": "Lincoln NF--Sitting Bull Falls",
+    "lat": 32.243,
+    "lon": -104.696,
+    "notable": false,
+    "near": "Visitor center"
+   },
+   {
     "code": "sonspa",
     "name": "Song Sparrow",
     "sci": "Melospiza melodia",
-    "count": 1,
-    "seen": "2026-12-27 10:41",
-    "place": "Guadalupe Mts. NP--McKittrick Canyon (FWTX 17)",
-    "lat": 31.986,
-    "lon": -104.769,
+    "count": 2,
+    "seen": "2026-12-29 14:17",
+    "place": "Carlsbad Caverns NP--Rattlesnake Springs",
+    "lat": 32.111,
+    "lon": -104.466,
     "notable": false,
-    "near": "Slaughter Canyon parking area"
+    "near": "Visitor center"
    },
    {
     "code": "spotow",
     "name": "Spotted Towhee",
     "sci": "Pipilo maculatus",
     "count": 1,
-    "seen": "2026-12-28 08:36",
-    "place": "Guadalupe Mts. NP--road to McKittrick Canyon",
-    "lat": 31.953,
-    "lon": -104.741,
+    "seen": "2026-12-29 14:54",
+    "place": "Carlsbad Caverns NP--Rattlesnake Springs",
+    "lat": 32.111,
+    "lon": -104.466,
     "notable": false,
-    "near": "Slaughter Canyon parking area"
+    "near": "Visitor center"
    },
    {
     "code": "towsol",
@@ -561,32 +561,32 @@
     "code": "whcspa",
     "name": "White-crowned Sparrow",
     "sci": "Zonotrichia leucophrys",
-    "count": 4,
-    "seen": "2026-12-28 17:01",
-    "place": "Guadalupe Mts. NP--road to McKittrick Canyon",
-    "lat": 31.953,
-    "lon": -104.741,
+    "count": 1,
+    "seen": "2026-12-29 14:54",
+    "place": "Carlsbad Caverns NP--Rattlesnake Springs",
+    "lat": 32.111,
+    "lon": -104.466,
     "notable": false,
-    "near": "Slaughter Canyon parking area"
+    "near": "Visitor center"
    },
    {
     "code": "whwdov",
     "name": "White-winged Dove",
     "sci": "Zenaida asiatica",
-    "count": 1,
-    "seen": "2026-12-27 08:24",
-    "place": "Guadalupe Mts. NP--McKittrick Canyon (FWTX 17)",
-    "lat": 31.986,
-    "lon": -104.769,
+    "count": 7,
+    "seen": "2026-12-29 14:54",
+    "place": "Carlsbad Caverns NP--Rattlesnake Springs",
+    "lat": 32.111,
+    "lon": -104.466,
     "notable": false,
-    "near": "Slaughter Canyon parking area"
+    "near": "Visitor center"
    },
    {
     "code": "wiltur",
     "name": "Wild Turkey",
     "sci": "Meleagris gallopavo",
-    "count": 8,
-    "seen": "2026-12-26 09:11",
+    "count": 12,
+    "seen": "2026-12-29 14:54",
     "place": "Carlsbad Caverns NP--Rattlesnake Springs",
     "lat": 32.111,
     "lon": -104.466,
@@ -617,7 +617,6 @@
     "notable": false,
     "near": "Visitor center"
    }
-  ],
-  "staleSince": "2026-12-30T06:48:19Z"
+  ]
  }
 }

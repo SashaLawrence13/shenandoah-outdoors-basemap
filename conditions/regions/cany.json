@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-30T06:48:19Z",
+ "fetchedAt": "2026-12-30T21:10:14Z",
  "region": "cany",
  "air": {
   "status": "ok",
@@ -13,11 +13,11 @@
     "source": "open-meteo",
     "lat": 38.4586,
     "lon": -109.8192,
-    "pollutant": "PM2.5",
-    "aqi": 26,
+    "pollutant": "O3",
+    "aqi": 28,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-29 23:00 local"
+    "observed": "2026-12-30 14:00 local"
    },
    {
     "area": "The Needles",
@@ -28,11 +28,11 @@
     "source": "open-meteo",
     "lat": 38.1698,
     "lon": -109.7597,
-    "pollutant": "PM2.5",
-    "aqi": 37,
+    "pollutant": "O3",
+    "aqi": 34,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-29 23:00 local"
+    "observed": "2026-12-30 14:00 local"
    },
    {
     "area": "The Maze",
@@ -43,11 +43,11 @@
     "source": "open-meteo",
     "lat": 38.35,
     "lon": -110.2,
-    "pollutant": "PM2.5",
-    "aqi": 26,
+    "pollutant": "O3",
+    "aqi": 28,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-29 23:00 local"
+    "observed": "2026-12-30 14:00 local"
    }
   ],
   "forecasts": [
@@ -58,9 +58,9 @@
     "side": "forest",
     "region": "cany",
     "source": "open-meteo",
-    "date": "2026-12-29",
-    "pollutant": "PM2.5",
-    "aqi": 26,
+    "date": "2026-12-30",
+    "pollutant": "O3",
+    "aqi": 37,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -73,6 +73,21 @@
     "side": "forest",
     "region": "cany",
     "source": "open-meteo",
+    "date": "2026-12-31",
+    "pollutant": "O3",
+    "aqi": 35,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "The Needles",
+    "state": "UT",
+    "near": "cany-needles",
+    "side": "forest",
+    "region": "cany",
+    "source": "open-meteo",
     "date": "2026-12-30",
     "pollutant": "O3",
     "aqi": 39,
@@ -88,23 +103,8 @@
     "side": "forest",
     "region": "cany",
     "source": "open-meteo",
-    "date": "2026-12-29",
+    "date": "2026-12-31",
     "pollutant": "O3",
-    "aqi": 39,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "The Needles",
-    "state": "UT",
-    "near": "cany-needles",
-    "side": "forest",
-    "region": "cany",
-    "source": "open-meteo",
-    "date": "2026-12-30",
-    "pollutant": "PM2.5",
     "aqi": 40,
     "category": "Good",
     "level": 1,
@@ -118,9 +118,9 @@
     "side": "forest",
     "region": "cany",
     "source": "open-meteo",
-    "date": "2026-12-29",
-    "pollutant": "PM2.5",
-    "aqi": 26,
+    "date": "2026-12-30",
+    "pollutant": "O3",
+    "aqi": 37,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -133,9 +133,9 @@
     "side": "forest",
     "region": "cany",
     "source": "open-meteo",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "pollutant": "O3",
-    "aqi": 39,
+    "aqi": 35,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -144,17 +144,41 @@
   ]
  },
  "birds": {
-  "status": "stale",
+  "status": "ok",
   "list": [
+   {
+    "code": "canwre",
+    "name": "Canyon Wren",
+    "sci": "Catherpes mexicanus",
+    "count": 1,
+    "seen": "2026-12-30 06:51",
+    "place": "Corona Arch",
+    "lat": 38.579,
+    "lon": -109.619,
+    "notable": false,
+    "near": "Island in the Sky (Grand View Point)"
+   },
    {
     "code": "comrav",
     "name": "Common Raven",
     "sci": "Corvus corax",
-    "count": 4,
-    "seen": "2026-12-29 08:29",
-    "place": "Canyonlands NP--Mesa Arch Trail",
-    "lat": 38.389,
-    "lon": -109.865,
+    "count": 8,
+    "seen": "2026-12-30 06:51",
+    "place": "Corona Arch",
+    "lat": 38.579,
+    "lon": -109.619,
+    "notable": false,
+    "near": "Island in the Sky (Grand View Point)"
+   },
+   {
+    "code": "daejun",
+    "name": "Dark-eyed Junco",
+    "sci": "Junco hyemalis",
+    "count": 7,
+    "seen": "2026-12-30 06:51",
+    "place": "Corona Arch",
+    "lat": 38.579,
+    "lon": -109.619,
     "notable": false,
     "near": "Island in the Sky (Grand View Point)"
    },
@@ -171,14 +195,26 @@
     "near": "Island in the Sky (Grand View Point)"
    },
    {
+    "code": "goleag",
+    "name": "Golden Eagle",
+    "sci": "Aquila chrysaetos",
+    "count": 1,
+    "seen": "2026-12-29 13:26",
+    "place": "Canyonlands--Lathrop Trail",
+    "lat": 38.413,
+    "lon": -109.811,
+    "notable": false,
+    "near": "Island in the Sky (Grand View Point)"
+   },
+   {
     "code": "juntit1",
     "name": "Juniper Titmouse",
     "sci": "Baeolophus ridgwayi",
-    "count": 2,
-    "seen": "2026-12-29 08:29",
-    "place": "Canyonlands NP--Mesa Arch Trail",
-    "lat": 38.389,
-    "lon": -109.865,
+    "count": 1,
+    "seen": "2026-12-30 06:51",
+    "place": "Corona Arch",
+    "lat": 38.579,
+    "lon": -109.619,
     "notable": false,
     "near": "Island in the Sky (Grand View Point)"
    },
@@ -187,14 +223,13 @@
     "name": "Woodhouse's Scrub-Jay",
     "sci": "Aphelocoma woodhouseii",
     "count": 2,
-    "seen": "2026-12-25 13:02",
-    "place": "Canyonlands NP--Upheaval Dome Overlooks Trail",
-    "lat": 38.427,
-    "lon": -109.927,
+    "seen": "2026-12-30 06:51",
+    "place": "Corona Arch",
+    "lat": 38.579,
+    "lon": -109.619,
     "notable": false,
     "near": "Island in the Sky (Grand View Point)"
    }
-  ],
-  "staleSince": "2026-12-30T06:48:19Z"
+  ]
  }
 }
