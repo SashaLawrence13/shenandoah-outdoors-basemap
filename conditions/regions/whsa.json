@@ -1,8 +1,8 @@
 {
- "fetchedAt": "2026-12-31T06:48:00Z",
+ "fetchedAt": "2026-12-31T17:20:07Z",
  "region": "whsa",
  "air": {
-  "status": "stale",
+  "status": "ok",
   "observations": [
    {
     "area": "White Sands Visitor Center",
@@ -13,11 +13,11 @@
     "source": "open-meteo",
     "lat": 32.7797,
     "lon": -106.1719,
-    "pollutant": "O3",
-    "aqi": 36,
+    "pollutant": "PM2.5",
+    "aqi": 27,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-30 16:00 local"
+    "observed": "2026-12-31 10:00 local"
    },
    {
     "area": "Alkali Flat trailhead",
@@ -29,28 +29,13 @@
     "lat": 32.8205,
     "lon": -106.2731,
     "pollutant": "PM2.5",
-    "aqi": 34,
+    "aqi": 23,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-30 16:00 local"
+    "observed": "2026-12-31 10:00 local"
    }
   ],
   "forecasts": [
-   {
-    "area": "White Sands Visitor Center",
-    "state": "NM",
-    "near": "whsa-visitor-center",
-    "side": "forest",
-    "region": "whsa",
-    "source": "open-meteo",
-    "date": "2026-12-30",
-    "pollutant": "O3",
-    "aqi": 40,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
    {
     "area": "White Sands Visitor Center",
     "state": "NM",
@@ -67,15 +52,15 @@
     "discussion": ""
    },
    {
-    "area": "Alkali Flat trailhead",
+    "area": "White Sands Visitor Center",
     "state": "NM",
-    "near": "whsa-dunes",
+    "near": "whsa-visitor-center",
     "side": "forest",
     "region": "whsa",
     "source": "open-meteo",
-    "date": "2026-12-30",
+    "date": "2027-01-01",
     "pollutant": "O3",
-    "aqi": 36,
+    "aqi": 43,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -89,18 +74,32 @@
     "region": "whsa",
     "source": "open-meteo",
     "date": "2026-12-31",
-    "pollutant": "PM2.5",
-    "aqi": 36,
+    "pollutant": "O3",
+    "aqi": 37,
+    "category": "Good",
+    "level": 1,
+    "actionDay": false,
+    "discussion": ""
+   },
+   {
+    "area": "Alkali Flat trailhead",
+    "state": "NM",
+    "near": "whsa-dunes",
+    "side": "forest",
+    "region": "whsa",
+    "source": "open-meteo",
+    "date": "2027-01-01",
+    "pollutant": "O3",
+    "aqi": 41,
     "category": "Good",
     "level": 1,
     "actionDay": false,
     "discussion": ""
    }
-  ],
-  "staleSince": "2026-12-31T06:48:00Z"
+  ]
  },
  "birds": {
-  "status": "ok",
+  "status": "stale",
   "list": [
    {
     "code": "comyel",
@@ -522,6 +521,7 @@
     "notable": false,
     "near": "White Sands Visitor Center"
    }
-  ]
+  ],
+  "staleSince": "2026-12-31T17:20:07Z"
  }
 }

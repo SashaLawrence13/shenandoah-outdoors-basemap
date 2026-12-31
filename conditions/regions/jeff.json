@@ -1,8 +1,8 @@
 {
- "fetchedAt": "2026-12-31T06:48:00Z",
+ "fetchedAt": "2026-12-31T17:20:07Z",
  "region": "jeff",
  "air": {
-  "status": "stale",
+  "status": "ok",
   "observations": [
    {
     "area": "Gateway Arch",
@@ -14,28 +14,13 @@
     "lat": 38.6247,
     "lon": -90.1849,
     "pollutant": "PM2.5",
-    "aqi": 83,
+    "aqi": 71,
     "category": "Moderate",
     "level": 2,
-    "observed": "2026-12-30 17:00 local"
+    "observed": "2026-12-31 11:00 local"
    }
   ],
   "forecasts": [
-   {
-    "area": "Gateway Arch",
-    "state": "MO",
-    "near": "jeff-arch",
-    "side": "forest",
-    "region": "jeff",
-    "source": "open-meteo",
-    "date": "2026-12-30",
-    "pollutant": "PM2.5",
-    "aqi": 83,
-    "category": "Moderate",
-    "level": 2,
-    "actionDay": false,
-    "discussion": ""
-   },
    {
     "area": "Gateway Arch",
     "state": "MO",
@@ -50,12 +35,26 @@
     "level": 2,
     "actionDay": false,
     "discussion": ""
+   },
+   {
+    "area": "Gateway Arch",
+    "state": "MO",
+    "near": "jeff-arch",
+    "side": "forest",
+    "region": "jeff",
+    "source": "open-meteo",
+    "date": "2027-01-01",
+    "pollutant": "PM2.5",
+    "aqi": 58,
+    "category": "Moderate",
+    "level": 2,
+    "actionDay": false,
+    "discussion": ""
    }
-  ],
-  "staleSince": "2026-12-31T06:48:00Z"
+  ]
  },
  "birds": {
-  "status": "ok",
+  "status": "stale",
   "list": [
    {
     "code": "easpho",
@@ -741,6 +740,7 @@
     "notable": false,
     "near": "Gateway Arch"
    }
-  ]
+  ],
+  "staleSince": "2026-12-31T17:20:07Z"
  }
 }
