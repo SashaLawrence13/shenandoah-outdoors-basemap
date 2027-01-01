@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-31T23:43:11Z",
+ "fetchedAt": "2027-01-01T07:13:30Z",
  "region": "nr",
  "air": {
   "status": "ok",
@@ -14,10 +14,10 @@
     "lat": 38.12,
     "lon": -81,
     "pollutant": "PM2.5",
-    "aqi": 43,
+    "aqi": 39,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-31 18:00 local"
+    "observed": "2027-01-01 2:00 local"
    },
    {
     "area": "New River Gorge middle",
@@ -29,10 +29,10 @@
     "lat": 37.9,
     "lon": -80.95,
     "pollutant": "PM2.5",
-    "aqi": 43,
+    "aqi": 39,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-31 18:00 local"
+    "observed": "2027-01-01 2:00 local"
    },
    {
     "area": "New River Gorge south",
@@ -43,11 +43,11 @@
     "source": "open-meteo",
     "lat": 37.62,
     "lon": -81,
-    "pollutant": "O3",
-    "aqi": 34,
+    "pollutant": "PM2.5",
+    "aqi": 36,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-31 18:00 local"
+    "observed": "2027-01-01 2:00 local"
    }
   ],
   "forecasts": [
@@ -58,9 +58,9 @@
     "side": "forest",
     "region": "nr",
     "source": "open-meteo",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "pollutant": "PM2.5",
-    "aqi": 44,
+    "aqi": 42,
     "category": "Good",
     "level": 1,
     "actionDay": false,
@@ -73,26 +73,11 @@
     "side": "forest",
     "region": "nr",
     "source": "open-meteo",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "pollutant": "PM2.5",
-    "aqi": 42,
-    "category": "Good",
-    "level": 1,
-    "actionDay": false,
-    "discussion": ""
-   },
-   {
-    "area": "New River Gorge middle",
-    "state": "WV",
-    "near": "nr-middle",
-    "side": "forest",
-    "region": "nr",
-    "source": "open-meteo",
-    "date": "2026-12-31",
-    "pollutant": "PM2.5",
-    "aqi": 44,
-    "category": "Good",
-    "level": 1,
+    "aqi": 52,
+    "category": "Moderate",
+    "level": 2,
     "actionDay": false,
     "discussion": ""
    },
@@ -112,17 +97,17 @@
     "discussion": ""
    },
    {
-    "area": "New River Gorge south",
+    "area": "New River Gorge middle",
     "state": "WV",
-    "near": "nr-south",
+    "near": "nr-middle",
     "side": "forest",
     "region": "nr",
     "source": "open-meteo",
-    "date": "2026-12-31",
-    "pollutant": "O3",
-    "aqi": 34,
-    "category": "Good",
-    "level": 1,
+    "date": "2027-01-02",
+    "pollutant": "PM2.5",
+    "aqi": 52,
+    "category": "Moderate",
+    "level": 2,
     "actionDay": false,
     "discussion": ""
    },
@@ -140,6 +125,21 @@
     "level": 1,
     "actionDay": false,
     "discussion": ""
+   },
+   {
+    "area": "New River Gorge south",
+    "state": "WV",
+    "near": "nr-south",
+    "side": "forest",
+    "region": "nr",
+    "source": "open-meteo",
+    "date": "2027-01-02",
+    "pollutant": "PM2.5",
+    "aqi": 52,
+    "category": "Moderate",
+    "level": 2,
+    "actionDay": false,
+    "discussion": ""
    }
   ]
  },
@@ -150,13 +150,25 @@
     "code": "amecro",
     "name": "American Crow",
     "sci": "Corvus brachyrhynchos",
-    "count": 6,
-    "seen": "2026-12-30 12:10",
-    "place": "New River Gorge NP--Madams Creek to Sandstone Falls (Summers Co.)",
-    "lat": 37.702,
-    "lon": -80.889,
+    "count": 1,
+    "seen": "2026-12-31 13:41",
+    "place": "Pipestem Resort SP--Nature Center",
+    "lat": 37.525,
+    "lon": -80.99,
     "notable": false,
-    "near": "New River Gorge middle"
+    "near": "New River Gorge south"
+   },
+   {
+    "code": "amegfi",
+    "name": "American Goldfinch",
+    "sci": "Spinus tristis",
+    "count": 2,
+    "seen": "2026-12-31 13:41",
+    "place": "Pipestem Resort SP--Nature Center",
+    "lat": 37.525,
+    "lon": -80.99,
+    "notable": false,
+    "near": "New River Gorge south"
    },
    {
     "code": "amerob",
@@ -183,28 +195,52 @@
     "near": "New River Gorge south"
    },
    {
+    "code": "bkcchi",
+    "name": "Black-capped Chickadee",
+    "sci": "Poecile atricapillus",
+    "count": 2,
+    "seen": "2026-12-31 13:41",
+    "place": "Pipestem Resort SP--Nature Center",
+    "lat": 37.525,
+    "lon": -80.99,
+    "notable": false,
+    "near": "New River Gorge south"
+   },
+   {
     "code": "blujay",
     "name": "Blue Jay",
     "sci": "Cyanocitta cristata",
     "count": 3,
-    "seen": "2026-12-30 12:10",
-    "place": "New River Gorge NP--Madams Creek to Sandstone Falls (Summers Co.)",
-    "lat": 37.702,
-    "lon": -80.889,
+    "seen": "2026-12-31 13:41",
+    "place": "Pipestem Resort SP--Nature Center",
+    "lat": 37.525,
+    "lon": -80.99,
     "notable": false,
-    "near": "New River Gorge middle"
+    "near": "New River Gorge south"
    },
    {
     "code": "cangoo",
     "name": "Canada Goose",
     "sci": "Branta canadensis",
-    "count": 26,
-    "seen": "2026-12-30 12:10",
-    "place": "New River Gorge NP--Madams Creek to Sandstone Falls (Summers Co.)",
-    "lat": 37.702,
-    "lon": -80.889,
+    "count": 11,
+    "seen": "2026-12-31 16:24",
+    "place": "Little Beaver SP",
+    "lat": 37.755,
+    "lon": -81.079,
     "notable": false,
     "near": "New River Gorge middle"
+   },
+   {
+    "code": "carchi",
+    "name": "Carolina Chickadee",
+    "sci": "Poecile carolinensis",
+    "count": 4,
+    "seen": "2026-12-31 13:41",
+    "place": "Pipestem Resort SP--Nature Center",
+    "lat": 37.525,
+    "lon": -80.99,
+    "notable": false,
+    "near": "New River Gorge south"
    },
    {
     "code": "commer",
@@ -234,23 +270,35 @@
     "code": "daejun",
     "name": "Dark-eyed Junco",
     "sci": "Junco hyemalis",
-    "count": 5,
-    "seen": "2026-12-30 12:10",
-    "place": "New River Gorge NP--Madams Creek to Sandstone Falls (Summers Co.)",
-    "lat": 37.702,
-    "lon": -80.889,
+    "count": 8,
+    "seen": "2026-12-31 13:41",
+    "place": "Pipestem Resort SP--Nature Center",
+    "lat": 37.525,
+    "lon": -80.99,
     "notable": false,
-    "near": "New River Gorge middle"
+    "near": "New River Gorge south"
    },
    {
     "code": "dowwoo",
     "name": "Downy Woodpecker",
     "sci": "Dryobates pubescens",
+    "count": 1,
+    "seen": "2026-12-31 13:41",
+    "place": "Pipestem Resort SP--Nature Center",
+    "lat": 37.525,
+    "lon": -80.99,
+    "notable": false,
+    "near": "New River Gorge south"
+   },
+   {
+    "code": "easblu",
+    "name": "Eastern Bluebird",
+    "sci": "Sialia sialis",
     "count": 2,
-    "seen": "2026-12-30 12:10",
-    "place": "New River Gorge NP--Madams Creek to Sandstone Falls (Summers Co.)",
-    "lat": 37.702,
-    "lon": -80.889,
+    "seen": "2026-12-31 10:35",
+    "place": "New River Gorge NP--Canyon Rim Visitor Center",
+    "lat": 38.07,
+    "lon": -81.076,
     "notable": false,
     "near": "New River Gorge middle"
    },
@@ -259,7 +307,7 @@
     "name": "Eastern Towhee",
     "sci": "Pipilo erythrophthalmus",
     "count": 2,
-    "seen": "2026-12-26 11:54",
+    "seen": "2026-12-31 13:41",
     "place": "Pipestem Resort SP--Nature Center",
     "lat": 37.525,
     "lon": -80.99,
@@ -282,13 +330,13 @@
     "code": "gockin",
     "name": "Golden-crowned Kinglet",
     "sci": "Regulus satrapa",
-    "count": 3,
-    "seen": "2026-12-28 15:13",
-    "place": "New River Gorge NP--Sandstone Falls Trail (Raleigh Co.)",
-    "lat": 37.759,
-    "lon": -80.903,
+    "count": 2,
+    "seen": "2026-12-31 13:27",
+    "place": "Little Beaver SP",
+    "lat": 37.755,
+    "lon": -81.079,
     "notable": false,
-    "near": "New River Gorge south"
+    "near": "New River Gorge middle"
    },
    {
     "code": "grbher3",
@@ -301,6 +349,18 @@
     "lon": -80.903,
     "notable": false,
     "near": "New River Gorge middle"
+   },
+   {
+    "code": "haiwoo",
+    "name": "Hairy Woodpecker",
+    "sci": "Leuconotopicus villosus",
+    "count": 1,
+    "seen": "2026-12-31 13:41",
+    "place": "Pipestem Resort SP--Nature Center",
+    "lat": 37.525,
+    "lon": -80.99,
+    "notable": false,
+    "near": "New River Gorge south"
    },
    {
     "code": "hoomer",
@@ -327,6 +387,18 @@
     "near": "New River Gorge north"
    },
    {
+    "code": "houfin",
+    "name": "House Finch",
+    "sci": "Haemorhous mexicanus",
+    "count": 2,
+    "seen": "2026-12-31 13:41",
+    "place": "Pipestem Resort SP--Nature Center",
+    "lat": 37.525,
+    "lon": -80.99,
+    "notable": false,
+    "near": "New River Gorge south"
+   },
+   {
     "code": "mallar3",
     "name": "Mallard",
     "sci": "Anas platyrhynchos",
@@ -343,24 +415,24 @@
     "name": "Mourning Dove",
     "sci": "Zenaida macroura",
     "count": 1,
-    "seen": "2026-12-30 12:10",
-    "place": "New River Gorge NP--Madams Creek to Sandstone Falls (Summers Co.)",
-    "lat": 37.702,
-    "lon": -80.889,
+    "seen": "2026-12-31 13:41",
+    "place": "Pipestem Resort SP--Nature Center",
+    "lat": 37.525,
+    "lon": -80.99,
     "notable": false,
-    "near": "New River Gorge middle"
+    "near": "New River Gorge south"
    },
    {
     "code": "norcar",
     "name": "Northern Cardinal",
     "sci": "Cardinalis cardinalis",
-    "count": 3,
-    "seen": "2026-12-30 12:10",
-    "place": "New River Gorge NP--Madams Creek to Sandstone Falls (Summers Co.)",
-    "lat": 37.702,
-    "lon": -80.889,
+    "count": 2,
+    "seen": "2026-12-31 13:41",
+    "place": "Pipestem Resort SP--Nature Center",
+    "lat": 37.525,
+    "lon": -80.99,
     "notable": false,
-    "near": "New River Gorge middle"
+    "near": "New River Gorge south"
    },
    {
     "code": "norfli",
@@ -399,16 +471,40 @@
     "near": "New River Gorge north"
    },
    {
+    "code": "pinsis",
+    "name": "Pine Siskin",
+    "sci": "Spinus pinus",
+    "count": 1,
+    "seen": "2026-12-31 13:41",
+    "place": "Pipestem Resort SP--Nature Center",
+    "lat": 37.525,
+    "lon": -80.99,
+    "notable": false,
+    "near": "New River Gorge south"
+   },
+   {
+    "code": "rebwoo",
+    "name": "Red-bellied Woodpecker",
+    "sci": "Melanerpes carolinus",
+    "count": 1,
+    "seen": "2026-12-31 16:24",
+    "place": "Little Beaver SP",
+    "lat": 37.755,
+    "lon": -81.079,
+    "notable": false,
+    "near": "New River Gorge middle"
+   },
+   {
     "code": "rethaw",
     "name": "Red-tailed Hawk",
     "sci": "Buteo jamaicensis",
-    "count": 2,
-    "seen": "2026-12-30 12:10",
-    "place": "New River Gorge NP--Madams Creek to Sandstone Falls (Summers Co.)",
-    "lat": 37.702,
-    "lon": -80.889,
+    "count": 1,
+    "seen": "2026-12-31 14:30",
+    "place": "Pipestem Resort SP--Pipestem Knob Trail/Bolar Observation Tower",
+    "lat": 37.516,
+    "lon": -80.975,
     "notable": false,
-    "near": "New River Gorge middle"
+    "near": "New River Gorge south"
    },
    {
     "code": "ribgul",
@@ -450,37 +546,61 @@
     "code": "tuftit",
     "name": "Tufted Titmouse",
     "sci": "Baeolophus bicolor",
-    "count": 1,
-    "seen": "2026-12-29 14:41",
-    "place": "New River Gorge NP--Canyon Rim Visitor Center",
-    "lat": 38.07,
-    "lon": -81.076,
+    "count": 6,
+    "seen": "2026-12-31 13:41",
+    "place": "Pipestem Resort SP--Nature Center",
+    "lat": 37.525,
+    "lon": -80.99,
     "notable": false,
-    "near": "New River Gorge north"
+    "near": "New River Gorge south"
    },
    {
     "code": "turvul",
     "name": "Turkey Vulture",
     "sci": "Cathartes aura",
     "count": 1,
-    "seen": "2026-12-27 11:45",
-    "place": "New River Gorge NP--Endless Wall Trailhead #1",
-    "lat": 38.063,
-    "lon": -81.057,
+    "seen": "2026-12-31 13:41",
+    "place": "Pipestem Resort SP--Nature Center",
+    "lat": 37.525,
+    "lon": -80.99,
     "notable": false,
-    "near": "New River Gorge north"
+    "near": "New River Gorge south"
+   },
+   {
+    "code": "whbnut",
+    "name": "White-breasted Nuthatch",
+    "sci": "Sitta carolinensis",
+    "count": 5,
+    "seen": "2026-12-31 13:41",
+    "place": "Pipestem Resort SP--Nature Center",
+    "lat": 37.525,
+    "lon": -80.99,
+    "notable": false,
+    "near": "New River Gorge south"
    },
    {
     "code": "whtspa",
     "name": "White-throated Sparrow",
     "sci": "Zonotrichia albicollis",
     "count": 2,
-    "seen": "2026-12-30 12:10",
-    "place": "New River Gorge NP--Madams Creek to Sandstone Falls (Summers Co.)",
-    "lat": 37.702,
-    "lon": -80.889,
+    "seen": "2026-12-31 13:41",
+    "place": "Pipestem Resort SP--Nature Center",
+    "lat": 37.525,
+    "lon": -80.99,
     "notable": false,
-    "near": "New River Gorge middle"
+    "near": "New River Gorge south"
+   },
+   {
+    "code": "wiltur",
+    "name": "Wild Turkey",
+    "sci": "Meleagris gallopavo",
+    "count": 6,
+    "seen": "2026-12-31 14:30",
+    "place": "Pipestem Resort SP--Pipestem Knob Trail/Bolar Observation Tower",
+    "lat": 37.516,
+    "lon": -80.975,
+    "notable": false,
+    "near": "New River Gorge south"
    }
   ]
  }

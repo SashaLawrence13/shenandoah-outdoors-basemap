@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-31T23:43:11Z",
+ "fetchedAt": "2027-01-01T07:13:30Z",
  "region": "deva",
  "air": {
   "status": "ok",
@@ -17,7 +17,7 @@
     "aqi": 32,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-31 15:00 local"
+    "observed": "2026-12-31 23:00 local"
    },
    {
     "area": "Badwater Basin",
@@ -32,7 +32,7 @@
     "aqi": 32,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-31 15:00 local"
+    "observed": "2026-12-31 23:00 local"
    },
    {
     "area": "Stovepipe Wells",
@@ -47,7 +47,7 @@
     "aqi": 31,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-31 15:00 local"
+    "observed": "2026-12-31 23:00 local"
    },
    {
     "area": "Wildrose and the Panamint Range",
@@ -59,10 +59,10 @@
     "lat": 36.2667,
     "lon": -117.1867,
     "pollutant": "O3",
-    "aqi": 32,
+    "aqi": 29,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-31 15:00 local"
+    "observed": "2026-12-31 23:00 local"
    },
    {
     "area": "Panamint Springs",
@@ -74,10 +74,10 @@
     "lat": 36.3393,
     "lon": -117.4673,
     "pollutant": "O3",
-    "aqi": 32,
+    "aqi": 31,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-31 15:00 local"
+    "observed": "2026-12-31 23:00 local"
    },
    {
     "area": "Ubehebe Crater",
@@ -92,7 +92,7 @@
     "aqi": 30,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-31 15:00 local"
+    "observed": "2026-12-31 23:00 local"
    }
   ],
   "forecasts": [
@@ -279,8 +279,20 @@
   ]
  },
  "birds": {
-  "status": "stale",
+  "status": "ok",
   "list": [
+   {
+    "code": "barswa5",
+    "name": "Barn Swallow (American)",
+    "sci": "Hirundo rustica",
+    "count": 1,
+    "seen": "2026-12-31 10:06",
+    "place": "Death Valley NP--Stovepipe Wells",
+    "lat": 36.609,
+    "lon": -117.145,
+    "notable": true,
+    "near": "Stovepipe Wells"
+   },
    {
     "code": "cintea",
     "name": "Cinnamon Teal",
@@ -297,13 +309,13 @@
     "code": "y00475",
     "name": "American Coot",
     "sci": "Fulica americana",
-    "count": 15,
-    "seen": "2026-12-30 12:27",
-    "place": "Furnace Creek Ranch--The Ranch at Death Valley",
-    "lat": 36.459,
-    "lon": -116.871,
+    "count": 16,
+    "seen": "2026-12-31 07:04",
+    "place": "Death Valley NP--Stovepipe Wells",
+    "lat": 36.609,
+    "lon": -117.145,
     "notable": false,
-    "near": "Furnace Creek"
+    "near": "Stovepipe Wells"
    },
    {
     "code": "amepip",
@@ -316,6 +328,42 @@
     "lon": -116.871,
     "notable": false,
     "near": "Furnace Creek"
+   },
+   {
+    "code": "amewig",
+    "name": "American Wigeon",
+    "sci": "Mareca americana",
+    "count": 10,
+    "seen": "2026-12-31 07:04",
+    "place": "Death Valley NP--Stovepipe Wells",
+    "lat": 36.609,
+    "lon": -117.145,
+    "notable": false,
+    "near": "Stovepipe Wells"
+   },
+   {
+    "code": "annhum",
+    "name": "Anna's Hummingbird",
+    "sci": "Calypte anna",
+    "count": 1,
+    "seen": "2026-12-31 10:08",
+    "place": "Death Valley NP--Mesquite Flat Sand Dunes",
+    "lat": 36.607,
+    "lon": -117.115,
+    "notable": false,
+    "near": "Stovepipe Wells"
+   },
+   {
+    "code": "barswa",
+    "name": "Barn Swallow",
+    "sci": "Hirundo rustica",
+    "count": 1,
+    "seen": "2026-12-31 10:06",
+    "place": "Death Valley NP--Stovepipe Wells",
+    "lat": 36.609,
+    "lon": -117.145,
+    "notable": false,
+    "near": "Stovepipe Wells"
    },
    {
     "code": "blkpho",
@@ -357,13 +405,49 @@
     "code": "comrav",
     "name": "Common Raven",
     "sci": "Corvus corax",
-    "count": 1,
-    "seen": "2026-12-30 13:12",
-    "place": "Furnace Creek Ranch--The Ranch at Death Valley",
-    "lat": 36.459,
-    "lon": -116.871,
+    "count": 2,
+    "seen": "2026-12-31 10:08",
+    "place": "Death Valley NP--Mesquite Flat Sand Dunes",
+    "lat": 36.607,
+    "lon": -117.115,
     "notable": false,
-    "near": "Furnace Creek"
+    "near": "Stovepipe Wells"
+   },
+   {
+    "code": "eargre",
+    "name": "Eared Grebe",
+    "sci": "Podiceps nigricollis",
+    "count": 2,
+    "seen": "2026-12-31 07:04",
+    "place": "Death Valley NP--Stovepipe Wells",
+    "lat": 36.609,
+    "lon": -117.145,
+    "notable": false,
+    "near": "Stovepipe Wells"
+   },
+   {
+    "code": "eucdov",
+    "name": "Eurasian Collared-Dove",
+    "sci": "Streptopelia decaocto",
+    "count": 1,
+    "seen": "2026-12-31 10:06",
+    "place": "Death Valley NP--Stovepipe Wells",
+    "lat": 36.609,
+    "lon": -117.145,
+    "notable": false,
+    "near": "Stovepipe Wells"
+   },
+   {
+    "code": "eursta",
+    "name": "European Starling",
+    "sci": "Sturnus vulgaris",
+    "count": 11,
+    "seen": "2026-12-31 07:04",
+    "place": "Death Valley NP--Stovepipe Wells",
+    "lat": 36.609,
+    "lon": -117.145,
+    "notable": false,
+    "near": "Stovepipe Wells"
    },
    {
     "code": "grtgra",
@@ -381,13 +465,25 @@
     "code": "gnwtea",
     "name": "Green-winged Teal",
     "sci": "Anas crecca",
-    "count": 10,
-    "seen": "2026-12-24 08:45",
-    "place": "Furnace Creek - airport sewer ponds",
-    "lat": 36.467,
-    "lon": -116.885,
+    "count": 8,
+    "seen": "2026-12-31 07:04",
+    "place": "Death Valley NP--Stovepipe Wells",
+    "lat": 36.609,
+    "lon": -117.145,
     "notable": false,
-    "near": "Furnace Creek"
+    "near": "Stovepipe Wells"
+   },
+   {
+    "code": "houfin",
+    "name": "House Finch",
+    "sci": "Haemorhous mexicanus",
+    "count": 2,
+    "seen": "2026-12-31 07:04",
+    "place": "Death Valley NP--Stovepipe Wells",
+    "lat": 36.609,
+    "lon": -117.145,
+    "notable": false,
+    "near": "Stovepipe Wells"
    },
    {
     "code": "houspa",
@@ -426,18 +522,6 @@
     "near": "Furnace Creek"
    },
    {
-    "code": "mallar3",
-    "name": "Mallard",
-    "sci": "Anas platyrhynchos",
-    "count": 10,
-    "seen": "2026-12-24 08:45",
-    "place": "Furnace Creek - airport sewer ponds",
-    "lat": 36.467,
-    "lon": -116.885,
-    "notable": false,
-    "near": "Furnace Creek"
-   },
-   {
     "code": "norfli",
     "name": "Northern Flicker",
     "sci": "Colaptes auratus",
@@ -453,13 +537,13 @@
     "code": "norsho",
     "name": "Northern Shoveler",
     "sci": "Spatula clypeata",
-    "count": 3,
-    "seen": "2026-12-24 08:45",
-    "place": "Furnace Creek - airport sewer ponds",
-    "lat": 36.467,
-    "lon": -116.885,
+    "count": 4,
+    "seen": "2026-12-31 07:04",
+    "place": "Death Valley NP--Stovepipe Wells",
+    "lat": 36.609,
+    "lon": -117.145,
     "notable": false,
-    "near": "Furnace Creek"
+    "near": "Stovepipe Wells"
    },
    {
     "code": "orcwar",
@@ -470,18 +554,6 @@
     "place": "Furnace Creek Ranch--The Ranch at Death Valley",
     "lat": 36.459,
     "lon": -116.871,
-    "notable": false,
-    "near": "Furnace Creek"
-   },
-   {
-    "code": "rewbla",
-    "name": "Red-winged Blackbird",
-    "sci": "Agelaius phoeniceus",
-    "count": 1,
-    "seen": "2026-12-24 08:45",
-    "place": "Furnace Creek - airport sewer ponds",
-    "lat": 36.467,
-    "lon": -116.885,
     "notable": false,
     "near": "Furnace Creek"
    },
@@ -513,37 +585,37 @@
     "code": "ruckin",
     "name": "Ruby-crowned Kinglet",
     "sci": "Corthylio calendula",
-    "count": 3,
-    "seen": "2026-12-30 12:27",
-    "place": "Furnace Creek Ranch--The Ranch at Death Valley",
-    "lat": 36.459,
-    "lon": -116.871,
+    "count": 2,
+    "seen": "2026-12-31 07:04",
+    "place": "Death Valley NP--Stovepipe Wells",
+    "lat": 36.609,
+    "lon": -117.145,
     "notable": false,
-    "near": "Furnace Creek"
+    "near": "Stovepipe Wells"
    },
    {
     "code": "rudduc",
     "name": "Ruddy Duck",
     "sci": "Oxyura jamaicensis",
     "count": 5,
-    "seen": "2026-12-30 12:27",
-    "place": "Furnace Creek Ranch--The Ranch at Death Valley",
-    "lat": 36.459,
-    "lon": -116.871,
+    "seen": "2026-12-31 07:04",
+    "place": "Death Valley NP--Stovepipe Wells",
+    "lat": 36.609,
+    "lon": -117.145,
     "notable": false,
-    "near": "Furnace Creek"
+    "near": "Stovepipe Wells"
    },
    {
     "code": "saypho",
     "name": "Say's Phoebe",
     "sci": "Sayornis saya",
     "count": 1,
-    "seen": "2026-12-30 12:27",
-    "place": "Furnace Creek Ranch--The Ranch at Death Valley",
-    "lat": 36.459,
-    "lon": -116.871,
+    "seen": "2026-12-31 07:04",
+    "place": "Death Valley NP--Stovepipe Wells",
+    "lat": 36.609,
+    "lon": -117.145,
     "notable": false,
-    "near": "Furnace Creek"
+    "near": "Stovepipe Wells"
    },
    {
     "code": "verdin",
@@ -582,30 +654,17 @@
     "near": "Furnace Creek"
    },
    {
-    "code": "wilsni1",
-    "name": "Wilson's Snipe",
-    "sci": "Gallinago delicata",
-    "count": 1,
-    "seen": "2026-12-24 08:45",
-    "place": "Furnace Creek - airport sewer ponds",
-    "lat": 36.467,
-    "lon": -116.885,
-    "notable": false,
-    "near": "Furnace Creek"
-   },
-   {
     "code": "yerwar",
     "name": "Yellow-rumped Warbler",
     "sci": "Setophaga coronata",
-    "count": 5,
-    "seen": "2026-12-30 12:27",
-    "place": "Furnace Creek Ranch--The Ranch at Death Valley",
-    "lat": 36.459,
-    "lon": -116.871,
+    "count": 1,
+    "seen": "2026-12-31 07:04",
+    "place": "Death Valley NP--Stovepipe Wells",
+    "lat": 36.609,
+    "lon": -117.145,
     "notable": false,
-    "near": "Furnace Creek"
+    "near": "Stovepipe Wells"
    }
-  ],
-  "staleSince": "2026-12-31T23:43:11Z"
+  ]
  }
 }

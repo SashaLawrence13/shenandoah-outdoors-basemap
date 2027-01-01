@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-31T23:43:11Z",
+ "fetchedAt": "2027-01-01T07:13:30Z",
  "region": "havo",
  "air": {
   "status": "ok",
@@ -13,11 +13,11 @@
     "source": "open-meteo",
     "lat": 19.4295,
     "lon": -155.2575,
-    "pollutant": "O3",
-    "aqi": 34,
+    "pollutant": "PM2.5",
+    "aqi": 36,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-31 13:00 local"
+    "observed": "2026-12-31 21:00 local"
    },
    {
     "area": "End of Chain of Craters Road",
@@ -29,10 +29,10 @@
     "lat": 19.2944,
     "lon": -155.0868,
     "pollutant": "PM2.5",
-    "aqi": 47,
-    "category": "Good",
-    "level": 1,
-    "observed": "2026-12-31 13:00 local"
+    "aqi": 53,
+    "category": "Moderate",
+    "level": 2,
+    "observed": "2026-12-31 21:00 local"
    },
    {
     "area": "Mauna Loa Road",
@@ -43,11 +43,11 @@
     "source": "open-meteo",
     "lat": 19.4934,
     "lon": -155.3843,
-    "pollutant": "O3",
-    "aqi": 34,
+    "pollutant": "PM2.5",
+    "aqi": 36,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-31 13:00 local"
+    "observed": "2026-12-31 21:00 local"
    },
    {
     "area": "Kahuku",
@@ -59,10 +59,10 @@
     "lat": 19.13,
     "lon": -155.68,
     "pollutant": "O3",
-    "aqi": 36,
+    "aqi": 39,
     "category": "Good",
     "level": 1,
-    "observed": "2026-12-31 13:00 local"
+    "observed": "2026-12-31 21:00 local"
    }
   ],
   "forecasts": [
@@ -189,8 +189,20 @@
   ]
  },
  "birds": {
-  "status": "stale",
+  "status": "ok",
   "list": [
+   {
+    "code": "hawcre",
+    "name": "Hawaii Creeper",
+    "sci": "Loxops mana",
+    "count": 1,
+    "seen": "2026-12-31 11:12",
+    "place": "Pu'u O'o Trail, Kipuka Ainahou section (first 2 miles)",
+    "lat": 19.671,
+    "lon": -155.385,
+    "notable": true,
+    "near": "Mauna Loa Road"
+   },
    {
     "code": "layalb",
     "name": "Laysan Albatross",
@@ -207,8 +219,8 @@
     "code": "apapan",
     "name": "Apapane",
     "sci": "Himatione sanguinea",
-    "count": 30,
-    "seen": "2026-12-30 08:05",
+    "count": 24,
+    "seen": "2026-12-31 11:12",
     "place": "Pu'u O'o Trail, Kipuka Ainahou section (first 2 miles)",
     "lat": 19.671,
     "lon": -155.385,
@@ -231,13 +243,13 @@
     "code": "comwax",
     "name": "Common Waxbill",
     "sci": "Estrilda astrild",
-    "count": 6,
-    "seen": "2026-12-29 13:32",
-    "place": "Hawai'i Volcanoes National Park (general)",
-    "lat": 19.329,
-    "lon": -155.194,
+    "count": 2,
+    "seen": "2026-12-31 09:53",
+    "place": "Kaulana Manu Nature Trail (\"Kīpuka 21\")",
+    "lat": 19.671,
+    "lon": -155.368,
     "notable": false,
-    "near": "Kīlauea Visitor Center"
+    "near": "Mauna Loa Road"
    },
    {
     "code": "ercfra",
@@ -268,7 +280,7 @@
     "name": "Hawaii Amakihi",
     "sci": "Chlorodrepanis virens",
     "count": 12,
-    "seen": "2026-12-30 08:05",
+    "seen": "2026-12-31 11:12",
     "place": "Pu'u O'o Trail, Kipuka Ainahou section (first 2 miles)",
     "lat": 19.671,
     "lon": -155.385,
@@ -279,11 +291,11 @@
     "code": "elepai",
     "name": "Hawaii Elepaio",
     "sci": "Chasiempis sandwichensis",
-    "count": 2,
-    "seen": "2026-12-28 10:32",
-    "place": "Pu'u O'o Trail, Kipuka Ainahou section (first 2 miles)",
+    "count": 1,
+    "seen": "2026-12-31 09:53",
+    "place": "Kaulana Manu Nature Trail (\"Kīpuka 21\")",
     "lat": 19.671,
-    "lon": -155.385,
+    "lon": -155.368,
     "notable": false,
     "near": "Mauna Loa Road"
    },
@@ -351,8 +363,8 @@
     "code": "iiwi",
     "name": "Iiwi",
     "sci": "Drepanis coccinea",
-    "count": 3,
-    "seen": "2026-12-30 08:05",
+    "count": 10,
+    "seen": "2026-12-31 11:12",
     "place": "Pu'u O'o Trail, Kipuka Ainahou section (first 2 miles)",
     "lat": 19.671,
     "lon": -155.385,
@@ -365,18 +377,6 @@
     "sci": "Horornis diphone",
     "count": 1,
     "seen": "2026-12-28 09:20",
-    "place": "Hawai'i Volcanoes NP--Visitor Center and Volcano House",
-    "lat": 19.43,
-    "lon": -155.258,
-    "notable": false,
-    "near": "Kīlauea Visitor Center"
-   },
-   {
-    "code": "kalphe",
-    "name": "Kalij Pheasant",
-    "sci": "Lophura leucomelanos",
-    "count": 1,
-    "seen": "2026-12-28 09:15",
     "place": "Hawai'i Volcanoes NP--Visitor Center and Volcano House",
     "lat": 19.43,
     "lon": -155.258,
@@ -423,8 +423,8 @@
     "code": "omao",
     "name": "Omao",
     "sci": "Myadestes obscurus",
-    "count": 9,
-    "seen": "2026-12-30 08:05",
+    "count": 2,
+    "seen": "2026-12-31 11:12",
     "place": "Pu'u O'o Trail, Kipuka Ainahou section (first 2 miles)",
     "lat": 19.671,
     "lon": -155.385,
@@ -448,7 +448,7 @@
     "name": "Red-billed Leiothrix",
     "sci": "Leiothrix lutea",
     "count": 1,
-    "seen": "2026-12-24 06:55",
+    "seen": "2026-12-31 10:18",
     "place": "Kaulana Manu Nature Trail (\"Kīpuka 21\")",
     "lat": 19.671,
     "lon": -155.368,
@@ -575,7 +575,6 @@
     "notable": false,
     "near": "Kahuku"
    }
-  ],
-  "staleSince": "2026-12-31T23:43:11Z"
+  ]
  }
 }
