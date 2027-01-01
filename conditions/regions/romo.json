@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-01T07:13:30Z",
+ "fetchedAt": "2027-01-01T17:35:20Z",
  "region": "romo",
  "air": {
   "status": "ok",
@@ -14,10 +14,10 @@
     "lat": 40.3122,
     "lon": -105.6454,
     "pollutant": "O3",
-    "aqi": 36,
+    "aqi": 45,
     "category": "Good",
     "level": 1,
-    "observed": "2027-01-01 0:00 local"
+    "observed": "2027-01-01 10:00 local"
    },
    {
     "area": "Estes Park side",
@@ -29,10 +29,10 @@
     "lat": 40.3772,
     "lon": -105.5217,
     "pollutant": "O3",
-    "aqi": 36,
+    "aqi": 45,
     "category": "Good",
     "level": 1,
-    "observed": "2027-01-01 0:00 local"
+    "observed": "2027-01-01 10:00 local"
    },
    {
     "area": "Grand Lake side",
@@ -44,10 +44,10 @@
     "lat": 40.2551,
     "lon": -105.8176,
     "pollutant": "O3",
-    "aqi": 47,
+    "aqi": 50,
     "category": "Good",
     "level": 1,
-    "observed": "2027-01-01 0:00 local"
+    "observed": "2027-01-01 10:00 local"
    },
    {
     "area": "Trail Ridge Road (Alpine Visitor Center)",
@@ -59,10 +59,10 @@
     "lat": 40.431,
     "lon": -105.755,
     "pollutant": "O3",
-    "aqi": 36,
+    "aqi": 45,
     "category": "Good",
     "level": 1,
-    "observed": "2027-01-01 0:00 local"
+    "observed": "2027-01-01 10:00 local"
    }
   ],
   "forecasts": [
@@ -90,9 +90,9 @@
     "source": "open-meteo",
     "date": "2027-01-02",
     "pollutant": "O3",
-    "aqi": 45,
-    "category": "Good",
-    "level": 1,
+    "aqi": 51,
+    "category": "Moderate",
+    "level": 2,
     "actionDay": false,
     "discussion": ""
    },
@@ -120,9 +120,9 @@
     "source": "open-meteo",
     "date": "2027-01-02",
     "pollutant": "O3",
-    "aqi": 45,
-    "category": "Good",
-    "level": 1,
+    "aqi": 51,
+    "category": "Moderate",
+    "level": 2,
     "actionDay": false,
     "discussion": ""
    },
@@ -150,7 +150,7 @@
     "source": "open-meteo",
     "date": "2027-01-02",
     "pollutant": "O3",
-    "aqi": 63,
+    "aqi": 64,
     "category": "Moderate",
     "level": 2,
     "actionDay": false,
@@ -180,9 +180,9 @@
     "source": "open-meteo",
     "date": "2027-01-02",
     "pollutant": "O3",
-    "aqi": 45,
-    "category": "Good",
-    "level": 1,
+    "aqi": 51,
+    "category": "Moderate",
+    "level": 2,
     "actionDay": false,
     "discussion": ""
    }
@@ -219,11 +219,11 @@
     "code": "amecro",
     "name": "American Crow",
     "sci": "Corvus brachyrhynchos",
-    "count": 3,
-    "seen": "2026-12-29 11:21",
-    "place": "Rocky Mountain NP--Sprague Lake area",
-    "lat": 40.321,
-    "lon": -105.606,
+    "count": 1,
+    "seen": "2026-12-31 13:34",
+    "place": "Lake Granby--Stillwater CG",
+    "lat": 40.179,
+    "lon": -105.886,
     "notable": false,
     "near": "Grand Lake side"
    },
@@ -255,13 +255,13 @@
     "code": "amerob",
     "name": "American Robin",
     "sci": "Turdus migratorius",
-    "count": 1,
-    "seen": "2026-12-30 15:36",
-    "place": "Lake Estes",
-    "lat": 40.376,
-    "lon": -105.496,
+    "count": null,
+    "seen": "2026-12-31 11:00",
+    "place": "Rocky Mountain NP--Gem Lake Trail",
+    "lat": 40.41,
+    "lon": -105.504,
     "notable": false,
-    "near": "Bear Lake"
+    "near": "Trail Ridge Road (Alpine Visitor Center)"
    },
    {
     "code": "amewig",
@@ -339,11 +339,11 @@
     "code": "brncre",
     "name": "Brown Creeper",
     "sci": "Certhia americana",
-    "count": 2,
-    "seen": "2026-12-29 11:15",
-    "place": "Rocky Mountain NP--Bierstadt Lake",
-    "lat": 40.327,
-    "lon": -105.625,
+    "count": null,
+    "seen": "2026-12-31 11:00",
+    "place": "Rocky Mountain NP--Gem Lake Trail",
+    "lat": 40.41,
+    "lon": -105.504,
     "notable": false,
     "near": "Bear Lake"
    },
@@ -460,12 +460,12 @@
     "name": "Common Raven",
     "sci": "Corvus corax",
     "count": 1,
-    "seen": "2026-12-31 12:54",
-    "place": "Rocky Mountain NP--Colorado River Trail",
-    "lat": 40.402,
-    "lon": -105.848,
+    "seen": "2026-12-31 13:34",
+    "place": "Lake Granby--Stillwater CG",
+    "lat": 40.179,
+    "lon": -105.886,
     "notable": false,
-    "near": "Bear Lake"
+    "near": "Grand Lake side"
    },
    {
     "code": "dusgro",
@@ -514,6 +514,18 @@
     "lon": -105.561,
     "notable": false,
     "near": "Estes Park side"
+   },
+   {
+    "code": "grhowl",
+    "name": "Great Horned Owl",
+    "sci": "Bubo virginianus",
+    "count": 1,
+    "seen": "2026-12-31 19:21",
+    "place": "Estes Park Visitors Center",
+    "lat": 40.379,
+    "lon": -105.514,
+    "notable": false,
+    "near": "Bear Lake"
    },
    {
     "code": "gnwtea",
@@ -588,16 +600,28 @@
     "near": "Bear Lake"
    },
    {
+    "code": "pygnut",
+    "name": "Pygmy Nuthatch",
+    "sci": "Sitta pygmaea",
+    "count": null,
+    "seen": "2026-12-31 11:00",
+    "place": "Rocky Mountain NP--Gem Lake Trail",
+    "lat": 40.41,
+    "lon": -105.504,
+    "notable": false,
+    "near": "Bear Lake"
+   },
+   {
     "code": "redcro",
     "name": "Red Crossbill",
     "sci": "Loxia curvirostra",
     "count": 1,
-    "seen": "2026-12-28 10:15",
-    "place": "Round Mountain Trail",
-    "lat": 40.42,
-    "lon": -105.285,
+    "seen": "2026-12-31 12:23",
+    "place": "Rocky Mountain NP--Colorado River Trail",
+    "lat": 40.402,
+    "lon": -105.848,
     "notable": false,
-    "near": "Estes Park side"
+    "near": "Bear Lake"
    },
    {
     "code": "rebnut",
@@ -651,13 +675,13 @@
     "code": "towsol",
     "name": "Townsend's Solitaire",
     "sci": "Myadestes townsendi",
-    "count": 2,
-    "seen": "2026-12-30 10:44",
-    "place": "Pinewood Reservoir",
-    "lat": 40.363,
-    "lon": -105.285,
+    "count": null,
+    "seen": "2026-12-31 11:00",
+    "place": "Rocky Mountain NP--Gem Lake Trail",
+    "lat": 40.41,
+    "lon": -105.504,
     "notable": false,
-    "near": "Estes Park side"
+    "near": "Bear Lake"
    },
    {
     "code": "truswa",
@@ -681,7 +705,7 @@
     "lat": 40.194,
     "lon": -105.527,
     "notable": false,
-    "near": "Bear Lake"
+    "near": "Estes Park side"
    },
    {
     "code": "wiltur",
