@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-25T18:55:45Z",
+ "fetchedAt": "2027-01-01T23:56:17Z",
  "parkCode": "grsa",
  "endpoint": "visitorcenters",
  "total": 2,
@@ -62,6 +62,17 @@
      "exceptions": [
       {
        "exceptionHours": {
+        "wednesday": "Closed",
+        "monday": "Closed",
+        "thursday": "Closed",
+        "saturday": "Closed"
+       },
+       "startDate": "2027-11-26",
+       "name": "Holiday Exception: Thanksgiving",
+       "endDate": "2027-11-26"
+      },
+      {
+       "exceptionHours": {
         "thursday": "Closed"
        },
        "startDate": "2027-11-26",
@@ -72,9 +83,20 @@
        "exceptionHours": {
         "thursday": "Closed"
        },
-       "startDate": "2026-12-25",
+       "startDate": "2027-12-25",
        "name": "Christmas Day",
-       "endDate": "2026-12-25"
+       "endDate": "2027-12-25"
+      },
+      {
+       "exceptionHours": {
+        "wednesday": "Closed",
+        "monday": "Closed",
+        "thursday": "Closed",
+        "saturday": "Closed"
+       },
+       "startDate": "2027-12-25",
+       "name": "Holiday Exception: Christmas Day",
+       "endDate": "2027-12-25"
       },
       {
        "exceptionHours": {
@@ -83,6 +105,17 @@
        "startDate": "2027-01-01",
        "name": "New Year's Day",
        "endDate": "2027-01-01"
+      },
+      {
+       "exceptionHours": {
+        "wednesday": "Closed",
+        "monday": "Closed",
+        "tuesday": "10:00AM - 5:00PM",
+        "saturday": "Closed"
+       },
+       "startDate": "2027-11-11",
+       "name": "Holiday Exception: Veterans Day",
+       "endDate": "2027-11-11"
       }
      ],
      "description": "Current visitor center hours are 9-4:30 daily throughout the year. Open every day except Thanksgiving, Christmas, and New Year's Day.",
